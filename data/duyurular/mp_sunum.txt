@@ -1,0 +1,10 @@
+duyuru_tarihi: 2026-12-15
+Mobil Programlama – Final Projesi Sunumları
+
+Final projesi sunumları 5.01.2027 Salı günü saat 13.30'da B-204 numaralı laboratuvarda yapılacaktır.
+
+Her grup (en fazla 4 kişi) 10 dakika sunum yapacak ve uygulamasını canlı olarak gösterecektir. Sunum dosyaları sunumdan bir gün önce mobil.programlama@universite.edu.tr adresine gönderilmelidir.
+
+Değerlendirme: Sunum 30, canlı demo 40, soru-cevap 30.
+
+Öğr. Gör. Emre Şahin

@@ -1,0 +1,183 @@
+{
+ "plan": [
+  {
+   "tarih": "2026-12-21",
+   "ders": "Introduction to Machine Learning",
+   "gorev": "Kaggle veri setini seç, problem tanımını yap ve veri ön işlemesini tamamla",
+   "saat": 3.0
+  },
+  {
+   "tarih": "2026-12-22",
+   "ders": "Introduction to Machine Learning",
+   "gorev": "Üç farklı ML algoritmasını kur, hiperparametre optimizasyonunu yap ve performansları karşılaştır",
+   "saat": 5.0
+  },
+  {
+   "tarih": "2026-12-23",
+   "ders": "Introduction to Machine Learning",
+   "gorev": "Eğitilen modeli çalışan bir web uygulamasına entegre et",
+   "saat": 4.0
+  },
+  {
+   "tarih": "2026-12-23",
+   "ders": "Introduction to Machine Learning",
+   "gorev": "Final sınavı için proje kapsamında uygulanan yöntemlerin teknik detaylarına ve kod mantığına çalış",
+   "saat": 2.0
+  },
+  {
+   "tarih": "2026-12-24",
+   "ders": "Introduction to Machine Learning",
+   "gorev": "Final sınavı için proje kapsamında uygulanan yöntemlerin teknik detaylarına ve kod mantığına çalış",
+   "saat": 1.0
+  },
+  {
+   "tarih": "2026-12-24",
+   "ders": "Introduction to Machine Learning",
+   "gorev": "GitHub reposunu oluştur, README.md ve raporu ekleyerek projeyi teslim et",
+   "saat": 2.0
+  },
+  {
+   "tarih": "2026-12-25",
+   "ders": "Prompt Engineering",
+   "gorev": "Gerçek problem senaryosunu belirle, LLM seç ve sistem promptlarını tasarla",
+   "saat": 3.0
+  },
+  {
+   "tarih": "2026-12-26",
+   "ders": "Prompt Engineering",
+   "gorev": "Üç farklı Prompt Engineering tekniğini uygula ve çıktıları test et",
+   "saat": 4.0
+  },
+  {
+   "tarih": "2026-12-27",
+   "ders": "Prompt Engineering",
+   "gorev": "Promptları optimize et ve sonuçları karşılaştırarak yapay zeka destekli web uygulamasını geliştir",
+   "saat": 5.0
+  },
+  {
+   "tarih": "2026-12-28",
+   "ders": "Prompt Engineering",
+   "gorev": "Final sınavı için prompt teknikleri, sistem promptları ve çıktı optimizasyon süreçlerini tekrar et",
+   "saat": 3.0
+  },
+  {
+   "tarih": "2026-12-29",
+   "ders": "Prompt Engineering",
+   "gorev": "Proje materyallerini GitHub reposunda düzenle ve projeyi teslim et",
+   "saat": 2.0
+  }
+ ],
+ "notlar": [
+  "Günlük 6 saatlik çalışma sınırına uyarak iş yükünü dengeli bir şekilde böldük.",
+  "Teslim ve sınav günlerinde sabah erken saatlerde ekstra çalışma koymaktan kaçındık.",
+  "Proje bitiş tarihlerine sadık kalarak son günleri hafiflettik.",
+  "Kodlama ve metin tekrarlarını ara vermeden yapmak yerine günlere yayarak odak süresini artır."
+ ],
+ "gorevler": [
+  {
+   "ders": "Introduction to Machine Learning",
+   "gorev": "Kaggle veri setini seç, problem tanımını yap ve veri ön işlemesini tamamla",
+   "tahmini_saat": 3.0,
+   "son_tarih": "2026-12-22"
+  },
+  {
+   "ders": "Introduction to Machine Learning",
+   "gorev": "Üç farklı ML algoritmasını kur, hiperparametre optimizasyonunu yap ve performansları karşılaştır",
+   "tahmini_saat": 5.0,
+   "son_tarih": "2026-12-23"
+  },
+  {
+   "ders": "Introduction to Machine Learning",
+   "gorev": "Eğitilen modeli çalışan bir web uygulamasına entegre et",
+   "tahmini_saat": 4.0,
+   "son_tarih": "2026-12-24"
+  },
+  {
+   "ders": "Introduction to Machine Learning",
+   "gorev": "Final sınavı için proje kapsamında uygulanan yöntemlerin teknik detaylarına ve kod mantığına çalış",
+   "tahmini_saat": 3.0,
+   "son_tarih": "2026-12-24"
+  },
+  {
+   "ders": "Introduction to Machine Learning",
+   "gorev": "GitHub reposunu oluştur, README.md ve raporu ekleyerek projeyi teslim et",
+   "tahmini_saat": 2.0,
+   "son_tarih": "2026-12-25"
+  },
+  {
+   "ders": "Prompt Engineering",
+   "gorev": "Gerçek problem senaryosunu belirle, LLM seç ve sistem promptlarını tasarla",
+   "tahmini_saat": 3.0,
+   "son_tarih": "2026-12-26"
+  },
+  {
+   "ders": "Prompt Engineering",
+   "gorev": "Üç farklı Prompt Engineering tekniğini uygula ve çıktıları test et",
+   "tahmini_saat": 4.0,
+   "son_tarih": "2026-12-27"
+  },
+  {
+   "ders": "Prompt Engineering",
+   "gorev": "Promptları optimize et ve sonuçları karşılaştırarak yapay zeka destekli web uygulamasını geliştir",
+   "tahmini_saat": 5.0,
+   "son_tarih": "2026-12-28"
+  },
+  {
+   "ders": "Prompt Engineering",
+   "gorev": "Final sınavı için prompt teknikleri, sistem promptları ve çıktı optimizasyon süreçlerini tekrar et",
+   "tahmini_saat": 3.0,
+   "son_tarih": "2026-12-29"
+  },
+  {
+   "ders": "Prompt Engineering",
+   "gorev": "Proje materyallerini GitHub reposunda düzenle ve projeyi teslim et",
+   "tahmini_saat": 2.0,
+   "son_tarih": "2026-12-30"
+  }
+ ],
+ "ihlaller": [],
+ "adimlar": [
+  {
+   "adim": "1-çıkarım (ml_proje)",
+   "latency": 7.13,
+   "in": 2395,
+   "out": 588,
+   "cikti": "{\n  \"ders\": \"Introduction to Machine Learning\",\n  \"tur\": \"proje\",\n  \"baslik\": \"Dönem Projesi Duyurusu\",\n  \"son_tarih\": \"2026-12-25\",\n  \"saat\": \"14:00\",\n  \"teslim_yontemi\": \"GitHub ve e-posta\",\n  \"teslim_adresi\": \"eisenkul@iuc.edu.tr\",\n  \"grup_buyuklugu_max\": 2,\n  \"gereksinimler\": [\n    \"Kaggle üzerinden uygun bir veri setinin seçilmesi\",\n    \"Problem tanımı ve veri ön işleme\",\n    \"En az üç farklı makine öğrenmesi algoritmasının uygulanması\",\n    \"Hiperparametre optimizasyonu\",\n    \"Model performanslarının karşılaştırılması ve yorumlanması\",\n    \"Eğitilen modelin çalışan bir web uygulamasına entegre edilmesi\",\n    \"GitHub reposunda kaynak kodları, veri seti bağlantısı, proje raporu ve README.md bulundurulması\"\n  ],\n  \"degerlendirme\": [\n    {\n      \"kriter\": \"Problem tanımı ve veri seti seçimi\",\n      \"puan\": 10\n    },\n    {\n      \"kriter\": \"Veri ön işleme\",\n      \"puan\": 10\n    },\n    {\n      \"kriter\": \"Model geliştirme\",\n      \"puan\": 20\n    },\n    {\n      \"kriter\": \"Hiperparametre optimizasyonu\",\n      \"puan\": 10\n    },\n    {\n      \"kriter\": \"Model değerlendirme ve karşılaştırma\",\n      \"puan\": 15\n    },\n    {\n      \"kriter\": \"Web uygulaması ve kullanıcı arayüzü\",\n      \"puan\": 20\n    },\n    {\n      \"kriter\": \"Teknik hakimiyet\",\n      \"puan\": 15\n    }\n  ],\n  \"onemli_notlar\": [\n    \"Vibe Coding ve üretken yapay zeka araçlarının kullanımı serbesttir.\",\n    \"Öğrencilerin kullanılan yöntemlere ve geliştirdikleri uygulamanın çalışma mantığına hakim olmaları gerekmektedir.\",\n    \"E-posta içeriğinde proje adı, grup üyelerinin adları, soyadları, öğrenci numaraları ve erişilebilir GitHub repo bağlantısı bulunmalıdır.\",\n    \"Dosya eki gönderilmemelidir.\",\n    \"Her grup için tek teslim yeterlidir.\"\n  ]\n}"
+  },
+  {
+   "adim": "1-çıkarım (ml_final)",
+   "latency": 5.58,
+   "in": 2091,
+   "out": 215,
+   "cikti": "{\"ders\": \"Introduction to Machine Learning\", \"tur\": \"sinav\", \"baslik\": \"Final Sınavı Duyurusu\", \"son_tarih\": \"2026-12-25\", \"saat\": \"14:00\", \"teslim_yontemi\": \"yazılı sınav\", \"teslim_adresi\": null, \"grup_buyuklugu_max\": 1, \"gereksinimler\": [\"Dönem projesi kapsamında uygulanması beklenen makine öğrenmesi yöntemleri ve proje geliştirme süreçlerine çalışmak\", \"Kullanılan algoritmalara, yöntemlere ve geliştirilen sistemin çalışma mantığına hakim olmak\"], \"degerlendirme\": [], \"onemli_notlar\": [\"Sınav yazılı ve bireysel olarak gerçekleştirilecektir.\", \"Tüm öğrenciler için ortak sınav soruları hazırlanacaktır.\", \"Proje geliştirme sürecinde Vibe Coding ve yapay zeka araçlarının kullanımı serbesttir.\"]}"
+  },
+  {
+   "adim": "1-çıkarım (pe_proje)",
+   "latency": 6.39,
+   "in": 2440,
+   "out": 565,
+   "cikti": "{\n  \"ders\": \"Prompt Engineering\",\n  \"tur\": \"proje\",\n  \"baslik\": \"Dönem Projesi Duyurusu\",\n  \"son_tarih\": \"2026-12-30\",\n  \"saat\": \"09:00\",\n  \"teslim_yontemi\": \"GitHub + e-posta\",\n  \"teslim_adresi\": \"eisenkul@iuc.edu.tr\",\n  \"grup_buyuklugu_max\": 2,\n  \"gereksinimler\": [\n    \"Gerçek bir problem ve kullanım senaryosu belirlemek\",\n    \"Uygun bir büyük dil modeli seçmek\",\n    \"En az üç farklı Prompt Engineering tekniği uygulamak\",\n    \"Sistem promptları tasarlamak\",\n    \"Model çıktılarını farklı senaryolar üzerinden test etmek\",\n    \"Promptları iyileştirmek ve sonuçları karşılaştırmak\",\n    \"Yapay zeka destekli, çalışan bir web uygulaması geliştirmek\",\n    \"Proje materyallerini GitHub reposunda paylaşmak\"\n  ],\n  \"degerlendirme\": [\n    {\n      \"kriter\": \"Problem tanımı ve özgünlük\",\n      \"puan\": 10\n    },\n    {\n      \"kriter\": \"Prompt tasarımı\",\n      \"puan\": 20\n    },\n    {\n      \"kriter\": \"Prompt Engineering tekniklerinin uygulanması\",\n      \"puan\": 20\n    },\n    {\n      \"kriter\": \"Test ve çıktı değerlendirme\",\n      \"puan\": 15\n    },\n    {\n      \"kriter\": \"Prompt optimizasyonu\",\n      \"puan\": 15\n    },\n    {\n      \"kriter\": \"Uygulamanın işlevselliği ve kullanıcı arayüzü\",\n      \"puan\": 20\n    }\n  ],\n  \"onemli_notlar\": [\n    \"Vibe Coding ve üretken yapay zeka araçlarının kullanımı serbesttir.\",\n    \"Öğrencilerin geliştirdikleri sisteme ve kullandıkları Prompt Engineering tekniklerine hakim olmaları beklenmektedir.\",\n    \"E-posta içeriğinde proje adı, grup üyelerinin adları, soyadları, öğrenci numaraları ve erişilebilir GitHub repo bağlantısı bulunmalıdır.\",\n    \"E-postaya dosya eki gönderilmemelidir.\",\n    \"Her grup için tek teslim yeterlidir.\"\n  ]\n}"
+  },
+  {
+   "adim": "1-çıkarım (pe_final)",
+   "latency": 1.06,
+   "in": 2095,
+   "out": 241,
+   "cikti": "{\"ders\": \"Prompt Engineering\", \"tur\": \"sinav\", \"baslik\": \"Final Sınavı Duyurusu\", \"son_tarih\": \"2026-12-30\", \"saat\": \"09:00\", \"teslim_yontemi\": \"yazılı sınav\", \"teslim_adresi\": null, \"grup_buyuklugu_max\": 1, \"gereksinimler\": [\"Kullanılan büyük dil modellerine hakim olmak\", \"Prompt Engineering tekniklerini, sistem promptlarını, prompt tasarım ve optimizasyon süreçlerini bilmek\", \"Model çıktılarının değerlendirilmesi ve geliştirilen uygulamanın çalışma mantığına hakim olmak\"], \"degerlendirme\": [], \"onemli_notlar\": [\"Geliştirilen dönem projelerine yönelik sorular sorulacaktır\", \"Proje geliştirme sürecinde Vibe Coding ve yapay zeka araçlarının kullanımı serbesttir\", \"Grup çalışmalarında her öğrenci projenin tamamından bireysel olarak sorumludur\", \"Dönem projesi final sınavına hazırlık niteliğindedir\"]}"
+  },
+  {
+   "adim": "2-görev ayrıştırma",
+   "latency": 5.87,
+   "in": 1500,
+   "out": 796,
+   "cikti": "{\n  \"gorevler\": [\n    {\n      \"ders\": \"Introduction to Machine Learning\",\n      \"gorev\": \"Kaggle veri setini seç, problem tanımını yap ve veri ön işlemesini tamamla\",\n      \"tahmini_saat\": 3.0,\n      \"son_tarih\": \"2026-12-22\"\n    },\n    {\n      \"ders\": \"Introduction to Machine Learning\",\n      \"gorev\": \"Üç farklı ML algoritmasını kur, hiperparametre optimizasyonunu yap ve performansları karşılaştır\",\n      \"tahmini_saat\": 5.0,\n      \"son_tarih\": \"2026-12-23\"\n    },\n    {\n      \"ders\": \"Introduction to Machine Learning\",\n      \"gorev\": \"Eğitilen modeli çalışan bir web uygulamasına entegre et\",\n      \"tahmini_saat\": 4.0,\n      \"son_tarih\": \"2026-12-24\"\n    },\n    {\n      \"ders\": \"Introduction to Machine Learning\",\n      \"gorev\": \"Final sınavı için proje kapsamında uygulanan yöntemlerin teknik detaylarına ve kod mantığına çalış\",\n      \"tahmini_saat\": 3.0,\n      \"son_tarih\": \"2026-12-24\"\n    },\n    {\n      \"ders\": \"Introduction to Machine Learning\",\n      \"gorev\": \"GitHub reposunu oluştur, README.md ve raporu ekleyerek projeyi teslim et\",\n      \"tahmini_saat\": 2.0,\n      \"son_tarih\": \"2026-12-25\"\n    },\n    {\n      \"ders\": \"Prompt Engineering\",\n      \"gorev\": \"Gerçek problem senaryosunu belirle, LLM seç ve sistem promptlarını tasarla\",\n      \"tahmini_saat\": 3.0,\n      \"son_tarih\": \"2026-12-26\"\n    },\n    {\n      \"ders\": \"Prompt Engineering\",\n      \"gorev\": \"Üç farklı Prompt Engineering tekniğini uygula ve çıktıları test et\",\n      \"tahmini_saat\": 4.0,\n      \"son_tarih\": \"2026-12-27\"\n    },\n    {\n      \"ders\": \"Prompt Engineering\",\n      \"gorev\": \"Promptları optimize et ve sonuçları karşılaştırarak yapay zeka destekli web uygulamasını geliştir\",\n      \"tahmini_saat\": 5.0,\n      \"son_tarih\": \"2026-12-28\"\n    },\n    {\n      \"ders\": \"Prompt Engineering\",\n      \"gorev\": \"Final sınavı için prompt teknikleri, sistem promptları ve çıktı optimizasyon süreçlerini tekrar et\",\n      \"tahmini_saat\": 3.0,\n      \"son_tarih\": \"2026-12-29\"\n    },\n    {\n      \"ders\": \"Prompt Engineering\",\n      \"gorev\": \"Proje materyallerini GitHub reposunda düzenle ve projeyi teslim et\",\n      \"tahmini_saat\": 2.0,\n      \"son_tarih\": \"2026-12-30\"\n    }\n  ]\n}"
+  },
+  {
+   "adim": "3-takvimleme",
+   "latency": 2.2,
+   "in": 1212,
+   "out": 902,
+   "cikti": "{\n  \"plan\": [\n    {\n      \"tarih\": \"2026-12-21\",\n      \"ders\": \"Introduction to Machine Learning\",\n      \"gorev\": \"Kaggle veri setini seç, problem tanımını yap ve veri ön işlemesini tamamla\",\n      \"saat\": 3.0\n    },\n    {\n      \"tarih\": \"2026-12-22\",\n      \"ders\": \"Introduction to Machine Learning\",\n      \"gorev\": \"Üç farklı ML algoritmasını kur, hiperparametre optimizasyonunu yap ve performansları karşılaştır\",\n      \"saat\": 5.0\n    },\n    {\n      \"tarih\": \"2026-12-23\",\n      \"ders\": \"Introduction to Machine Learning\",\n      \"gorev\": \"Eğitilen modeli çalışan bir web uygulamasına entegre et\",\n      \"saat\": 4.0\n    },\n    {\n      \"tarih\": \"2026-12-23\",\n      \"ders\": \"Introduction to Machine Learning\",\n      \"gorev\": \"Final sınavı için proje kapsamında uygulanan yöntemlerin teknik detaylarına ve kod mantığına çalış\",\n      \"saat\": 2.0\n    },\n    {\n      \"tarih\": \"2026-12-24\",\n      \"ders\": \"Introduction to Machine Learning\",\n      \"gorev\": \"Final sınavı için proje kapsamında uygulanan yöntemlerin teknik detaylarına ve kod mantığına çalış\",\n      \"saat\": 1.0\n    },\n    {\n      \"tarih\": \"2026-12-24\",\n      \"ders\": \"Introduction to Machine Learning\",\n      \"gorev\": \"GitHub reposunu oluştur, README.md ve raporu ekleyerek projeyi teslim et\",\n      \"saat\": 2.0\n    },\n    {\n      \"tarih\": \"2026-12-25\",\n      \"ders\": \"Prompt Engineering\",\n      \"gorev\": \"Gerçek problem senaryosunu belirle, LLM seç ve sistem promptlarını tasarla\",\n      \"saat\": 3.0\n    },\n    {\n      \"tarih\": \"2026-12-26\",\n      \"ders\": \"Prompt Engineering\",\n      \"gorev\": \"Üç farklı Prompt Engineering tekniğini uygula ve çıktıları test et\",\n      \"saat\": 4.0\n    },\n    {\n      \"tarih\": \"2026-12-27\",\n      \"ders\": \"Prompt Engineering\",\n      \"gorev\": \"Promptları optimize et ve sonuçları karşılaştırarak yapay zeka destekli web uygulamasını geliştir\",\n      \"saat\": 5.0\n    },\n    {\n      \"tarih\": \"2026-12-28\",\n      \"ders\": \"Prompt Engineering\",\n      \"gorev\": \"Final sınavı için prompt teknikleri, sistem promptları ve çıktı optimizasyon süreçlerini tekrar et\",\n      \"saat\": 3.0\n    },\n    {\n      \"tarih\": \"2026-12-29\",\n      \"ders\": \"Prompt Engineering\",\n      \"gorev\": \"Proje materyallerini GitHub reposunda düzenle ve projeyi teslim et\",\n      \"saat\": 2.0\n    }\n  ],\n  \"notlar\": [\n    \"Günlük 6 saatlik çalışma sınırına uyarak iş yükünü dengeli bir şekilde böldük.\",\n    \"Teslim ve sınav günlerinde sabah erken saatlerde ekstra çalışma koymaktan kaçındık.\",\n    \"Proje bitiş tarihlerine sadık kalarak son günleri hafiflettik.\",\n    \"Kodlama ve metin tekrarlarını ara vermeden yapmak yerine günlere yayarak odak süresini artır.\"\n  ]\n}"
+  }
+ ]
+}

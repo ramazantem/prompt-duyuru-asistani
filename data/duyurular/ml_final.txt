@@ -1,0 +1,15 @@
+duyuru_tarihi: 2026-12-20
+Introduction to Machine Learning – Final Sınavı Duyurusu
+
+Final sınavı yazılı ve bireysel olarak gerçekleştirilecektir. Sınav soruları, ağırlıklı olarak dönem projesi kapsamında uygulanması beklenen makine öğrenmesi yöntemleri ve proje geliştirme süreçlerine yönelik olacaktır.
+
+Tüm öğrenciler için ortak sınav soruları hazırlanacak olup öğrenciye veya projeye özel sorular sorulmayacaktır.
+
+Proje geliştirme sürecinde Vibe Coding ve yapay zeka araçlarının kullanımı serbest olmakla birlikte öğrencilerin kullandıkları algoritmalara, yöntemlere ve geliştirdikleri sistemin çalışma mantığına hakim olmaları beklenmektedir.
+
+Bu nedenle dönem projesinin aynı zamanda final sınavına yönelik bir hazırlık çalışması olarak değerlendirilmesi önemlidir.
+
+Sınav tarihi: 25 Aralık 2026, saat 14.00
+
+Başarılar dilerim.
+Doç. Dr. M. Erdem İsenkul

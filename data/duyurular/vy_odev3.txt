@@ -1,0 +1,12 @@
+duyuru_tarihi: 2026-11-10
+Veri Yapıları – Ödev 3 Duyurusu
+
+Sevgili öğrenciler,
+
+Bağlı listeler ve yığın (stack) konularını kapsayan 3. ödev Canvas'a yüklenmiştir. Ödevler en fazla 3 kişilik gruplar halinde hazırlanabilir.
+
+Teslim: önümüzdeki hafta Cuma günü saat 23.59'a kadar Canvas üzerinden. Geç teslimler kabul edilmeyecektir.
+
+Değerlendirme: Kod doğruluğu 50 puan, zaman karmaşıklığı analizi 30 puan, kod okunabilirliği 20 puan.
+
+Dr. Öğr. Üyesi Ayşe Kaya

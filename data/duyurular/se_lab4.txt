@@ -1,0 +1,17 @@
+duyuru_tarihi: 2026-12-08
+Software Engineering – Lab Report 4
+
+Dear students,
+
+Lab Report 4 (UML diagrams for the library management case study) must be submitted via Canvas.
+
+Deadline: Dec 18, 2026, 11:59 PM
+Work individually. Late submissions will receive a 20% penalty per day.
+
+Rubric:
+- Class diagram: 40 pts
+- Sequence diagram: 40 pts
+- Formatting and clarity: 20 pts
+
+Best regards,
+Dr. John Miller

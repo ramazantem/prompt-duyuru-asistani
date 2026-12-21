@@ -1,0 +1,10 @@
+duyuru_tarihi: 2026-10-20
+Bilgisayar Mimarisi – 5. Hafta Ders Notları
+
+Merhaba arkadaşlar,
+
+5. haftanın ders notları ve sunum dosyaları Dosyalar bölümüne yüklenmiştir. Bir sonraki derste boru hattı (pipelining) konusuna geçeceğiz, gelmeden önce kitabın 4. bölümüne göz atmanızı öneririm.
+
+Sorularınız için ofis saatlerimde (Salı 13.00-15.00) ofisime uğrayabilirsiniz.
+
+Doç. Dr. Can Yıldız

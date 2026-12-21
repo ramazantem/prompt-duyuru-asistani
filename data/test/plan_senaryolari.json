@@ -1,0 +1,25 @@
+[
+  {
+    "id": "senaryo_a",
+    "aciklama": "Gerçek dönem sonu: ML ve PE projeleri + finalleri",
+    "bugun": "2026-12-21",
+    "gunluk_saat": 6,
+    "duyurular": [
+      "ml_proje",
+      "ml_final",
+      "pe_proje",
+      "pe_final"
+    ]
+  },
+  {
+    "id": "senaryo_b",
+    "aciklama": "Kasım yoğunluğu: ödev, ertelenmiş vize, makale ödevi",
+    "bugun": "2026-11-16",
+    "gunluk_saat": 4,
+    "duyurular": [
+      "vy_odev3",
+      "dd_vize",
+      "yze_makale"
+    ]
+  }
+]

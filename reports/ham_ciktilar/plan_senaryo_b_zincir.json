@@ -1,0 +1,164 @@
+{
+ "plan": [
+  {
+   "tarih": "2026-11-16",
+   "ders": "Diferansiyel Denklemler",
+   "gorev": "Birinci ve ikinci dereceden diferansiyel denklemler için formül tekrarı yap",
+   "saat": 3.0
+  },
+  {
+   "tarih": "2026-11-16",
+   "ders": "Veri Yapıları",
+   "gorev": "Bağlı liste ve yığın veri yapılarını kodlayarak kod doğruluğunu sağla (1. Kısım)",
+   "saat": 1.0
+  },
+  {
+   "tarih": "2026-11-17",
+   "ders": "Veri Yapıları",
+   "gorev": "Bağlı liste ve yığın veri yapılarını kodlayarak kod doğruluğunu sağla (2. Kısım)",
+   "saat": 3.0
+  },
+  {
+   "tarih": "2026-11-17",
+   "ders": "Diferansiyel Denklemler",
+   "gorev": "Çıkmış soruları çözerek pratik yap ve eksik konuları kapat (1. Kısım)",
+   "saat": 1.0
+  },
+  {
+   "tarih": "2026-11-18",
+   "ders": "Diferansiyel Denklemler",
+   "gorev": "Çıkmış soruları çözerek pratik yap ve eksik konuları kapat (2. Kısım)",
+   "saat": 2.0
+  },
+  {
+   "tarih": "2026-11-18",
+   "ders": "Veri Yapıları",
+   "gorev": "Fonksiyonların zaman karmaşıklığı analizini (Big-O) yap ve raporla",
+   "saat": 2.0
+  },
+  {
+   "tarih": "2026-11-19",
+   "ders": "Veri Yapıları",
+   "gorev": "Fonksiyonların zaman karmaşıklığı analizini (Big-O) yap ve raporla (Kalan)",
+   "saat": 0.5
+  },
+  {
+   "tarih": "2026-11-19",
+   "ders": "Yapay Zeka Etiği",
+   "gorev": "Algoritmik yanlılık üzerine verilen makaleyi oku ve önemli noktaları not al",
+   "saat": 2.0
+  },
+  {
+   "tarih": "2026-11-19",
+   "ders": "Veri Yapıları",
+   "gorev": "Kod okunabilirliğini artırmak için yorum satırları ekle ve formatı düzenle (1. Kısım)",
+   "saat": 1.5
+  },
+  {
+   "tarih": "2026-11-20",
+   "ders": "Yapay Zeka Etiği",
+   "gorev": "1 sayfalık eleştirel değerlendirme yazısını kurallara uygun şekilde yaz",
+   "saat": 2.5
+  },
+  {
+   "tarih": "2026-11-21",
+   "ders": "Yapay Zeka Etiği",
+   "gorev": "Kaynak göstermeleri kontrol et ve yazıyı Canvas'a yükle",
+   "saat": 1.0
+  }
+ ],
+ "notlar": [
+  "Günde 4 saatlik çalışma sınırına uyarak iş yükünü dengeli bir şekilde dağıttık.",
+  "Diferansiyel denklemler sınavından önceki günleri pratik yaparak verimli değerlendir.",
+  "Veri Yapıları ödevini son teslim tarihinden bir gün önce bitirerek riski azalt.",
+  "Yapay Zeka Etiği görevlerini erken tamamlayıp son günü dinlenmeye ayır."
+ ],
+ "gorevler": [
+  {
+   "ders": "Veri Yapıları",
+   "gorev": "Bağlı liste ve yığın veri yapılarını kodlayarak kod doğruluğunu sağla",
+   "tahmini_saat": 4.0,
+   "son_tarih": "2026-11-18"
+  },
+  {
+   "ders": "Veri Yapıları",
+   "gorev": "Fonksiyonların zaman karmaşıklığı analizini (Big-O) yap ve raporla",
+   "tahmini_saat": 2.5,
+   "son_tarih": "2026-11-19"
+  },
+  {
+   "ders": "Veri Yapıları",
+   "gorev": "Kod okunabilirliğini artırmak için yorum satırları ekle ve formatı düzenle",
+   "tahmini_saat": 1.5,
+   "son_tarih": "2026-11-20"
+  },
+  {
+   "ders": "Diferansiyel Denklemler",
+   "gorev": "Birinci ve ikinci dereceden diferansiyel denklemler için formül tekrarı yap",
+   "tahmini_saat": 3.0,
+   "son_tarih": "2026-11-17"
+  },
+  {
+   "ders": "Diferansiyel Denklemler",
+   "gorev": "Çıkmış soruları çözerek pratik yap ve eksik konuları kapat",
+   "tahmini_saat": 3.0,
+   "son_tarih": "2026-11-18"
+  },
+  {
+   "ders": "Yapay Zeka Etiği",
+   "gorev": "Algoritmik yanlılık üzerine verilen makaleyi oku ve önemli noktaları not al",
+   "tahmini_saat": 2.0,
+   "son_tarih": "2026-11-20"
+  },
+  {
+   "ders": "Yapay Zeka Etiği",
+   "gorev": "1 sayfalık eleştirel değerlendirme yazısını kurallara uygun şekilde yaz",
+   "tahmini_saat": 2.5,
+   "son_tarih": "2026-11-22"
+  },
+  {
+   "ders": "Yapay Zeka Etiği",
+   "gorev": "Kaynak göstermeleri kontrol et ve yazıyı Canvas'a yükle",
+   "tahmini_saat": 1.0,
+   "son_tarih": "2026-11-23"
+  }
+ ],
+ "ihlaller": [],
+ "adimlar": [
+  {
+   "adim": "1-çıkarım (vy_odev3)",
+   "latency": 6.4,
+   "in": 2029,
+   "out": 207,
+   "cikti": "{\"ders\": \"Veri Yapıları\", \"tur\": \"odev\", \"baslik\": \"Ödev 3 – Bağlı listeler ve yığın (stack)\", \"son_tarih\": \"2026-11-20\", \"saat\": \"23:59\", \"teslim_yontemi\": \"Canvas\", \"teslim_adresi\": null, \"grup_buyuklugu_max\": 3, \"gereksinimler\": [\"Bağlı listeler ve yığın konularını kapsayan ödevin hazırlanması\"], \"degerlendirme\": [{\"kriter\": \"Kod doğruluğu\", \"puan\": 50}, {\"kriter\": \"Zaman karmaşıklığı analizi\", \"puan\": 30}, {\"kriter\": \"Kod okunabilirliği\", \"puan\": 20}], \"onemli_notlar\": [\"Geç teslimler kabul edilmeyecektir\"]}"
+  },
+  {
+   "adim": "1-çıkarım (dd_vize)",
+   "latency": 1.05,
+   "in": 2016,
+   "out": 189,
+   "cikti": "{\"ders\": \"Diferansiyel Denklemler\", \"tur\": \"sinav\", \"baslik\": \"Vize Sınavı Tarih Değişikliği\", \"son_tarih\": \"2026-11-19\", \"saat\": \"10:30\", \"teslim_yontemi\": \"yazılı sınav\", \"teslim_adresi\": \"A-101 ve A-102 numaralı salonlar\", \"grup_buyuklugu_max\": null, \"gereksinimler\": [\"Sınava öğrenci kimlik kartı ile gelmek\"], \"degerlendirme\": [], \"onemli_notlar\": [\"Sınav salon yoğunluğu nedeniyle 19 Kasım Perşembe gününe ertelenmiştir.\", \"Sınav süresi 90 dakikadır.\"]}"
+  },
+  {
+   "adim": "1-çıkarım (yze_makale)",
+   "latency": 1.33,
+   "in": 2016,
+   "out": 209,
+   "cikti": "{\"ders\": \"Yapay Zeka Etiği\", \"tur\": \"odev\", \"baslik\": \"Makale Okuma Ödevi\", \"son_tarih\": \"2026-11-23\", \"saat\": \"09:00\", \"teslim_yontemi\": \"Canvas\", \"teslim_adresi\": null, \"grup_buyuklugu_max\": 2, \"gereksinimler\": [\"Algoritmik yanlılık üzerine olan makaleyi okumak\", \"1 sayfalık değerlendirme yazısı hazırlamak\", \"Yazıyı Canvas'a yüklemek\"], \"degerlendirme\": [{\"kriter\": \"İçerik\", \"puan\": 70}, {\"kriter\": \"Yazım ve kaynak gösterme\", \"puan\": 30}], \"onemli_notlar\": [\"Ödev bireysel veya en fazla 2 kişilik gruplar halinde hazırlanabilir\"]}"
+  },
+  {
+   "adim": "2-görev ayrıştırma",
+   "latency": 12.37,
+   "in": 907,
+   "out": 658,
+   "cikti": "{\n  \"gorevler\": [\n    {\n      \"ders\": \"Veri Yapıları\",\n      \"gorev\": \"Bağlı liste ve yığın veri yapılarını kodlayarak kod doğruluğunu sağla\",\n      \"tahmini_saat\": 4.0,\n      \"son_tarih\": \"2026-11-18\"\n    },\n    {\n      \"ders\": \"Veri Yapıları\",\n      \"gorev\": \"Fonksiyonların zaman karmaşıklığı analizini (Big-O) yap ve raporla\",\n      \"tahmini_saat\": 2.5,\n      \"son_tarih\": \"2026-11-19\"\n    },\n    {\n      \"ders\": \"Veri Yapıları\",\n      \"gorev\": \"Kod okunabilirliğini artırmak için yorum satırları ekle ve formatı düzenle\",\n      \"tahmini_saat\": 1.5,\n      \"son_tarih\": \"2026-11-20\"\n    },\n    {\n      \"ders\": \"Diferansiyel Denklemler\",\n      \"gorev\": \"Birinci ve ikinci dereceden diferansiyel denklemler için formül tekrarı yap\",\n      \"tahmini_saat\": 3.0,\n      \"son_tarih\": \"2026-11-17\"\n    },\n    {\n      \"ders\": \"Diferansiyel Denklemler\",\n      \"gorev\": \"Çıkmış soruları çözerek pratik yap ve eksik konuları kapat\",\n      \"tahmini_saat\": 3.0,\n      \"son_tarih\": \"2026-11-18\"\n    },\n    {\n      \"ders\": \"Yapay Zeka Etiği\",\n      \"gorev\": \"Algoritmik yanlılık üzerine verilen makaleyi oku ve önemli noktaları not al\",\n      \"tahmini_saat\": 2.0,\n      \"son_tarih\": \"2026-11-20\"\n    },\n    {\n      \"ders\": \"Yapay Zeka Etiği\",\n      \"gorev\": \"1 sayfalık eleştirel değerlendirme yazısını kurallara uygun şekilde yaz\",\n      \"tahmini_saat\": 2.5,\n      \"son_tarih\": \"2026-11-22\"\n    },\n    {\n      \"ders\": \"Yapay Zeka Etiği\",\n      \"gorev\": \"Kaynak göstermeleri kontrol et ve yazıyı Canvas'a yükle\",\n      \"tahmini_saat\": 1.0,\n      \"son_tarih\": \"2026-11-23\"\n    }\n  ]\n}"
+  },
+  {
+   "adim": "3-takvimleme",
+   "latency": 6.52,
+   "in": 1066,
+   "out": 794,
+   "cikti": "{\"plan\": [{\"tarih\": \"2026-11-16\", \"ders\": \"Diferansiyel Denklemler\", \"gorev\": \"Birinci ve ikinci dereceden diferansiyel denklemler için formül tekrarı yap\", \"saat\": 3.0}, {\"tarih\": \"2026-11-16\", \"ders\": \"Veri Yapıları\", \"gorev\": \"Bağlı liste ve yığın veri yapılarını kodlayarak kod doğruluğunu sağla (1. Kısım)\", \"saat\": 1.0}, {\"tarih\": \"2026-11-17\", \"ders\": \"Veri Yapıları\", \"gorev\": \"Bağlı liste ve yığın veri yapılarını kodlayarak kod doğruluğunu sağla (2. Kısım)\", \"saat\": 3.0}, {\"tarih\": \"2026-11-17\", \"ders\": \"Diferansiyel Denklemler\", \"gorev\": \"Çıkmış soruları çözerek pratik yap ve eksik konuları kapat (1. Kısım)\", \"saat\": 1.0}, {\"tarih\": \"2026-11-18\", \"ders\": \"Diferansiyel Denklemler\", \"gorev\": \"Çıkmış soruları çözerek pratik yap ve eksik konuları kapat (2. Kısım)\", \"saat\": 2.0}, {\"tarih\": \"2026-11-18\", \"ders\": \"Veri Yapıları\", \"gorev\": \"Fonksiyonların zaman karmaşıklığı analizini (Big-O) yap ve raporla\", \"saat\": 2.0}, {\"tarih\": \"2026-11-19\", \"ders\": \"Veri Yapıları\", \"gorev\": \"Fonksiyonların zaman karmaşıklığı analizini (Big-O) yap ve raporla (Kalan)\", \"saat\": 0.5}, {\"tarih\": \"2026-11-19\", \"ders\": \"Yapay Zeka Etiği\", \"gorev\": \"Algoritmik yanlılık üzerine verilen makaleyi oku ve önemli noktaları not al\", \"saat\": 2.0}, {\"tarih\": \"2026-11-19\", \"ders\": \"Veri Yapıları\", \"gorev\": \"Kod okunabilirliğini artırmak için yorum satırları ekle ve formatı düzenle (1. Kısım)\", \"saat\": 1.5}, {\"tarih\": \"2026-11-20\", \"ders\": \"Yapay Zeka Etiği\", \"gorev\": \"1 sayfalık eleştirel değerlendirme yazısını kurallara uygun şekilde yaz\", \"saat\": 2.5}, {\"tarih\": \"2026-11-21\", \"ders\": \"Yapay Zeka Etiği\", \"gorev\": \"Kaynak göstermeleri kontrol et ve yazıyı Canvas'a yükle\", \"saat\": 1.0}], \"notlar\": [\"Günde 4 saatlik çalışma sınırına uyarak iş yükünü dengeli bir şekilde dağıttık.\", \"Diferansiyel denklemler sınavından önceki günleri pratik yaparak verimli değerlendir.\", \"Veri Yapıları ödevini son teslim tarihinden bir gün önce bitirerek riski azalt.\", \"Yapay Zeka Etiği görevlerini erken tamamlayıp son günü dinlenmeye ayır.\"]}"
+  }
+ ]
+}

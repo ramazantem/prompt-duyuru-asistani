@@ -1,0 +1,41 @@
+duyuru_tarihi: 2026-12-20
+Prompt Engineering – Dönem Projesi Duyurusu
+
+Dönem projesi kapsamında öğrencilerin büyük dil modellerini (LLM) ve Prompt Engineering tekniklerini kullanarak gerçek bir probleme yönelik, yapay zeka destekli işlevsel bir uygulama geliştirmeleri beklenmektedir.
+
+Projeler bireysel veya en fazla iki kişilik gruplar halinde gerçekleştirilebilir.
+
+Tematik Alanlar
+Eğitim, sağlık, hukuk, finans, insan kaynakları, akademik araştırma, yazılım geliştirme, içerik üretimi, müşteri hizmetleri, oyun ve interaktif simülasyonlar, akıllı asistanlar ve yapay zeka ajanları.
+
+Proje Gereksinimleri
+- Gerçek bir problemin ve kullanım senaryosunun belirlenmesi.
+- Uygun bir büyük dil modelinin seçilmesi.
+- En az üç farklı Prompt Engineering tekniğinin uygulanması.
+- Sistem promptlarının tasarlanması.
+- Model çıktılarının farklı senaryolar üzerinden test edilmesi.
+- Promptların iyileştirilmesi ve sonuçların karşılaştırılması.
+- Yapay zeka destekli, çalışan bir web uygulamasının geliştirilmesi.
+
+Zero-shot, Few-shot, Role Prompting, Structured Output, Prompt Chaining, RAG ve Tool Calling gibi yöntemlerden projeye uygun olanlar kullanılabilir.
+
+Vibe Coding ve üretken yapay zeka araçlarının kullanımı serbesttir. Öğrencilerin geliştirdikleri sisteme ve kullandıkları Prompt Engineering tekniklerine hakim olmaları beklenmektedir.
+
+Değerlendirme Kriterleri
+Kriter | Puan
+Problem tanımı ve özgünlük | 10
+Prompt tasarımı | 20
+Prompt Engineering tekniklerinin uygulanması | 20
+Test ve çıktı değerlendirme | 15
+Prompt optimizasyonu | 15
+Uygulamanın işlevselliği ve kullanıcı arayüzü | 20
+Toplam | 100
+
+Proje Teslimi
+Projenin kaynak kodları, kullanılan promptlar, test sonuçları, proje raporu ve README.md dosyası GitHub reposunda bulunmalıdır.
+Son teslim: 30 Aralık 2026, saat 09.00
+Teslim adresi: eisenkul@iuc.edu.tr
+E-posta içeriğinde proje adı, grup üyelerinin adları, soyadları, öğrenci numaraları ve erişilebilir GitHub repo bağlantısı bulunmalıdır. Dosya eki gönderilmemelidir. Her grup için tek teslim yeterlidir.
+
+Başarılar dilerim.
+Doç. Dr. M. Erdem İsenkul

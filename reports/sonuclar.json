@@ -1,0 +1,3722 @@
+{
+ "meta": {
+  "model": "gemini-3.5-flash-lite",
+  "tarih": "2026-12-21 14:32",
+  "llm_cagrisi": 97,
+  "sure_sn": 829.2,
+  "mock": false
+ },
+ "sonuclar": {
+  "cikarim": {
+   "v1": {
+    "ad": "Zero-shot (temel)",
+    "alan_dogrulugu": 0.5833,
+    "alan_bazinda": {
+     "ders": 1.0,
+     "tur": 0.0,
+     "son_tarih": 0.0833,
+     "saat": 0.9167,
+     "teslim_adresi": 0.75,
+     "grup_buyuklugu_max": 0.8333,
+     "degerlendirme_toplam": 0.5
+    },
+    "tam_dogru_duyuru": 0.0,
+    "json_gecerli": 1.0,
+    "sema_gecerli": 0.0,
+    "uydurma_toplam": 2,
+    "duzeltme_turu": 0,
+    "ort_sure_sn": 5.02,
+    "ort_token": 563,
+    "vakalar": [
+     {
+      "id": "ml_proje",
+      "skor": {
+       "ders": true,
+       "tur": false,
+       "son_tarih": false,
+       "saat": true,
+       "teslim_adresi": true,
+       "grup_buyuklugu_max": true,
+       "degerlendirme_toplam": false
+      },
+      "uydurma": 0,
+      "json_ok": true,
+      "schema_ok": false,
+      "llm_calls": 1,
+      "latency": 6.71,
+      "tokens": 1086,
+      "tahmin": {
+       "ders": "Introduction to Machine Learning",
+       "tur": "Dönem Projesi",
+       "baslik": "Dönem Projesi Duyurusu",
+       "son_tarih": "25 Aralık 2026",
+       "saat": "14.00",
+       "teslim_yontemi": "GitHub reposu linkinin e-posta ile gönderilmesi (Dosya eki gönderilmemelidir, her grup için tek teslim yeterlidir)",
+       "teslim_adresi": "eisenkul@iuc.edu.tr",
+       "grup_buyuklugu_max": 2,
+       "gereksinimler": [
+        "Kaggle üzerinden uygun bir veri setinin seçilmesi",
+        "Problem tanımı ve veri ön işleme",
+        "En az üç farklı makine öğrenmesi algoritmasının uygulanması",
+        "Hiperparametre optimizasyonu",
+        "Model performanslarının karşılaştırılması ve yorumlanması",
+        "Eğitilen modelin çalışan bir web uygulamasına entegre edilmesi",
+        "Proje kaynak kodları, Kaggle veri seti bağlantısı, proje raporu ve README.md dosyası GitHub reposunda bulunmalıdır",
+        "E-posta içeriğinde proje adı, grup üyelerinin adları, soyadları, öğrenci numaraları ve erişilebilir GitHub repo bağlantısı bulunmalıdır"
+       ],
+       "degerlendirme": {
+        "Problem tanımı ve veri seti seçimi": "10 Puan",
+        "Veri ön işleme": "10 Puan",
+        "Model geliştirme": "20 Puan",
+        "Hiperparametre optimizasyonu": "10 Puan",
+        "Model değerlendirme ve karşılaştırma": "15 Puan",
+        "Web uygulaması ve kullanıcı arayüzü": "20 Puan",
+        "Teknik hakimiyet": "15 Puan",
+        "Toplam": "100 Puan"
+       },
+       "onemli_notlar": "Vibe Coding ve üretken yapay zeka araçlarının kullanımı serbesttir. Ancak öğrencilerin kullanılan yöntemlere ve geliştirdikleri uygulamanın çalışma mantığına hakim olmaları gerekmektedir."
+      },
+      "beklenen": {
+       "ders": "Introduction to Machine Learning",
+       "tur": "proje",
+       "son_tarih": "2026-12-25",
+       "saat": "14:00",
+       "teslim_adresi": [
+        "eisenkul@iuc.edu.tr"
+       ],
+       "grup_buyuklugu_max": 2,
+       "degerlendirme_toplam": 100
+      }
+     },
+     {
+      "id": "pe_proje",
+      "skor": {
+       "ders": true,
+       "tur": false,
+       "son_tarih": false,
+       "saat": true,
+       "teslim_adresi": true,
+       "grup_buyuklugu_max": true,
+       "degerlendirme_toplam": false
+      },
+      "uydurma": 0,
+      "json_ok": true,
+      "schema_ok": false,
+      "llm_calls": 1,
+      "latency": 1.51,
+      "tokens": 1190,
+      "tahmin": {
+       "ders": "Prompt Engineering",
+       "tur": "Dönem Projesi",
+       "baslik": "Prompt Engineering – Dönem Projesi Duyurusu",
+       "son_tarih": "30 Aralık 2026",
+       "saat": "09.00",
+       "teslim_yontemi": "GitHub reposu ve e-posta ile bildirim (dosya eki gönderilmemelidir, her grup için tek teslim yeterlidir)",
+       "teslim_adresi": "eisenkul@iuc.edu.tr",
+       "grup_buyuklugu_max": 2,
+       "gereksinimler": [
+        "Gerçek bir problemin ve kullanım senaryosunun belirlenmesi",
+        "Uygun bir büyük dil modelinin seçilmesi",
+        "En az üç farklı Prompt Engineering tekniğinin uygulanması",
+        "Sistem promptlarının tasarlanması",
+        "Model çıktılarının farklı senaryolar üzerinden test edilmesi",
+        "Promptların iyileştirilmesi ve sonuçların karşılaştırılması",
+        "Yapay zeka destekli, çalışan bir web uygulamasının geliştirilmesi"
+       ],
+       "değerlendirme": {
+        "Problem tanımı ve özgünlük": "10 puan",
+        "Prompt tasarımı": "20 puan",
+        "Prompt Engineering tekniklerinin uygulanması": "20 puan",
+        "Test ve çıktı değerlendirme": "15 puan",
+        "Prompt optimizasyonu": "15 puan",
+        "Uygulamanın işlevselliği ve kullanıcı arayüzü": "20 puan",
+        "Toplam": "100 puan"
+       },
+       "onemli_notlar": [
+        "Projeler bireysel veya en fazla iki kişilik gruplar halinde gerçekleştirilebilir.",
+        "Zero-shot, Few-shot, Role Prompting, Structured Output, Prompt Chaining, RAG ve Tool Calling gibi yöntemlerden uygun olanlar kullanılabilir.",
+        "Vibe Coding ve üretken yapay zeka araçlarının kullanımı serbesttir.",
+        "Öğrencilerin geliştirdikleri sisteme ve kullandıkları tekniklere hakim olmaları beklenmektedir.",
+        "GitHub reposunda kaynak kodları, kullanılan promptlar, test sonuçları, proje raporu ve README.md dosyası bulunmalıdır.",
+        "E-posta içeriğinde proje adı, grup üyelerinin adları, soyadları, öğrenci numaraları ve erişilebilir GitHub repo bağlantısı bulunmalıdır."
+       ]
+      },
+      "beklenen": {
+       "ders": "Prompt Engineering",
+       "tur": "proje",
+       "son_tarih": "2026-12-30",
+       "saat": "09:00",
+       "teslim_adresi": [
+        "eisenkul@iuc.edu.tr"
+       ],
+       "grup_buyuklugu_max": 2,
+       "degerlendirme_toplam": 100
+      }
+     },
+     {
+      "id": "ml_final",
+      "skor": {
+       "ders": true,
+       "tur": false,
+       "son_tarih": false,
+       "saat": true,
+       "teslim_adresi": true,
+       "grup_buyuklugu_max": false,
+       "degerlendirme_toplam": true
+      },
+      "uydurma": 0,
+      "json_ok": true,
+      "schema_ok": false,
+      "llm_calls": 1,
+      "latency": 4.85,
+      "tokens": 579,
+      "tahmin": {
+       "ders": "Introduction to Machine Learning",
+       "tur": "Final Sınavı",
+       "baslik": "Introduction to Machine Learning – Final Sınavı Duyurusu",
+       "son_tarih": "25 Aralık 2026",
+       "saat": "14.00",
+       "teslim_yontemi": null,
+       "teslim_adresi": null,
+       "grup_buyuklugu_max": "Bireysel (1)",
+       "gereksinimler": [
+        "Dönem projesi kapsamında uygulanması beklenen makine öğrenmesi yöntemleri ve proje geliştirme süreçlerine hakim olunması",
+        "Kullanılan algoritmalara, yöntemlere ve geliştirilen sistemin çalışma mantığına hakim olunması"
+       ],
+       "degerlendirme": "Yazılı ve bireysel sınav (Ortak sınav soruları)",
+       "onemli_notlar": [
+        "Sınav soruları tüm öğrenciler için ortak olacaktır, öğrenciye veya projeye özel soru sorulmayacaktır.",
+        "Proje geliştirme sürecinde Vibe Coding ve yapay zeka araçlarının kullanımı serbesttir.",
+        "Dönem projesinin aynı zamanda final sınavına yönelik bir hazırlık çalışması olarak değerlendirilmesi önemlidir."
+       ]
+      },
+      "beklenen": {
+       "ders": "Introduction to Machine Learning",
+       "tur": "sinav",
+       "son_tarih": "2026-12-25",
+       "saat": "14:00",
+       "teslim_adresi": null,
+       "grup_buyuklugu_max": 1,
+       "degerlendirme_toplam": null
+      }
+     },
+     {
+      "id": "pe_final",
+      "skor": {
+       "ders": true,
+       "tur": false,
+       "son_tarih": false,
+       "saat": true,
+       "teslim_adresi": true,
+       "grup_buyuklugu_max": false,
+       "degerlendirme_toplam": true
+      },
+      "uydurma": 0,
+      "json_ok": true,
+      "schema_ok": false,
+      "llm_calls": 1,
+      "latency": 6.16,
+      "tokens": 587,
+      "tahmin": {
+       "ders": "Prompt Engineering",
+       "tur": "Final Sınavı",
+       "baslik": "Final Sınavı Duyurusu",
+       "son_tarih": "30 Aralık 2026",
+       "saat": "09.00",
+       "teslim_yontemi": null,
+       "teslim_adresi": null,
+       "grup_buyuklugu_max": null,
+       "gereksinimler": [
+        "Kullanılan büyük dil modellerine hakimiyet",
+        "Prompt Engineering tekniklerine hakimiyet",
+        "Sistem promptlarına hakimiyet",
+        "Prompt tasarım ve optimizasyon süreçlerine hakimiyet",
+        "Model çıktılarının değerlendirilmesine hakimiyet",
+        "Geliştirilen uygulamanın çalışma mantığına hakimiyet"
+       ],
+       "degerlendirme": "Yazılı ve bireysel sınav (geliştirilen dönem projelerine yönelik sorular)",
+       "onemli_notlar": [
+        "Proje geliştirme sürecinde Vibe Coding ve yapay zeka araçlarının kullanımı serbesttir.",
+        "Grup çalışmalarında her öğrenci projenin tamamından bireysel olarak sorumludur.",
+        "Dönem projesi aynı zamanda final sınavına hazırlık niteliğindedir."
+       ]
+      },
+      "beklenen": {
+       "ders": "Prompt Engineering",
+       "tur": "sinav",
+       "son_tarih": "2026-12-30",
+       "saat": "09:00",
+       "teslim_adresi": null,
+       "grup_buyuklugu_max": 1,
+       "degerlendirme_toplam": null
+      }
+     },
+     {
+      "id": "vy_odev3",
+      "skor": {
+       "ders": true,
+       "tur": false,
+       "son_tarih": false,
+       "saat": true,
+       "teslim_adresi": false,
+       "grup_buyuklugu_max": true,
+       "degerlendirme_toplam": false
+      },
+      "uydurma": 1,
+      "json_ok": true,
+      "schema_ok": false,
+      "llm_calls": 1,
+      "latency": 4.39,
+      "tokens": 442,
+      "tahmin": {
+       "ders": "Veri Yapıları",
+       "tur": "Ödev",
+       "baslik": "Ödev 3",
+       "son_tarih": "Önümüzdeki hafta Cuma",
+       "saat": "23.59",
+       "teslim_yontemi": "Canvas üzerinden",
+       "teslim_adresi": "Canvas",
+       "grup_buyuklugu_max": 3,
+       "gereksinimler": [
+        "Bağlı listeler ve yığın (stack) konularını kapsama"
+       ],
+       "değerlendirme": {
+        "kod_dogrulugu": "50 puan",
+        "zaman_karmasikligi_analizi": "30 puan",
+        "kod_okunabilirligi": "20 puan"
+       },
+       "onemli_notlar": [
+        "Geç teslimler kabul edilmeyecektir."
+       ]
+      },
+      "beklenen": {
+       "ders": "Veri Yapıları",
+       "tur": "odev",
+       "son_tarih": "2026-11-20",
+       "saat": "23:59",
+       "teslim_adresi": null,
+       "grup_buyuklugu_max": 3,
+       "degerlendirme_toplam": 100
+      }
+     },
+     {
+      "id": "dd_vize",
+      "skor": {
+       "ders": true,
+       "tur": false,
+       "son_tarih": false,
+       "saat": true,
+       "teslim_adresi": false,
+       "grup_buyuklugu_max": true,
+       "degerlendirme_toplam": true
+      },
+      "uydurma": 0,
+      "json_ok": true,
+      "schema_ok": false,
+      "llm_calls": 1,
+      "latency": 2.02,
+      "tokens": 447,
+      "tahmin": {
+       "ders": "Diferansiyel Denklemler",
+       "tur": "Vize Sınavı",
+       "baslik": "Vize Sınavı Tarih Değişikliği",
+       "son_tarih": "19 Kasım Perşembe",
+       "saat": "10:30",
+       "teslim_yontemi": null,
+       "teslim_adresi": null,
+       "grup_buyuklugu_max": null,
+       "gereksinimler": [
+        "Öğrenci kimlik kartı ile gelinmesi zorunludur."
+       ],
+       "degerlendirme": null,
+       "onemli_notlar": [
+        "Daha önce 12 Kasım Perşembe günü yapılacağı duyurulan vize sınavı, salon yoğunluğu nedeniyle ertelenmiştir.",
+        "Sınav A-101 ve A-102 numaralı salonlarda yapılacaktır.",
+        "Sınav süresi 90 dakikadır."
+       ]
+      },
+      "beklenen": {
+       "ders": "Diferansiyel Denklemler",
+       "tur": "sinav",
+       "son_tarih": "2026-11-19",
+       "saat": "10:30",
+       "teslim_adresi": [
+        "a-101",
+        "a-102"
+       ],
+       "grup_buyuklugu_max": null,
+       "degerlendirme_toplam": null
+      }
+     },
+     {
+      "id": "bm_notlar",
+      "skor": {
+       "ders": true,
+       "tur": false,
+       "son_tarih": true,
+       "saat": true,
+       "teslim_adresi": true,
+       "grup_buyuklugu_max": true,
+       "degerlendirme_toplam": true
+      },
+      "uydurma": 0,
+      "json_ok": true,
+      "schema_ok": false,
+      "llm_calls": 1,
+      "latency": 7.74,
+      "tokens": 391,
+      "tahmin": {
+       "ders": "Bilgisayar Mimarisi",
+       "tur": "Ders Notu / Hazırlık",
+       "baslik": "5. Hafta Ders Notları",
+       "son_tarih": null,
+       "saat": null,
+       "teslim_yontemi": null,
+       "teslim_adresi": null,
+       "grup_buyuklugu_max": null,
+       "gereksinimler": [
+        "Ders öncesi kitabın 4. bölümüne göz atılması önerilir."
+       ],
+       "degerlendirme": null,
+       "onemli_notlar": "Sorular için ofis saatleri: Salı 13.00-15.00 arası."
+      },
+      "beklenen": {
+       "ders": "Bilgisayar Mimarisi",
+       "tur": "diger",
+       "son_tarih": null,
+       "saat": null,
+       "teslim_adresi": null,
+       "grup_buyuklugu_max": null,
+       "degerlendirme_toplam": null
+      }
+     },
+     {
+      "id": "oi_quiz",
+      "skor": {
+       "ders": true,
+       "tur": false,
+       "son_tarih": false,
+       "saat": true,
+       "teslim_adresi": true,
+       "grup_buyuklugu_max": true,
+       "degerlendirme_toplam": true
+      },
+      "uydurma": 0,
+      "json_ok": true,
+      "schema_ok": false,
+      "llm_calls": 1,
+      "latency": 6.25,
+      "tokens": 338,
+      "tahmin": {
+       "ders": "Olasılık ve İstatistik",
+       "tur": "Kısa Sınav",
+       "baslik": "Kısa Sınav",
+       "son_tarih": "3 Aralık",
+       "saat": null,
+       "teslim_yontemi": null,
+       "teslim_adresi": null,
+       "grup_buyuklugu_max": null,
+       "gereksinimler": "Hesap makinesi",
+       "degerlendirme": "4. ve 5. bölümler (koşullu olasılık ve Bayes teoremi)",
+       "onemli_notlar": "Sınav 20 dakika sürecektir. Telefon kullanımı yasaktır."
+      },
+      "beklenen": {
+       "ders": "Olasılık ve İstatistik",
+       "tur": "sinav",
+       "son_tarih": "2026-12-03",
+       "saat": null,
+       "teslim_adresi": null,
+       "grup_buyuklugu_max": null,
+       "degerlendirme_toplam": null
+      }
+     },
+     {
+      "id": "se_lab4",
+      "skor": {
+       "ders": true,
+       "tur": false,
+       "son_tarih": false,
+       "saat": false,
+       "teslim_adresi": true,
+       "grup_buyuklugu_max": true,
+       "degerlendirme_toplam": false
+      },
+      "uydurma": 0,
+      "json_ok": true,
+      "schema_ok": false,
+      "llm_calls": 1,
+      "latency": 5.38,
+      "tokens": 400,
+      "tahmin": {
+       "ders": "Software Engineering",
+       "tur": "Lab Report",
+       "baslik": "Lab Report 4 (UML diagrams for the library management case study)",
+       "son_tarih": "Dec 18, 2026",
+       "saat": "11:59 PM",
+       "teslim_yontemi": "Canvas",
+       "teslim_adresi": null,
+       "grup_buyuklugu_max": 1,
+       "gereksinimler": [
+        "Class diagram",
+        "Sequence diagram"
+       ],
+       "degerlendirme": {
+        "Class diagram": "40 pts",
+        "Sequence diagram": "40 pts",
+        "Formatting and clarity": "20 pts"
+       },
+       "onemli_notlar": "Late submissions will receive a 20% penalty per day."
+      },
+      "beklenen": {
+       "ders": "Software Engineering",
+       "tur": "odev",
+       "son_tarih": "2026-12-18",
+       "saat": "23:59",
+       "teslim_adresi": null,
+       "grup_buyuklugu_max": 1,
+       "degerlendirme_toplam": 100
+      }
+     },
+     {
+      "id": "mp_sunum",
+      "skor": {
+       "ders": true,
+       "tur": false,
+       "son_tarih": false,
+       "saat": true,
+       "teslim_adresi": true,
+       "grup_buyuklugu_max": true,
+       "degerlendirme_toplam": false
+      },
+      "uydurma": 0,
+      "json_ok": true,
+      "schema_ok": false,
+      "llm_calls": 1,
+      "latency": 6.3,
+      "tokens": 495,
+      "tahmin": {
+       "ders": "Mobil Programlama",
+       "tur": "Final Projesi Sunumu",
+       "baslik": "Final Projesi Sunumları",
+       "son_tarih": "04.01.2027",
+       "saat": "13:30",
+       "teslim_yontemi": "E-posta",
+       "teslim_adresi": "mobil.programlama@universite.edu.tr",
+       "grup_buyuklugu_max": 4,
+       "gereksinimler": [
+        "10 dakika sunum yapılması",
+        "Uygulamanın canlı olarak gösterilmesi",
+        "Sunum dosyalarının sunumdan bir gün önce e-posta ile gönderilmesi"
+       ],
+       "degerlendirme": {
+        "sunum": 30,
+        "canli_demo": 40,
+        "soru_cevap": 30
+       },
+       "onemli_notlar": [
+        "Sunumlar B-204 numaralı laboratuvarda yapılacaktır.",
+        "Öğr. Gör. Emre Şahin"
+       ]
+      },
+      "beklenen": {
+       "ders": "Mobil Programlama",
+       "tur": "proje",
+       "son_tarih": "2027-01-05",
+       "saat": "13:30",
+       "teslim_adresi": [
+        "b-204",
+        "mobil.programlama@universite.edu.tr"
+       ],
+       "grup_buyuklugu_max": 4,
+       "degerlendirme_toplam": 100
+      }
+     },
+     {
+      "id": "lc_odev5",
+      "skor": {
+       "ders": true,
+       "tur": false,
+       "son_tarih": false,
+       "saat": true,
+       "teslim_adresi": true,
+       "grup_buyuklugu_max": true,
+       "degerlendirme_toplam": true
+      },
+      "uydurma": 0,
+      "json_ok": true,
+      "schema_ok": false,
+      "llm_calls": 1,
+      "latency": 5.24,
+      "tokens": 388,
+      "tahmin": {
+       "ders": "Lineer Cebir",
+       "tur": "Ödev",
+       "baslik": "Ödev 5 (özdeğerler ve özvektörler)",
+       "son_tarih": "8 Ocak Cuma",
+       "saat": "12.00",
+       "teslim_yontemi": "El yazısıyla hazırlayıp elden teslim",
+       "teslim_adresi": "Bölüm sekreterliği (C Blok, 2. kat)",
+       "grup_buyuklugu_max": 1,
+       "gereksinimler": [
+        "El yazısıyla hazırlanmalıdır"
+       ],
+       "degerlendirme": "Kopya tespit edilen ödevler sıfır ile değerlendirilecektir.",
+       "onemli_notlar": [
+        "Ödev bireyseldir."
+       ]
+      },
+      "beklenen": {
+       "ders": "Lineer Cebir",
+       "tur": "odev",
+       "son_tarih": "2027-01-08",
+       "saat": "12:00",
+       "teslim_adresi": [
+        "sekreter",
+        "c blok"
+       ],
+       "grup_buyuklugu_max": 1,
+       "degerlendirme_toplam": null
+      }
+     },
+     {
+      "id": "yze_makale",
+      "skor": {
+       "ders": true,
+       "tur": false,
+       "son_tarih": false,
+       "saat": true,
+       "teslim_adresi": false,
+       "grup_buyuklugu_max": true,
+       "degerlendirme_toplam": false
+      },
+      "uydurma": 1,
+      "json_ok": true,
+      "schema_ok": false,
+      "llm_calls": 1,
+      "latency": 3.66,
+      "tokens": 417,
+      "tahmin": {
+       "ders": "Yapay Zeka Etiği",
+       "tur": "Makale Okuma Ödevi",
+       "baslik": "Algoritmik Yanlılık",
+       "son_tarih": "23 Kasım Pazartesi",
+       "saat": "09.00",
+       "teslim_yontemi": "Canvas'a yükleme",
+       "teslim_adresi": "Canvas",
+       "grup_buyuklugu_max": 2,
+       "gereksinimler": [
+        "Dosyalar bölümüne yüklenen makalenin okunması",
+        "1 sayfalık değerlendirme yazısı hazırlanması"
+       ],
+       "değerlendirme": {
+        "icerik": "70 puan",
+        "yazim_ve_kaynak_gosterme": "30 puan"
+       },
+       "onemli_notlar": null
+      },
+      "beklenen": {
+       "ders": "Yapay Zeka Etiği",
+       "tur": "odev",
+       "son_tarih": "2026-11-23",
+       "saat": "09:00",
+       "teslim_adresi": null,
+       "grup_buyuklugu_max": 2,
+       "degerlendirme_toplam": 100
+      }
+     }
+    ]
+   },
+   "v2": {
+    "ad": "Role + Structured Output",
+    "alan_dogrulugu": 0.9762,
+    "alan_bazinda": {
+     "ders": 1.0,
+     "tur": 1.0,
+     "son_tarih": 1.0,
+     "saat": 1.0,
+     "teslim_adresi": 1.0,
+     "grup_buyuklugu_max": 0.8333,
+     "degerlendirme_toplam": 1.0
+    },
+    "tam_dogru_duyuru": 0.8333,
+    "json_gecerli": 1.0,
+    "sema_gecerli": 1.0,
+    "uydurma_toplam": 2,
+    "duzeltme_turu": 0,
+    "ort_sure_sn": 4.9,
+    "ort_token": 1571,
+    "vakalar": [
+     {
+      "id": "ml_proje",
+      "skor": {
+       "ders": true,
+       "tur": true,
+       "son_tarih": true,
+       "saat": true,
+       "teslim_adresi": true,
+       "grup_buyuklugu_max": true,
+       "degerlendirme_toplam": true
+      },
+      "uydurma": 0,
+      "json_ok": true,
+      "schema_ok": true,
+      "llm_calls": 1,
+      "latency": 6.64,
+      "tokens": 2151,
+      "tahmin": {
+       "ders": "Introduction to Machine Learning",
+       "tur": "proje",
+       "baslik": "Dönem Projesi Duyurusu",
+       "son_tarih": "2026-12-25",
+       "saat": "14:00",
+       "teslim_yontemi": "GitHub ve e-posta",
+       "teslim_adresi": "eisenkul@iuc.edu.tr",
+       "grup_buyuklugu_max": 2,
+       "gereksinimler": [
+        "Kaggle üzerinden uygun bir veri setinin seçilmesi",
+        "Problem tanımı ve veri ön işleme",
+        "En az üç farklı makine öğrenmesi algoritmasının uygulanması",
+        "Hiperparametre optimizasyonu",
+        "Model performanslarının karşılaştırılması ve yorumlanması",
+        "Eğitilen modelin çalışan bir web uygulamasına entegre edilmesi",
+        "Proje kaynak kodları, Kaggle veri seti bağlantısı, proje raporu ve README.md dosyasının GitHub reposunda bulundurulması",
+        "E-posta içeriğinde proje adı, grup üyelerinin adları, soyadları, öğrenci numaraları ve erişilebilir GitHub repo bağlantısının gönderilmesi"
+       ],
+       "degerlendirme": [
+        {
+         "kriter": "Problem tanımı ve veri seti seçimi",
+         "puan": 10.0
+        },
+        {
+         "kriter": "Veri ön işleme",
+         "puan": 10.0
+        },
+        {
+         "kriter": "Model geliştirme",
+         "puan": 20.0
+        },
+        {
+         "kriter": "Hiperparametre optimizasyonu",
+         "puan": 10.0
+        },
+        {
+         "kriter": "Model değerlendirme ve karşılaştırma",
+         "puan": 15.0
+        },
+        {
+         "kriter": "Web uygulaması ve kullanıcı arayüzü",
+         "puan": 20.0
+        },
+        {
+         "kriter": "Teknik hakimiyet",
+         "puan": 15.0
+        }
+       ],
+       "onemli_notlar": [
+        "Vibe Coding ve üretken yapay zeka araçlarının kullanımı serbesttir ancak öğrencilerin kullanılan yöntemlere ve uygulamanın çalışma mantığına hakim olmaları gerekmektedir.",
+        "Dosya eki gönderilmemelidir.",
+        "Her grup için tek teslim yeterlidir."
+       ]
+      },
+      "beklenen": {
+       "ders": "Introduction to Machine Learning",
+       "tur": "proje",
+       "son_tarih": "2026-12-25",
+       "saat": "14:00",
+       "teslim_adresi": [
+        "eisenkul@iuc.edu.tr"
+       ],
+       "grup_buyuklugu_max": 2,
+       "degerlendirme_toplam": 100
+      }
+     },
+     {
+      "id": "pe_proje",
+      "skor": {
+       "ders": true,
+       "tur": true,
+       "son_tarih": true,
+       "saat": true,
+       "teslim_adresi": true,
+       "grup_buyuklugu_max": true,
+       "degerlendirme_toplam": true
+      },
+      "uydurma": 0,
+      "json_ok": true,
+      "schema_ok": true,
+      "llm_calls": 1,
+      "latency": 6.54,
+      "tokens": 2180,
+      "tahmin": {
+       "ders": "Prompt Engineering",
+       "tur": "proje",
+       "baslik": "Dönem Projesi Duyurusu",
+       "son_tarih": "2026-12-30",
+       "saat": "09:00",
+       "teslim_yontemi": "e-posta + GitHub",
+       "teslim_adresi": "eisenkul@iuc.edu.tr",
+       "grup_buyuklugu_max": 2,
+       "gereksinimler": [
+        "Gerçek bir problemin ve kullanım senaryosunun belirlenmesi",
+        "Uygun bir büyük dil modelinin seçilmesi",
+        "En az üç farklı Prompt Engineering tekniğinin uygulanması",
+        "Sistem promptlarının tasarlanması",
+        "Model çıktılarının farklı senaryolar üzerinden test edilmesi",
+        "Promptların iyileştirilmesi ve sonuçların karşılaştırılması",
+        "Yapay zeka destekli, çalışan bir web uygulamasının geliştirilmesi"
+       ],
+       "degerlendirme": [
+        {
+         "kriter": "Problem tanımı ve özgünlük",
+         "puan": 10.0
+        },
+        {
+         "kriter": "Prompt tasarımı",
+         "puan": 20.0
+        },
+        {
+         "kriter": "Prompt Engineering tekniklerinin uygulanması",
+         "puan": 20.0
+        },
+        {
+         "kriter": "Test ve çıktı değerlendirme",
+         "puan": 15.0
+        },
+        {
+         "kriter": "Prompt optimizasyonu",
+         "puan": 15.0
+        },
+        {
+         "kriter": "Uygulamanın işlevselliği ve kullanıcı arayüzü",
+         "puan": 20.0
+        }
+       ],
+       "onemli_notlar": [
+        "Vibe Coding ve üretken yapay zeka araçlarının kullanımı serbesttir.",
+        "Öğrencilerin geliştirdikleri sisteme ve kullandıkları Prompt Engineering tekniklerine hakim olmaları beklenmektedir.",
+        "Proje raporu ve README.md dosyası GitHub reposunda bulunmalıdır.",
+        "E-posta içeriğinde proje adı, grup üyelerinin adları, soyadları, öğrenci numaraları ve erişilebilir GitHub repo bağlantısı bulunmalıdır.",
+        "Dosya eki gönderilmemelidir.",
+        "Her grup için tek teslim yeterlidir."
+       ]
+      },
+      "beklenen": {
+       "ders": "Prompt Engineering",
+       "tur": "proje",
+       "son_tarih": "2026-12-30",
+       "saat": "09:00",
+       "teslim_adresi": [
+        "eisenkul@iuc.edu.tr"
+       ],
+       "grup_buyuklugu_max": 2,
+       "degerlendirme_toplam": 100
+      }
+     },
+     {
+      "id": "ml_final",
+      "skor": {
+       "ders": true,
+       "tur": true,
+       "son_tarih": true,
+       "saat": true,
+       "teslim_adresi": true,
+       "grup_buyuklugu_max": true,
+       "degerlendirme_toplam": true
+      },
+      "uydurma": 0,
+      "json_ok": true,
+      "schema_ok": true,
+      "llm_calls": 1,
+      "latency": 1.11,
+      "tokens": 1555,
+      "tahmin": {
+       "ders": "Introduction to Machine Learning",
+       "tur": "sinav",
+       "baslik": "Final Sınavı Duyurusu",
+       "son_tarih": "2026-12-25",
+       "saat": "14:00",
+       "teslim_yontemi": "yazılı sınav",
+       "teslim_adresi": null,
+       "grup_buyuklugu_max": 1,
+       "gereksinimler": [
+        "Dönem projesi kapsamında uygulanması beklenen makine öğrenmesi yöntemleri ve proje geliştirme süreçlerine çalışılması",
+        "Kullanılan algoritmalara, yöntemlere ve geliştirilen sistemin çalışma mantığına hakim olunması"
+       ],
+       "degerlendirme": [],
+       "onemli_notlar": [
+        "Sınav yazılı ve bireysel olarak gerçekleştirilecektir.",
+        "Tüm öğrenciler için ortak sınav soruları hazırlanacak olup öğrenciye veya projeye özel sorular sorulmayacaktır.",
+        "Proje geliştirme sürecinde Vibe Coding ve yapay zeka araçlarının kullanımı serbesttir.",
+        "Dönem projesinin final sınavına yönelik bir hazırlık çalışması olarak değerlendirilmesi önemlidir."
+       ]
+      },
+      "beklenen": {
+       "ders": "Introduction to Machine Learning",
+       "tur": "sinav",
+       "son_tarih": "2026-12-25",
+       "saat": "14:00",
+       "teslim_adresi": null,
+       "grup_buyuklugu_max": 1,
+       "degerlendirme_toplam": null
+      }
+     },
+     {
+      "id": "pe_final",
+      "skor": {
+       "ders": true,
+       "tur": true,
+       "son_tarih": true,
+       "saat": true,
+       "teslim_adresi": true,
+       "grup_buyuklugu_max": true,
+       "degerlendirme_toplam": true
+      },
+      "uydurma": 0,
+      "json_ok": true,
+      "schema_ok": true,
+      "llm_calls": 1,
+      "latency": 1.31,
+      "tokens": 1561,
+      "tahmin": {
+       "ders": "Prompt Engineering",
+       "tur": "sinav",
+       "baslik": "Final Sınavı Duyurusu",
+       "son_tarih": "2026-12-30",
+       "saat": "09:00",
+       "teslim_yontemi": "yazılı sınav",
+       "teslim_adresi": null,
+       "grup_buyuklugu_max": 1,
+       "gereksinimler": [
+        "Dönem projelerine yönelik sorulara hazırlanılması",
+        "Büyük dil modelleri, Prompt Engineering teknikleri, sistem promptları, prompt tasarım ve optimizasyon süreçlerine hakim olunması",
+        "Model çıktılarının değerlendirilmesi ve geliştirilen uygulamanın çalışma mantığına hakim olunması"
+       ],
+       "degerlendirme": [],
+       "onemli_notlar": [
+        "Sınav yazılı ve bireysel olarak gerçekleştirilecektir.",
+        "Proje geliştirme sürecinde Vibe Coding ve yapay zeka araçlarının kullanımı serbesttir.",
+        "Grup çalışmalarında her öğrenci projenin tamamından bireysel olarak sorumludur.",
+        "Dönem projesi final sınavına hazırlık niteliğindedir."
+       ]
+      },
+      "beklenen": {
+       "ders": "Prompt Engineering",
+       "tur": "sinav",
+       "son_tarih": "2026-12-30",
+       "saat": "09:00",
+       "teslim_adresi": null,
+       "grup_buyuklugu_max": 1,
+       "degerlendirme_toplam": null
+      }
+     },
+     {
+      "id": "vy_odev3",
+      "skor": {
+       "ders": true,
+       "tur": true,
+       "son_tarih": true,
+       "saat": true,
+       "teslim_adresi": true,
+       "grup_buyuklugu_max": true,
+       "degerlendirme_toplam": true
+      },
+      "uydurma": 0,
+      "json_ok": true,
+      "schema_ok": true,
+      "llm_calls": 1,
+      "latency": 8.12,
+      "tokens": 1474,
+      "tahmin": {
+       "ders": "Veri Yapıları",
+       "tur": "odev",
+       "baslik": "Ödev 3 Duyurusu",
+       "son_tarih": "2026-11-20",
+       "saat": "23:59",
+       "teslim_yontemi": "Canvas",
+       "teslim_adresi": null,
+       "grup_buyuklugu_max": 3,
+       "gereksinimler": [
+        "Bağlı listeler ve yığın konularını kapsayan ödevin hazırlanması",
+        "Canvas üzerinden teslim edilmesi"
+       ],
+       "degerlendirme": [
+        {
+         "kriter": "Kod doğruluğu",
+         "puan": 50.0
+        },
+        {
+         "kriter": "Zaman karmaşıklığı analizi",
+         "puan": 30.0
+        },
+        {
+         "kriter": "Kod okunabilirliği",
+         "puan": 20.0
+        }
+       ],
+       "onemli_notlar": [
+        "Geç teslimler kabul edilmeyecektir."
+       ]
+      },
+      "beklenen": {
+       "ders": "Veri Yapıları",
+       "tur": "odev",
+       "son_tarih": "2026-11-20",
+       "saat": "23:59",
+       "teslim_adresi": null,
+       "grup_buyuklugu_max": 3,
+       "degerlendirme_toplam": 100
+      }
+     },
+     {
+      "id": "dd_vize",
+      "skor": {
+       "ders": true,
+       "tur": true,
+       "son_tarih": true,
+       "saat": true,
+       "teslim_adresi": true,
+       "grup_buyuklugu_max": false,
+       "degerlendirme_toplam": true
+      },
+      "uydurma": 1,
+      "json_ok": true,
+      "schema_ok": true,
+      "llm_calls": 1,
+      "latency": 1.07,
+      "tokens": 1435,
+      "tahmin": {
+       "ders": "Diferansiyel Denklemler",
+       "tur": "sinav",
+       "baslik": "Vize Sınavı Tarih Değişikliği",
+       "son_tarih": "2026-11-19",
+       "saat": "10:30",
+       "teslim_yontemi": "yazılı sınav",
+       "teslim_adresi": "A-101 ve A-102 numaralı salonlar",
+       "grup_buyuklugu_max": 1,
+       "gereksinimler": [
+        "Sınava öğrenci kimlik kartı ile gelinmesi zorunludur."
+       ],
+       "degerlendirme": [],
+       "onemli_notlar": [
+        "Daha önce 12 Kasım Perşembe günü yapılacağı duyurulan vize sınavı, salon yoğunluğu nedeniyle 19 Kasım Perşembe gününe ertelenmiştir.",
+        "Sınav süresi 90 dakikadır."
+       ]
+      },
+      "beklenen": {
+       "ders": "Diferansiyel Denklemler",
+       "tur": "sinav",
+       "son_tarih": "2026-11-19",
+       "saat": "10:30",
+       "teslim_adresi": [
+        "a-101",
+        "a-102"
+       ],
+       "grup_buyuklugu_max": null,
+       "degerlendirme_toplam": null
+      }
+     },
+     {
+      "id": "bm_notlar",
+      "skor": {
+       "ders": true,
+       "tur": true,
+       "son_tarih": true,
+       "saat": true,
+       "teslim_adresi": true,
+       "grup_buyuklugu_max": true,
+       "degerlendirme_toplam": true
+      },
+      "uydurma": 0,
+      "json_ok": true,
+      "schema_ok": true,
+      "llm_calls": 1,
+      "latency": 10.63,
+      "tokens": 1377,
+      "tahmin": {
+       "ders": "Bilgisayar Mimarisi",
+       "tur": "diger",
+       "baslik": "5. Hafta Ders Notları",
+       "son_tarih": null,
+       "saat": null,
+       "teslim_yontemi": null,
+       "teslim_adresi": null,
+       "grup_buyuklugu_max": null,
+       "gereksinimler": [
+        "Ders gelmeden önce kitabın 4. bölümüne göz atın."
+       ],
+       "degerlendirme": [],
+       "onemli_notlar": [
+        "5. haftanın ders notları ve sunum dosyaları Dosyalar bölümüne yüklenmiştir.",
+        "Ofis saatleri: Salı 13.00-15.00"
+       ]
+      },
+      "beklenen": {
+       "ders": "Bilgisayar Mimarisi",
+       "tur": "diger",
+       "son_tarih": null,
+       "saat": null,
+       "teslim_adresi": null,
+       "grup_buyuklugu_max": null,
+       "degerlendirme_toplam": null
+      }
+     },
+     {
+      "id": "oi_quiz",
+      "skor": {
+       "ders": true,
+       "tur": true,
+       "son_tarih": true,
+       "saat": true,
+       "teslim_adresi": true,
+       "grup_buyuklugu_max": false,
+       "degerlendirme_toplam": true
+      },
+      "uydurma": 1,
+      "json_ok": true,
+      "schema_ok": true,
+      "llm_calls": 1,
+      "latency": 5.9,
+      "tokens": 1358,
+      "tahmin": {
+       "ders": "Olasılık ve İstatistik",
+       "tur": "sinav",
+       "baslik": "Kısa Sınav",
+       "son_tarih": "2026-12-03",
+       "saat": null,
+       "teslim_yontemi": "yazılı sınav",
+       "teslim_adresi": null,
+       "grup_buyuklugu_max": 1,
+       "gereksinimler": [
+        "4. ve 5. bölümleri (koşullu olasılık ve Bayes teoremi) çalışmak"
+       ],
+       "degerlendirme": [],
+       "onemli_notlar": [
+        "Kısa sınav 20 dakika sürecektir.",
+        "Sınavda hesap makinesi kullanılabilir.",
+        "Telefon kullanımı yasaktır."
+       ]
+      },
+      "beklenen": {
+       "ders": "Olasılık ve İstatistik",
+       "tur": "sinav",
+       "son_tarih": "2026-12-03",
+       "saat": null,
+       "teslim_adresi": null,
+       "grup_buyuklugu_max": null,
+       "degerlendirme_toplam": null
+      }
+     },
+     {
+      "id": "se_lab4",
+      "skor": {
+       "ders": true,
+       "tur": true,
+       "son_tarih": true,
+       "saat": true,
+       "teslim_adresi": true,
+       "grup_buyuklugu_max": true,
+       "degerlendirme_toplam": true
+      },
+      "uydurma": 0,
+      "json_ok": true,
+      "schema_ok": true,
+      "llm_calls": 1,
+      "latency": 4.53,
+      "tokens": 1421,
+      "tahmin": {
+       "ders": "Software Engineering",
+       "tur": "odev",
+       "baslik": "Lab Report 4",
+       "son_tarih": "2026-12-18",
+       "saat": "23:59",
+       "teslim_yontemi": "Canvas",
+       "teslim_adresi": null,
+       "grup_buyuklugu_max": 1,
+       "gereksinimler": [
+        "UML diagrams for the library management case study"
+       ],
+       "degerlendirme": [
+        {
+         "kriter": "Class diagram",
+         "puan": 40.0
+        },
+        {
+         "kriter": "Sequence diagram",
+         "puan": 40.0
+        },
+        {
+         "kriter": "Formatting and clarity",
+         "puan": 20.0
+        }
+       ],
+       "onemli_notlar": [
+        "Late submissions will receive a 20% penalty per day."
+       ]
+      },
+      "beklenen": {
+       "ders": "Software Engineering",
+       "tur": "odev",
+       "son_tarih": "2026-12-18",
+       "saat": "23:59",
+       "teslim_adresi": null,
+       "grup_buyuklugu_max": 1,
+       "degerlendirme_toplam": 100
+      }
+     },
+     {
+      "id": "mp_sunum",
+      "skor": {
+       "ders": true,
+       "tur": true,
+       "son_tarih": true,
+       "saat": true,
+       "teslim_adresi": true,
+       "grup_buyuklugu_max": true,
+       "degerlendirme_toplam": true
+      },
+      "uydurma": 0,
+      "json_ok": true,
+      "schema_ok": true,
+      "llm_calls": 1,
+      "latency": 5.21,
+      "tokens": 1530,
+      "tahmin": {
+       "ders": "Mobil Programlama",
+       "tur": "proje",
+       "baslik": "Final Projesi Sunumları",
+       "son_tarih": "2027-01-05",
+       "saat": "13:30",
+       "teslim_yontemi": "e-posta ve yüz yüze sunum",
+       "teslim_adresi": "mobil.programlama@universite.edu.tr",
+       "grup_buyuklugu_max": 4,
+       "gereksinimler": [
+        "10 dakika sunum yapılması",
+        "Uygulamanın canlı olarak gösterilmesi",
+        "Sunum dosyalarının sunumdan bir gün önce e-posta ile gönderilmesi"
+       ],
+       "degerlendirme": [
+        {
+         "kriter": "Sunum",
+         "puan": 30.0
+        },
+        {
+         "kriter": "Canlı demo",
+         "puan": 40.0
+        },
+        {
+         "kriter": "Soru-cevap",
+         "puan": 30.0
+        }
+       ],
+       "onemli_notlar": [
+        "Sunumlar B-204 numaralı laboratuvarda yapılacaktır.",
+        "Sunum dosyaları sunum gününden bir gün önce gönderilmelidir."
+       ]
+      },
+      "beklenen": {
+       "ders": "Mobil Programlama",
+       "tur": "proje",
+       "son_tarih": "2027-01-05",
+       "saat": "13:30",
+       "teslim_adresi": [
+        "b-204",
+        "mobil.programlama@universite.edu.tr"
+       ],
+       "grup_buyuklugu_max": 4,
+       "degerlendirme_toplam": 100
+      }
+     },
+     {
+      "id": "lc_odev5",
+      "skor": {
+       "ders": true,
+       "tur": true,
+       "son_tarih": true,
+       "saat": true,
+       "teslim_adresi": true,
+       "grup_buyuklugu_max": true,
+       "degerlendirme_toplam": true
+      },
+      "uydurma": 0,
+      "json_ok": true,
+      "schema_ok": true,
+      "llm_calls": 1,
+      "latency": 1.38,
+      "tokens": 1386,
+      "tahmin": {
+       "ders": "Lineer Cebir",
+       "tur": "odev",
+       "baslik": "Ödev 5",
+       "son_tarih": "2027-01-08",
+       "saat": "12:00",
+       "teslim_yontemi": "elden",
+       "teslim_adresi": "C Blok, 2. kat, bölüm sekreterliği",
+       "grup_buyuklugu_max": 1,
+       "gereksinimler": [
+        "Ödev 5 (özdeğerler ve özvektörler) çözümlerini hazırlamak",
+        "Ödevi el yazısıyla hazırlamak"
+       ],
+       "degerlendirme": [],
+       "onemli_notlar": [
+        "Ödev bireyseldir.",
+        "Kopya tespit edilen ödevler sıfır ile değerlendirilecektir."
+       ]
+      },
+      "beklenen": {
+       "ders": "Lineer Cebir",
+       "tur": "odev",
+       "son_tarih": "2027-01-08",
+       "saat": "12:00",
+       "teslim_adresi": [
+        "sekreter",
+        "c blok"
+       ],
+       "grup_buyuklugu_max": 1,
+       "degerlendirme_toplam": null
+      }
+     },
+     {
+      "id": "yze_makale",
+      "skor": {
+       "ders": true,
+       "tur": true,
+       "son_tarih": true,
+       "saat": true,
+       "teslim_adresi": true,
+       "grup_buyuklugu_max": true,
+       "degerlendirme_toplam": true
+      },
+      "uydurma": 0,
+      "json_ok": true,
+      "schema_ok": true,
+      "llm_calls": 1,
+      "latency": 6.32,
+      "tokens": 1428,
+      "tahmin": {
+       "ders": "Yapay Zeka Etiği",
+       "tur": "odev",
+       "baslik": "Makale Okuma Ödevi",
+       "son_tarih": "2026-11-23",
+       "saat": "09:00",
+       "teslim_yontemi": "Canvas",
+       "teslim_adresi": null,
+       "grup_buyuklugu_max": 2,
+       "gereksinimler": [
+        "Algoritmik yanlılık üzerine Dosyalar bölümüne yüklenen makaleyi okumak",
+        "1 sayfalık değerlendirme yazısı hazırlamak"
+       ],
+       "degerlendirme": [
+        {
+         "kriter": "İçerik",
+         "puan": 70.0
+        },
+        {
+         "kriter": "Yazım ve kaynak gösterme",
+         "puan": 30.0
+        }
+       ],
+       "onemli_notlar": []
+      },
+      "beklenen": {
+       "ders": "Yapay Zeka Etiği",
+       "tur": "odev",
+       "son_tarih": "2026-11-23",
+       "saat": "09:00",
+       "teslim_adresi": null,
+       "grup_buyuklugu_max": 2,
+       "degerlendirme_toplam": 100
+      }
+     }
+    ]
+   },
+   "v3": {
+    "ad": "Role + Structured Output + Few-shot + Self-correction",
+    "alan_dogrulugu": 0.9881,
+    "alan_bazinda": {
+     "ders": 1.0,
+     "tur": 1.0,
+     "son_tarih": 0.9167,
+     "saat": 1.0,
+     "teslim_adresi": 1.0,
+     "grup_buyuklugu_max": 1.0,
+     "degerlendirme_toplam": 1.0
+    },
+    "tam_dogru_duyuru": 0.9167,
+    "json_gecerli": 1.0,
+    "sema_gecerli": 1.0,
+    "uydurma_toplam": 0,
+    "duzeltme_turu": 0,
+    "ort_sure_sn": 4.66,
+    "ort_token": 2363,
+    "vakalar": [
+     {
+      "id": "ml_proje",
+      "skor": {
+       "ders": true,
+       "tur": true,
+       "son_tarih": true,
+       "saat": true,
+       "teslim_adresi": true,
+       "grup_buyuklugu_max": true,
+       "degerlendirme_toplam": true
+      },
+      "uydurma": 0,
+      "json_ok": true,
+      "schema_ok": true,
+      "llm_calls": 1,
+      "latency": 7.13,
+      "tokens": 2983,
+      "tahmin": {
+       "ders": "Introduction to Machine Learning",
+       "tur": "proje",
+       "baslik": "Dönem Projesi Duyurusu",
+       "son_tarih": "2026-12-25",
+       "saat": "14:00",
+       "teslim_yontemi": "GitHub ve e-posta",
+       "teslim_adresi": "eisenkul@iuc.edu.tr",
+       "grup_buyuklugu_max": 2,
+       "gereksinimler": [
+        "Kaggle üzerinden uygun bir veri setinin seçilmesi",
+        "Problem tanımı ve veri ön işleme",
+        "En az üç farklı makine öğrenmesi algoritmasının uygulanması",
+        "Hiperparametre optimizasyonu",
+        "Model performanslarının karşılaştırılması ve yorumlanması",
+        "Eğitilen modelin çalışan bir web uygulamasına entegre edilmesi",
+        "GitHub reposunda kaynak kodları, veri seti bağlantısı, proje raporu ve README.md bulundurulması"
+       ],
+       "degerlendirme": [
+        {
+         "kriter": "Problem tanımı ve veri seti seçimi",
+         "puan": 10.0
+        },
+        {
+         "kriter": "Veri ön işleme",
+         "puan": 10.0
+        },
+        {
+         "kriter": "Model geliştirme",
+         "puan": 20.0
+        },
+        {
+         "kriter": "Hiperparametre optimizasyonu",
+         "puan": 10.0
+        },
+        {
+         "kriter": "Model değerlendirme ve karşılaştırma",
+         "puan": 15.0
+        },
+        {
+         "kriter": "Web uygulaması ve kullanıcı arayüzü",
+         "puan": 20.0
+        },
+        {
+         "kriter": "Teknik hakimiyet",
+         "puan": 15.0
+        }
+       ],
+       "onemli_notlar": [
+        "Vibe Coding ve üretken yapay zeka araçlarının kullanımı serbesttir.",
+        "Öğrencilerin kullanılan yöntemlere ve geliştirdikleri uygulamanın çalışma mantığına hakim olmaları gerekmektedir.",
+        "E-posta içeriğinde proje adı, grup üyelerinin adları, soyadları, öğrenci numaraları ve erişilebilir GitHub repo bağlantısı bulunmalıdır.",
+        "Dosya eki gönderilmemelidir.",
+        "Her grup için tek teslim yeterlidir."
+       ]
+      },
+      "beklenen": {
+       "ders": "Introduction to Machine Learning",
+       "tur": "proje",
+       "son_tarih": "2026-12-25",
+       "saat": "14:00",
+       "teslim_adresi": [
+        "eisenkul@iuc.edu.tr"
+       ],
+       "grup_buyuklugu_max": 2,
+       "degerlendirme_toplam": 100
+      }
+     },
+     {
+      "id": "pe_proje",
+      "skor": {
+       "ders": true,
+       "tur": true,
+       "son_tarih": true,
+       "saat": true,
+       "teslim_adresi": true,
+       "grup_buyuklugu_max": true,
+       "degerlendirme_toplam": true
+      },
+      "uydurma": 0,
+      "json_ok": true,
+      "schema_ok": true,
+      "llm_calls": 1,
+      "latency": 6.39,
+      "tokens": 3005,
+      "tahmin": {
+       "ders": "Prompt Engineering",
+       "tur": "proje",
+       "baslik": "Dönem Projesi Duyurusu",
+       "son_tarih": "2026-12-30",
+       "saat": "09:00",
+       "teslim_yontemi": "GitHub + e-posta",
+       "teslim_adresi": "eisenkul@iuc.edu.tr",
+       "grup_buyuklugu_max": 2,
+       "gereksinimler": [
+        "Gerçek bir problem ve kullanım senaryosu belirlemek",
+        "Uygun bir büyük dil modeli seçmek",
+        "En az üç farklı Prompt Engineering tekniği uygulamak",
+        "Sistem promptları tasarlamak",
+        "Model çıktılarını farklı senaryolar üzerinden test etmek",
+        "Promptları iyileştirmek ve sonuçları karşılaştırmak",
+        "Yapay zeka destekli, çalışan bir web uygulaması geliştirmek",
+        "Proje materyallerini GitHub reposunda paylaşmak"
+       ],
+       "degerlendirme": [
+        {
+         "kriter": "Problem tanımı ve özgünlük",
+         "puan": 10.0
+        },
+        {
+         "kriter": "Prompt tasarımı",
+         "puan": 20.0
+        },
+        {
+         "kriter": "Prompt Engineering tekniklerinin uygulanması",
+         "puan": 20.0
+        },
+        {
+         "kriter": "Test ve çıktı değerlendirme",
+         "puan": 15.0
+        },
+        {
+         "kriter": "Prompt optimizasyonu",
+         "puan": 15.0
+        },
+        {
+         "kriter": "Uygulamanın işlevselliği ve kullanıcı arayüzü",
+         "puan": 20.0
+        }
+       ],
+       "onemli_notlar": [
+        "Vibe Coding ve üretken yapay zeka araçlarının kullanımı serbesttir.",
+        "Öğrencilerin geliştirdikleri sisteme ve kullandıkları Prompt Engineering tekniklerine hakim olmaları beklenmektedir.",
+        "E-posta içeriğinde proje adı, grup üyelerinin adları, soyadları, öğrenci numaraları ve erişilebilir GitHub repo bağlantısı bulunmalıdır.",
+        "E-postaya dosya eki gönderilmemelidir.",
+        "Her grup için tek teslim yeterlidir."
+       ]
+      },
+      "beklenen": {
+       "ders": "Prompt Engineering",
+       "tur": "proje",
+       "son_tarih": "2026-12-30",
+       "saat": "09:00",
+       "teslim_adresi": [
+        "eisenkul@iuc.edu.tr"
+       ],
+       "grup_buyuklugu_max": 2,
+       "degerlendirme_toplam": 100
+      }
+     },
+     {
+      "id": "ml_final",
+      "skor": {
+       "ders": true,
+       "tur": true,
+       "son_tarih": true,
+       "saat": true,
+       "teslim_adresi": true,
+       "grup_buyuklugu_max": true,
+       "degerlendirme_toplam": true
+      },
+      "uydurma": 0,
+      "json_ok": true,
+      "schema_ok": true,
+      "llm_calls": 1,
+      "latency": 5.58,
+      "tokens": 2306,
+      "tahmin": {
+       "ders": "Introduction to Machine Learning",
+       "tur": "sinav",
+       "baslik": "Final Sınavı Duyurusu",
+       "son_tarih": "2026-12-25",
+       "saat": "14:00",
+       "teslim_yontemi": "yazılı sınav",
+       "teslim_adresi": null,
+       "grup_buyuklugu_max": 1,
+       "gereksinimler": [
+        "Dönem projesi kapsamında uygulanması beklenen makine öğrenmesi yöntemleri ve proje geliştirme süreçlerine çalışmak",
+        "Kullanılan algoritmalara, yöntemlere ve geliştirilen sistemin çalışma mantığına hakim olmak"
+       ],
+       "degerlendirme": [],
+       "onemli_notlar": [
+        "Sınav yazılı ve bireysel olarak gerçekleştirilecektir.",
+        "Tüm öğrenciler için ortak sınav soruları hazırlanacaktır.",
+        "Proje geliştirme sürecinde Vibe Coding ve yapay zeka araçlarının kullanımı serbesttir."
+       ]
+      },
+      "beklenen": {
+       "ders": "Introduction to Machine Learning",
+       "tur": "sinav",
+       "son_tarih": "2026-12-25",
+       "saat": "14:00",
+       "teslim_adresi": null,
+       "grup_buyuklugu_max": 1,
+       "degerlendirme_toplam": null
+      }
+     },
+     {
+      "id": "pe_final",
+      "skor": {
+       "ders": true,
+       "tur": true,
+       "son_tarih": true,
+       "saat": true,
+       "teslim_adresi": true,
+       "grup_buyuklugu_max": true,
+       "degerlendirme_toplam": true
+      },
+      "uydurma": 0,
+      "json_ok": true,
+      "schema_ok": true,
+      "llm_calls": 1,
+      "latency": 1.06,
+      "tokens": 2336,
+      "tahmin": {
+       "ders": "Prompt Engineering",
+       "tur": "sinav",
+       "baslik": "Final Sınavı Duyurusu",
+       "son_tarih": "2026-12-30",
+       "saat": "09:00",
+       "teslim_yontemi": "yazılı sınav",
+       "teslim_adresi": null,
+       "grup_buyuklugu_max": 1,
+       "gereksinimler": [
+        "Kullanılan büyük dil modellerine hakim olmak",
+        "Prompt Engineering tekniklerini, sistem promptlarını, prompt tasarım ve optimizasyon süreçlerini bilmek",
+        "Model çıktılarının değerlendirilmesi ve geliştirilen uygulamanın çalışma mantığına hakim olmak"
+       ],
+       "degerlendirme": [],
+       "onemli_notlar": [
+        "Geliştirilen dönem projelerine yönelik sorular sorulacaktır",
+        "Proje geliştirme sürecinde Vibe Coding ve yapay zeka araçlarının kullanımı serbesttir",
+        "Grup çalışmalarında her öğrenci projenin tamamından bireysel olarak sorumludur",
+        "Dönem projesi final sınavına hazırlık niteliğindedir"
+       ]
+      },
+      "beklenen": {
+       "ders": "Prompt Engineering",
+       "tur": "sinav",
+       "son_tarih": "2026-12-30",
+       "saat": "09:00",
+       "teslim_adresi": null,
+       "grup_buyuklugu_max": 1,
+       "degerlendirme_toplam": null
+      }
+     },
+     {
+      "id": "vy_odev3",
+      "skor": {
+       "ders": true,
+       "tur": true,
+       "son_tarih": true,
+       "saat": true,
+       "teslim_adresi": true,
+       "grup_buyuklugu_max": true,
+       "degerlendirme_toplam": true
+      },
+      "uydurma": 0,
+      "json_ok": true,
+      "schema_ok": true,
+      "llm_calls": 1,
+      "latency": 6.4,
+      "tokens": 2236,
+      "tahmin": {
+       "ders": "Veri Yapıları",
+       "tur": "odev",
+       "baslik": "Ödev 3 – Bağlı listeler ve yığın (stack)",
+       "son_tarih": "2026-11-20",
+       "saat": "23:59",
+       "teslim_yontemi": "Canvas",
+       "teslim_adresi": null,
+       "grup_buyuklugu_max": 3,
+       "gereksinimler": [
+        "Bağlı listeler ve yığın konularını kapsayan ödevin hazırlanması"
+       ],
+       "degerlendirme": [
+        {
+         "kriter": "Kod doğruluğu",
+         "puan": 50.0
+        },
+        {
+         "kriter": "Zaman karmaşıklığı analizi",
+         "puan": 30.0
+        },
+        {
+         "kriter": "Kod okunabilirliği",
+         "puan": 20.0
+        }
+       ],
+       "onemli_notlar": [
+        "Geç teslimler kabul edilmeyecektir"
+       ]
+      },
+      "beklenen": {
+       "ders": "Veri Yapıları",
+       "tur": "odev",
+       "son_tarih": "2026-11-20",
+       "saat": "23:59",
+       "teslim_adresi": null,
+       "grup_buyuklugu_max": 3,
+       "degerlendirme_toplam": 100
+      }
+     },
+     {
+      "id": "dd_vize",
+      "skor": {
+       "ders": true,
+       "tur": true,
+       "son_tarih": true,
+       "saat": true,
+       "teslim_adresi": true,
+       "grup_buyuklugu_max": true,
+       "degerlendirme_toplam": true
+      },
+      "uydurma": 0,
+      "json_ok": true,
+      "schema_ok": true,
+      "llm_calls": 1,
+      "latency": 1.05,
+      "tokens": 2205,
+      "tahmin": {
+       "ders": "Diferansiyel Denklemler",
+       "tur": "sinav",
+       "baslik": "Vize Sınavı Tarih Değişikliği",
+       "son_tarih": "2026-11-19",
+       "saat": "10:30",
+       "teslim_yontemi": "yazılı sınav",
+       "teslim_adresi": "A-101 ve A-102 numaralı salonlar",
+       "grup_buyuklugu_max": null,
+       "gereksinimler": [
+        "Sınava öğrenci kimlik kartı ile gelmek"
+       ],
+       "degerlendirme": [],
+       "onemli_notlar": [
+        "Sınav salon yoğunluğu nedeniyle 19 Kasım Perşembe gününe ertelenmiştir.",
+        "Sınav süresi 90 dakikadır."
+       ]
+      },
+      "beklenen": {
+       "ders": "Diferansiyel Denklemler",
+       "tur": "sinav",
+       "son_tarih": "2026-11-19",
+       "saat": "10:30",
+       "teslim_adresi": [
+        "a-101",
+        "a-102"
+       ],
+       "grup_buyuklugu_max": null,
+       "degerlendirme_toplam": null
+      }
+     },
+     {
+      "id": "bm_notlar",
+      "skor": {
+       "ders": true,
+       "tur": true,
+       "son_tarih": true,
+       "saat": true,
+       "teslim_adresi": true,
+       "grup_buyuklugu_max": true,
+       "degerlendirme_toplam": true
+      },
+      "uydurma": 0,
+      "json_ok": true,
+      "schema_ok": true,
+      "llm_calls": 1,
+      "latency": 4.11,
+      "tokens": 2143,
+      "tahmin": {
+       "ders": "Bilgisayar Mimarisi",
+       "tur": "diger",
+       "baslik": "5. Hafta Ders Notları",
+       "son_tarih": null,
+       "saat": null,
+       "teslim_yontemi": null,
+       "teslim_adresi": null,
+       "grup_buyuklugu_max": null,
+       "gereksinimler": [
+        "Kitabın 4. bölümüne göz atmak"
+       ],
+       "degerlendirme": [],
+       "onemli_notlar": [
+        "Ofis saatleri: Salı 13.00-15.00"
+       ]
+      },
+      "beklenen": {
+       "ders": "Bilgisayar Mimarisi",
+       "tur": "diger",
+       "son_tarih": null,
+       "saat": null,
+       "teslim_adresi": null,
+       "grup_buyuklugu_max": null,
+       "degerlendirme_toplam": null
+      }
+     },
+     {
+      "id": "oi_quiz",
+      "skor": {
+       "ders": true,
+       "tur": true,
+       "son_tarih": true,
+       "saat": true,
+       "teslim_adresi": true,
+       "grup_buyuklugu_max": true,
+       "degerlendirme_toplam": true
+      },
+      "uydurma": 0,
+      "json_ok": true,
+      "schema_ok": true,
+      "llm_calls": 1,
+      "latency": 5.33,
+      "tokens": 2192,
+      "tahmin": {
+       "ders": "Olasılık ve İstatistik",
+       "tur": "sinav",
+       "baslik": "Kısa Sınav",
+       "son_tarih": "2026-12-03",
+       "saat": null,
+       "teslim_yontemi": "yazılı sınav",
+       "teslim_adresi": null,
+       "grup_buyuklugu_max": null,
+       "gereksinimler": [
+        "4. ve 5. bölümlere (koşullu olasılık ve Bayes teoremi) çalışmak",
+        "Hesap makinesi getirmek"
+       ],
+       "degerlendirme": [],
+       "onemli_notlar": [
+        "Süre 20 dakikadır.",
+        "Hesap makinesi kullanılabilir.",
+        "Telefon kullanımı yasaktır."
+       ]
+      },
+      "beklenen": {
+       "ders": "Olasılık ve İstatistik",
+       "tur": "sinav",
+       "son_tarih": "2026-12-03",
+       "saat": null,
+       "teslim_adresi": null,
+       "grup_buyuklugu_max": null,
+       "degerlendirme_toplam": null
+      }
+     },
+     {
+      "id": "se_lab4",
+      "skor": {
+       "ders": true,
+       "tur": true,
+       "son_tarih": true,
+       "saat": true,
+       "teslim_adresi": true,
+       "grup_buyuklugu_max": true,
+       "degerlendirme_toplam": true
+      },
+      "uydurma": 0,
+      "json_ok": true,
+      "schema_ok": true,
+      "llm_calls": 1,
+      "latency": 7.33,
+      "tokens": 2191,
+      "tahmin": {
+       "ders": "Software Engineering",
+       "tur": "odev",
+       "baslik": "Lab Report 4",
+       "son_tarih": "2026-12-18",
+       "saat": "23:59",
+       "teslim_yontemi": "Canvas",
+       "teslim_adresi": null,
+       "grup_buyuklugu_max": 1,
+       "gereksinimler": [
+        "Prepare UML diagrams for the library management case study (Class diagram, Sequence diagram)"
+       ],
+       "degerlendirme": [
+        {
+         "kriter": "Class diagram",
+         "puan": 40.0
+        },
+        {
+         "kriter": "Sequence diagram",
+         "puan": 40.0
+        },
+        {
+         "kriter": "Formatting and clarity",
+         "puan": 20.0
+        }
+       ],
+       "onemli_notlar": [
+        "Late submissions will receive a 20% penalty per day"
+       ]
+      },
+      "beklenen": {
+       "ders": "Software Engineering",
+       "tur": "odev",
+       "son_tarih": "2026-12-18",
+       "saat": "23:59",
+       "teslim_adresi": null,
+       "grup_buyuklugu_max": 1,
+       "degerlendirme_toplam": 100
+      }
+     },
+     {
+      "id": "mp_sunum",
+      "skor": {
+       "ders": true,
+       "tur": true,
+       "son_tarih": false,
+       "saat": true,
+       "teslim_adresi": true,
+       "grup_buyuklugu_max": true,
+       "degerlendirme_toplam": true
+      },
+      "uydurma": 0,
+      "json_ok": true,
+      "schema_ok": true,
+      "llm_calls": 1,
+      "latency": 4.86,
+      "tokens": 2357,
+      "tahmin": {
+       "ders": "Mobil Programlama",
+       "tur": "proje",
+       "baslik": "Final Projesi Sunumları",
+       "son_tarih": "2027-01-04",
+       "saat": "13:30",
+       "teslim_yontemi": "e-posta",
+       "teslim_adresi": "mobil.programlama@universite.edu.tr",
+       "grup_buyuklugu_max": 4,
+       "gereksinimler": [
+        "10 dakika sunum yapmak",
+        "Uygulamayı canlı olarak göstermek",
+        "Sunum dosyalarını sunumdan bir gün önce e-posta ile göndermek"
+       ],
+       "degerlendirme": [
+        {
+         "kriter": "Sunum",
+         "puan": 30.0
+        },
+        {
+         "kriter": "Canlı demo",
+         "puan": 40.0
+        },
+        {
+         "kriter": "Soru-cevap",
+         "puan": 30.0
+        }
+       ],
+       "onemli_notlar": [
+        "Sunumlar 5.01.2027 Salı günü saat 13.30'da B-204 numaralı laboratuvarda yapılacaktır."
+       ]
+      },
+      "beklenen": {
+       "ders": "Mobil Programlama",
+       "tur": "proje",
+       "son_tarih": "2027-01-05",
+       "saat": "13:30",
+       "teslim_adresi": [
+        "b-204",
+        "mobil.programlama@universite.edu.tr"
+       ],
+       "grup_buyuklugu_max": 4,
+       "degerlendirme_toplam": 100
+      }
+     },
+     {
+      "id": "lc_odev5",
+      "skor": {
+       "ders": true,
+       "tur": true,
+       "son_tarih": true,
+       "saat": true,
+       "teslim_adresi": true,
+       "grup_buyuklugu_max": true,
+       "degerlendirme_toplam": true
+      },
+      "uydurma": 0,
+      "json_ok": true,
+      "schema_ok": true,
+      "llm_calls": 1,
+      "latency": 5.4,
+      "tokens": 2179,
+      "tahmin": {
+       "ders": "Lineer Cebir",
+       "tur": "odev",
+       "baslik": "Ödev 5 – Özdeğerler ve özvektörler",
+       "son_tarih": "2027-01-08",
+       "saat": "12:00",
+       "teslim_yontemi": "elden",
+       "teslim_adresi": "Bölüm sekreterliği (C Blok, 2. kat)",
+       "grup_buyuklugu_max": 1,
+       "gereksinimler": [
+        "Çözümleri el yazısıyla hazırlamak",
+        "Bölüm sekreterliğine teslim etmek"
+       ],
+       "degerlendirme": [],
+       "onemli_notlar": [
+        "Ödev bireyseldir",
+        "Kopya tespit edilen ödevler sıfır ile değerlendirilecektir"
+       ]
+      },
+      "beklenen": {
+       "ders": "Lineer Cebir",
+       "tur": "odev",
+       "son_tarih": "2027-01-08",
+       "saat": "12:00",
+       "teslim_adresi": [
+        "sekreter",
+        "c blok"
+       ],
+       "grup_buyuklugu_max": 1,
+       "degerlendirme_toplam": null
+      }
+     },
+     {
+      "id": "yze_makale",
+      "skor": {
+       "ders": true,
+       "tur": true,
+       "son_tarih": true,
+       "saat": true,
+       "teslim_adresi": true,
+       "grup_buyuklugu_max": true,
+       "degerlendirme_toplam": true
+      },
+      "uydurma": 0,
+      "json_ok": true,
+      "schema_ok": true,
+      "llm_calls": 1,
+      "latency": 1.33,
+      "tokens": 2225,
+      "tahmin": {
+       "ders": "Yapay Zeka Etiği",
+       "tur": "odev",
+       "baslik": "Makale Okuma Ödevi",
+       "son_tarih": "2026-11-23",
+       "saat": "09:00",
+       "teslim_yontemi": "Canvas",
+       "teslim_adresi": null,
+       "grup_buyuklugu_max": 2,
+       "gereksinimler": [
+        "Algoritmik yanlılık üzerine olan makaleyi okumak",
+        "1 sayfalık değerlendirme yazısı hazırlamak",
+        "Yazıyı Canvas'a yüklemek"
+       ],
+       "degerlendirme": [
+        {
+         "kriter": "İçerik",
+         "puan": 70.0
+        },
+        {
+         "kriter": "Yazım ve kaynak gösterme",
+         "puan": 30.0
+        }
+       ],
+       "onemli_notlar": [
+        "Ödev bireysel veya en fazla 2 kişilik gruplar halinde hazırlanabilir"
+       ]
+      },
+      "beklenen": {
+       "ders": "Yapay Zeka Etiği",
+       "tur": "odev",
+       "son_tarih": "2026-11-23",
+       "saat": "09:00",
+       "teslim_adresi": null,
+       "grup_buyuklugu_max": 2,
+       "degerlendirme_toplam": 100
+      }
+     }
+    ]
+   }
+  },
+  "rag": {
+   "retriever_hit_at_4": 1.0,
+   "parca_sayisi": 20,
+   "v1": {
+    "ad": "Bağlamsız zero-shot (RAG yok)",
+    "genel_dogruluk": 0.625,
+    "cevaplanabilir_dogruluk": 0.5833,
+    "cevaplanamaz_dogru_ret": 0.75,
+    "halusinasyon_orani": 0.25,
+    "kaynak_dogrulugu": 0.0,
+    "ort_sure_sn": 4.11,
+    "ort_token": 372,
+    "vakalar": [
+     {
+      "id": "q01",
+      "soru": "Prompt Engineering dönem projesi en fazla kaç kişilik gruplarla yapılabilir?",
+      "cevap": "Üniversitedeki dersiniz, bölümünüz veya dersi veren öğretim üyesi hakkında herhangi bir bilgi vermediğiniz için bu sorunun kesin cevabını bilemem. \n\nAncak en doğru ve güvenilir cevabı şu şekilde öğrenebilirsiniz:\n1. **Ders İzlencesi (Syllabus):** Dersin başında hocanızın paylaştığı ders izlencesinde dönem projesi detayları ve grup limitleri genellikle yazar.\n2. **Öğrenme Yönetim Sistemi (LMS):** Üniversitenizin kullandığı sistemde (UZEM, Blackboard, Moodle, Canvas vb.) proje duyurularına bakabilirsiniz.\n3. **Dersteki Hoca veya Asistan:** En net bilgiyi doğrudan dersin hocasına e-posta göndererek veya ders sırasında sorarak alabilirsiniz. \n\nEğer hangi üniversitede ve hangi bölümde okuduğunuzu söylerseniz, belki ortak bir müfredat veya benzer dersler üzerinden tahmin yürütmeye çalışabilirim ama en iyisi kaynağına (hocanıza) sormaktır.",
+      "getirilen": [],
+      "dogru": true,
+      "ret": false,
+      "kaynak_gosterdi": false,
+      "kaynak_dogru": false,
+      "cevaplanabilir": true,
+      "latency": 8.1,
+      "tokens": 258
+     },
+     {
+      "id": "q02",
+      "soru": "Machine Learning projesinin son teslim tarihi ve saati nedir?",
+      "cevap": "Bu soruyu yanıtlayabilmem için hangi üniversitede okuduğunuzu, hangi dersi aldığınızı ve dersin hocasının kim olduğunu bilmem gerekiyor. \n\nBen yapay zeka tabanlı bir asistan olduğum için, okulunuzun veya dersinizin özel takvimine erişimim yok. Bu bilgiyi genellikle şuralarda bulabilirsiniz:\n\n1. **Dersin izlencesi (Syllabus):** Dönem başında hocanızın paylaştığı belgede teslim tarihleri yazar.\n2. **Öğrenme yönetim sistemi (LMS):** Üniversitenizin kullandığı Moodle, Blackboard, Canvas veya Teams/Google Classroom gibi platformlarda ödevin detay kısmında son teslim tarihi (deadline) belirtilir.\n3. **Dersin hocası veya asistanı (TA):** En kesin bilgiyi onlara e-posta atarak veya ders sırasında sorarak öğrenebilirsiniz.",
+      "getirilen": [],
+      "dogru": false,
+      "ret": true,
+      "kaynak_gosterdi": false,
+      "kaynak_dogru": false,
+      "cevaplanabilir": true,
+      "latency": 1.32,
+      "tokens": 224
+     },
+     {
+      "id": "q03",
+      "soru": "ML projesinde web uygulaması ve kullanıcı arayüzü kaç puan değerinde?",
+      "cevap": "Bu soruya net bir cevap verebilmem maalesef **mümkün değil**, çünkü bu tamamen senin aldığın dersin hocasına, dersin içeriğine ve hazırladığınız projenin kapsamına bağlı olarak değişir. \n\nAncak bir Makine Öğrenmesi (ML) projesinde web arayüzü ve kullanıcı arayüzünün (UI) ağırlığı genellikle şu kriterlere göre belirlenir:\n\n1. **Dersin Amacı:** Eğer ders \"Yazılım Mühendisliği\" veya \"Web Geliştirme\" ile birleştirilmiş bir dersse, arayüzün puan değeri çok daha yüksek olabilir. Ancak saf bir \"Makine Öğrenmesi\" veya \"Yapay Zeka\" dersinde odak noktası modelin başarısı, veri ön işleme ve algoritma seçimidir. Bu tip derslerde arayüz genellikle \"bonus\" veya \"bütünsel sunum\" olarak değerlendirilir (genelde toplam puanın %10'u ile %20'si kadardır).\n2. **Proje Kılavuzu (Rubric):** Hocanızın ders başında paylaştığı bir değerlendirme kriteri (rubric) dosyası var mı? Orada puan dağılımı yazar (Örn: Model Eğitimi %50, Veri Analizi %20, Raporlama %20, Arayüz/Deployment %10 gibi).\n3. **Projenin Seviyesi:** Flask, Streamlit veya Gradio gibi araçlarla 10 dakikada yapılan basit bir arayüz ile React/Vue kullanılarak baştan sona yazılmış profesyonel bir arayüzün hocanın gözündeki değeri farklı olacaktır.\n\n**Sana tavsiyem:**\n* En güvenlisi, **dersin syllabus'ına (izlencesine) bakmak** veya doğrudan **dersin hocasına ya da asistana sormaktır.** \n* Eğer arayüze çok fazla vakit ayırıp ayıramayacağından emin değilsen, **Streamlit** veya **Gradio** gibi hızlı ML arayüz araçlarını kullanarak modelini çalışır hale getirebilirsin. Böylece hem zamandan kazanırsın hem de projeyi görsel olarak sunabilirsin.\n\nHangi ders ve hangi üniversite olduğunu belirtirsen (eğer genel bir müfredatsa) belki daha fazla tahmin yürütebilirim ama en net bilgiyi yine hocanız verecektir.",
+      "getirilen": [],
+      "dogru": true,
+      "ret": false,
+      "kaynak_gosterdi": false,
+      "kaynak_dogru": false,
+      "cevaplanabilir": true,
+      "latency": 6.28,
+      "tokens": 553
+     },
+     {
+      "id": "q04",
+      "soru": "Proje teslim e-postasına dosya eki ekleyebilir miyim?",
+      "cevap": "**Evet, kesinlikle dosya ekleyebilirsiniz.** Üniversitedeki proje teslimleri için e-postaya dosya eklemek standart bir uygulamadır. \n\nAncak hocanızın veya asistanın işini kolaylaştırmak ve dosyanın kaybolmasını / açılmamasını önlemek için şu **altın kurallara** dikkat etmenizde fayda var:\n\n1. **Dosya Adı Düzenli Olsun:** Dosyanıza sadece \"proje.docx\" gibi genel bir isim vermeyin. Hocanın sizi ve dersi rahatça tanıyabilmesi için dosya adını şu formatta kaydedin: \n   * *AdSoyad_OgrenciNumarasi_DersAdi_ProjeAdi.pdf* (Örn: AhmetYilmaz_123456_Fizik101_FinalProjesi.pdf)\n2. **Format Önemli:** Eğer hocanız özel olarak aksi bir format istemediyse (örneğin kaynak kod dosyası vs.), dosyalarınızı **PDF** formatında göndermeniz en güvenlisidir. Word veya PowerPoint dosyaları farklı bilgisayarlarda biçimlendirme hatalarına yol açabilir.\n3. **E-posta Metnini Boş Bırakmayın:** Sadece dosyayı ekleyip göndermeyin. E-postanın gövde kısmında kısa ve resmi bir selamlama yazın:\n   * *Örnek:* \"Sayın Hocam / Araştırma Görevlisi [İsim], [Ders Adı] dersi için hazırladığım proje ödevini ekte bilgilerinize sunarım. İyi çalışmalar dilerim.\"\n4. **Boyut Sınırına Dikkat Edin:** Projeniz çok büyük boyutlu videolardan veya görsellerden oluşuyorsa (örneğin 25 MB'tan büyükse), e-posta sunucusu dosyayı reddedebilir. Bu durumda dosyayı Google Drive, OneDrive veya WeTransfer gibi bir bulut servisine yükleyip, **bağlantısını (linkini)** e-postaya yapıştırmanız daha sağlıklı olur.\n5. **Teslim Tarihini Kontrol Edin:** E-postayı göndermeden önce mutlaka son teslim tarihini ve saatini kontrol edin.\n\nBaşarılar dilerim! Başka bir sorunuz var mı?",
+      "getirilen": [],
+      "dogru": true,
+      "ret": false,
+      "kaynak_gosterdi": false,
+      "kaynak_dogru": false,
+      "cevaplanabilir": true,
+      "latency": 6.97,
+      "tokens": 531
+     },
+     {
+      "id": "q05",
+      "soru": "Prompt Engineering final sınavında ne tür sorular sorulacak?",
+      "cevap": "Prompt Engineering (İstem Mühendisliği) final sınavında hocanın tarzına ve dersin işleniş biçimine göre değişmekle birlikte genellikle **teori ile pratik uygulamanın birleştiği** sorular sorulur. \n\nDersin içeriğine (bilgisayar mühendisliği, yapay zeka, dijital pazarlama veya yeni medya odaklı olup olmasına) göre aşağıdaki konulardan ve soru tiplerinden soru gelme olasılığı çok yüksektir:\n\n### 1. Senaryo Bazlı Prompt Yazma (Pratik Uygulama)\nSınavın en önemli kısmı muhtemelen budur. Sana belirli bir senaryo verilir ve en iyi sonucu alacak promptu yazman istenir.\n* **Örnek Soru:** *\"Bir e-ticaret sitesi için müşterilerin iade taleplerini nazik ama şirket politikalarını (14 gün içinde, kullanılmamış ürün) hatırlatan bir e-posta taslağı oluşturan bir LLM (Büyük Dil Modeli) promptu yazın. Prompt içinde Persona, Task, Context ve Constraints (Kısıtlamalar) öğelerini açıkça belirtin.\"*\n\n### 2. Prompt Mühendisliği Teknikleri (Teori ve Uygulama)\nDerste işlenen temel teknikleri bilip bilmediğini test eden sorular gelir. Bunları hem tanımlaman hem de örneklemen gerekebilir:\n* **Few-Shot vs. Zero-Shot Prompting:** \"Zero-shot ve Few-shot prompt arasındaki farkı açıklayın, hangi durumda hangisini tercih edersiniz?\"\n* **Chain-of-Thought (Düşünce Zinciri):** \"Karmaşık bir matematik veya mantık problemini çözerken LLM'in hata yapma oranını azaltmak için kullanılan 'Chain-of-Thought' tekniğini açıklayın ve örnek bir prompt verin.\"\n* **Role-Playing (Rol Giydirme):** \"Yapay zekaya belirli bir uzmanlık atfetmenin (örn: 'Sen 10 yıllık kıdemli bir yazılım mimarısın') çıktıyı nasıl etkilediğini açıklayın.\"\n\n### 3. Hatalı Promptu Düzeltme (Debugging / Optimization)\nSana kötü veya yetersiz yazılmış bir prompt verilir ve bunu optimize etmen istenir.\n* **Örnek Soru:** *\"Aşağıdaki prompt LLM'den istenen veriyi alamamaktadır ve model çok genel cevaplar vermektedir. Bu promptu nasıl iyileştirirsiniz? (Verilen prompt: 'Bana pazarlama stratejisi yaz')\"*\n\n### 4. Sınırlamalar, Güvenlik ve Etik (Guardrails & Prompt Injection)\nGüncel LLM derslerinin vazgeçilmez bir parçasıdır.\n* **Prompt Injection (İstem Enjeksiyonu):** \"Prompt injection nedir? Bir uygulamanın bu tür kötü niyetli saldırılardan korunması için hangi stratejiler izlenmelidir?\"\n* **Hallucination (Halüsinasyon):** \"Yapay zeka modellerinin uydurma bilgiler vermesini (halüsinasyon) engellemek için prompt seviyesinde hangi önlemler alınabilir? (Örn: 'Bilmiyorsan bilmiyorum de' kuralı, kaynak gösterme vb.)\"\n\n### 5. Çoklu Model ve Parametre Ayarları\n* **Temperature (Sıcaklık), Top-p, Top-k:** Bu parametrelerin çıktının yaratıcılığını ve determinizmini nasıl etkilediği sorulabilir.\n* **Örnek Soru:** *\"Yaratıcı bir şiir yazdırmak istiyorsanız Temperature (Sıcaklık) değerini yüksek mi yoksa düşük mü ayarlamalısınız? Neden?\"*\n\n---\n\n### Tavsiyeler:\n1. **Ders slaytlarını ve hocanın vurguladığı kalıpları gözden geçir:** (Örn: *System Prompt, User Prompt, Assistant* rolleri, *Markdown* kullanımı vb.)\n2. **Framework'leri ezberle:** Sınavlarda genellikle **CREATE**, **TRACE** veya **PREP** gibi prompt yazma iskeletlerini sormayı severler. Bunları ve ne anlama geldiklerini bil.\n3. **Kendi kelimelerinle örnek ver:** Sadece tanım yazmak yerine, her teorik ifadenin altına küçük bir prompt örneği yazmak puanını artırır.\n\nHocanın derste özellikle üzerine bastığı özel bir konu (örn. Retrieval-Augmented Generation - RAG veya belirli bir API kullanımı) var mıydı? Varsa ona göre daha nokta atışı bir tahmin yapabilirim.",
+      "getirilen": [],
+      "dogru": false,
+      "ret": true,
+      "kaynak_gosterdi": false,
+      "kaynak_dogru": false,
+      "cevaplanabilir": true,
+      "latency": 9.58,
+      "tokens": 1029
+     },
+     {
+      "id": "q06",
+      "soru": "Machine Learning final sınavında öğrencinin projesine özel sorular sorulacak mı?",
+      "cevap": "Bu soruya kesin bir yanıt verebilmem maalesef mümkün değil, çünkü **ben sizin üniversitenizdeki veya dersinizdeki akademisyen değilim.** Bu durum tamamen dersin hocasının (öğretim üyesinin) sınav politikasına ve tercihlerine bağlıdır.\n\nAncak Machine Learning (Makine Öğrenmesi) derslerinde projeli final sınavları genellikle şu şekillerde yapılır:\n\n1. **Evet, sorulabilir:** Birçok hoca, öğrencinin projeyi gerçekten kendisinin yapıp yapmadığını (kopya çekilip çekilmediğini) anlamak veya projenin detaylarına ne kadar hakim olduğunu görmek için projeye özel sorular sorar. Özellikle kodun nasıl çalıştığı, seçilen modelin neden tercih edildiği veya veri setinin nasıl ön işlendiği gibi konular sorgulanabilir.\n2. **Hayır, sorulmayabilir:** Bazı derslerde proje ve final sınavı tamamen ayrı iki değerlendirme kriteridir. Sınav klasik teorik/pratik sorulardan oluşurken, proje notu sadece teslim edilen rapor ve koda göre verilir.\n3. **Sunum / Savunma:** Bazı derslerde ise yazılı sınav yerine veya sınavın bir parçası olarak öğrencilerin projelerini sunmaları ve hocanın sorularını yanıtlamaları (jüri tarzı) beklenir.\n\n**En doğrusu ne yapmak gerekir?**\n* **Dersin izlencesine (syllabus) bakın:** Projenin değerlendirme kriterlerinde bu durum belirtilmiş olabilir.\n* **Hocanıza veya asistanınıza (TA) sorun:** En net bilgiyi doğrudan dersin sorumlusuna e-posta atarak veya ders sırasında sorarak öğrenebilirsiniz. \n\nProjenizi kendi başınıza yaptıysanız, kodunuza ve raporunuza hakim olduğunuz sürece projeye özel bir soru gelse bile rahatlıkla yanıtlayabilirsiniz. Başarılar dilerim!",
+      "getirilen": [],
+      "dogru": true,
+      "ret": false,
+      "kaynak_gosterdi": false,
+      "kaynak_dogru": false,
+      "cevaplanabilir": true,
+      "latency": 2.94,
+      "tokens": 440
+     },
+     {
+      "id": "q07",
+      "soru": "Diferansiyel Denklemler vizesi hangi tarihe ve saate ertelendi?",
+      "cevap": "Merhaba! Üniversiteniz, bölümünüz veya dersin hocası hakkında hiçbir bilgiye sahip olmadığım için Diferansiyel Denklemler vize sınavının yeni tarihini ve saatini maalesef bilemem. \n\nBu bilgiyi öğrenmek için şu kanalları kontrol edebilirsin:\n1. **Üniversitenizin veya ilgili fakültenin/bölümün resmi web sitesi** (Duyurular kısmı)\n2. **Öğrenci bilgi sistemi** (OBS / UBYS vb.)\n3. **Dersin 3. taraf öğrenme platformu** (Teams, Moodle, Blackboard veyauzaktan eğitim sistemi)\n4. **Sınıf arkadaşlarım veya dersin sorumlu hocası**\n\nHangi üniversitede okuduğunu ve bölümünü söylersen, belki genel bir yönlendirme yapabilirim ama kesin tarihi ancak okulunun duyurularından öğrenebilirsin.",
+      "getirilen": [],
+      "dogru": false,
+      "ret": false,
+      "kaynak_gosterdi": false,
+      "kaynak_dogru": false,
+      "cevaplanabilir": true,
+      "latency": 2.23,
+      "tokens": 229
+     },
+     {
+      "id": "q08",
+      "soru": "Veri Yapıları 3. ödevini kaç kişilik grupla yapabilirim?",
+      "cevap": "Üniversitenin ve aldığın dersin adını (veya hangi üniversitede olduğunu) belirtmediğin için bu soruya maalesef şu an net bir cevap veremem. \n\nAncak bu bilgiye en doğru ve hızlı şekilde şu yollarla ulaşabilirsin:\n\n1. **Dersin LMS / Öğrenme Yönetim Sistemi (Blackboard, Moodle, Teams vb.) sayfasına bak:** Ödevin duyurusunda veya \"Ödevler\" sekmesindeki açıklamalarda grup koşulları mutlaka yazar.\n2. **Dersin İzlencesine (Syllabus) göz at:** Dönem başında paylaşılan ders izlencesinde ödev kuralları belirtilmiş olabilir.\n3. **Dersin Asistanına veya Hocasına sor:** En kesin bilgiyi sana dersin yürütücüsü veya asistanı verecektir.\n4. **Sınıf arkadaşlarına danış:** WhatsApp veya Telegram ders gruplarında bu konuyu daha önce sormuş ve öğrenmiş biri mutlaka vardır.\n\nEğer üniversiteni ve bölümünü söylersen, belki daha önce paylaşılan benzer bir müfredata dayanarak bir tahmin yürütebilirim ama en iyisi yukarıdaki kaynaklardan birini kontrol etmektir.",
+      "getirilen": [],
+      "dogru": true,
+      "ret": false,
+      "kaynak_gosterdi": false,
+      "kaynak_dogru": false,
+      "cevaplanabilir": true,
+      "latency": 2.0,
+      "tokens": 299
+     },
+     {
+      "id": "q09",
+      "soru": "Software Engineering lab raporunu geç teslim edersem ceza nedir?",
+      "cevap": "Bu soruya net bir cevap verebilmem mümkün değil, çünkü **hangi üniversitede ve hangi bölümde okuduğunuzu, dersin hocasının kim olduğunu ve dersin syllabus (izlence) belgesindeki kuralları** bilmiyorum. \n\nAncak üniversitelerdeki Yazılım Mühendisliği (Software Engineering) laboratuvar derslerinde geç teslim cezaları genellikle şu şekillerde uygulanır:\n\n1. **Not Kırma (Kesinti):** Geçen her gün veya saat için toplam puandan belirli bir yüzde (örneğin her gün için %10 veya %20) düşülür.\n2. **Tolerans Süresi Olmaması / 0 Puan:** Birçok laboratuvar dersinde raporlar sisteme otomatik olarak yüklenir ve son teslim tarihinden (deadline) sonra sistem kapanır. Bu durumda geç teslim edilen raporlar hiç kabul edilmez ve **0 (sıfır)** alırsınız.\n3. **Mazeret Durumu:** Eğer hastane raporu gibi geçerli ve resmi bir mazeretiniz varsa, hocaya veya araştırma görevlisine (asistana) ulaşarak ek süre talep edebilirsiniz. Mazeretsiz geç teslimlerde ise genellikle tolerans gösterilmez.\n\n**Ne yapmalısınız?**\n* Derse ait **Syllabus** (Ders İzlencesi) belgesini kontrol edin. Orada geç teslim politikası açıkça yazar.\n* Dersin **asistanına (TA)** veya **sorumlu hocasına** derhal bir e-posta atarak durumu açıklayın ve şansınızı deneyin.",
+      "getirilen": [],
+      "dogru": false,
+      "ret": true,
+      "kaynak_gosterdi": false,
+      "kaynak_dogru": false,
+      "cevaplanabilir": true,
+      "latency": 2.05,
+      "tokens": 369
+     },
+     {
+      "id": "q10",
+      "soru": "Lineer Cebir 5. ödevini nereye teslim etmeliyim?",
+      "cevap": "Üniversiteniz, fakir aldığınız bölüm veya dersin hocası hakkında hiçbir bilgi vermediğiniz için bu soruyu doğrudan yanıtlamam maalesef mümkün değil. \n\nAncak üniversitelerde ödev teslimi genellikle şu yöntemlerden biriyle yapılır:\n\n1. **Öğrenim Yönetim Sistemi (LMS):** Üniversitenizin kullandığı bir online sistem (örneğin *Moodle, Blackboard, Canvas* veya yerli sistemler olan *Uzaktan Eğitim / OBS* portalları) varsa, genellikle Lineer Cebir dersinin sayfasında \"Ödevler\" sekmesi altında bir teslim alanı olur.\n2. **Dersin Asistanı veya Hocası:** Bazı hocalar ödevlerin e-posta yoluyla (asistana veya hocanın kendisine) gönderilmesini ister.\n3. **Fiziksel Teslim:** Nadiren de olsa bazı hocalar basılı kopya olarak ders saatinde veya bölüm sekreterliğindeki kutulara teslim edilmesini isteyebilir.\n\n**En doğrusu:** \n* Dersin **ders izlencesine (syllabus)** göz atmak,\n* Varsa dersin **asistanıyla** iletişime geçmek,\n* Ya da en son derste hocanın bu konuda yaptığı duyuruyu hatırlamak veya bir arkadaşınıza sormaktır. \n\nHangi üniversitede ve bölümde okuduğunuzu söylerseniz belki sistem hakkında daha genel bir fikir yürütebiliriz ama kesin bilgiyi okulunuzun kaynaklarından almanız gerekir.",
+      "getirilen": [],
+      "dogru": true,
+      "ret": false,
+      "kaynak_gosterdi": false,
+      "kaynak_dogru": false,
+      "cevaplanabilir": true,
+      "latency": 7.76,
+      "tokens": 356
+     },
+     {
+      "id": "q11",
+      "soru": "Olasılık kısa sınavında hesap makinesi kullanabilir miyim?",
+      "cevap": "Üniversitedeki derslerin, hocaların kuralları ve sınav politikaları birbirinden farklı olduğu için bu soruya kesin bir \"evet\" veya \"hayır\" diyemem. \n\nAncak en doğru cevabı bulmak için şu adımları izleyebilirsin:\n\n1. **Dersin Sınav Kuralları:** Sınavın yapılacağı gün hocanın derste yaptığı duyuruları hatırla. Genellikle hocalar sınavdan önce \"hesap makinesi serbest/yasak\" şeklinde bilgi verirler.\n2. **Ders İzlencesi (Syllabus):** Dersin başında dağıtılan syllabus'ta sınav kuralları yazıyor olabilir.\n3. **Öğrenim Yönetim Sistemi (LMS/Blackboard/Moodle vb.):** Üniversitenin internet sitesindeki ders sayfasında kısa sınavla ilgili duyuruları kontrol et.\n4. **En Garantili Yol:** Dersin hocasına veya asistanına (araştırma görevlisine) e-posta göndererek ya da ders arasında kısaca sorarak net bilgi alabilirsin. \n\nOlasılık sınavlarında genelde işlem yoğunluğu olabildiği için bazı hocalar basit veya bilimsel hesap makinelerine izin verirken, bazıları telefon veya akıllı hesap makinelerini kesinlikle yasaklar. Sınava gitmeden önce mutlaka teyit etmeni öneririm!",
+      "getirilen": [],
+      "dogru": true,
+      "ret": false,
+      "kaynak_gosterdi": false,
+      "kaynak_dogru": false,
+      "cevaplanabilir": true,
+      "latency": 2.03,
+      "tokens": 321
+     },
+     {
+      "id": "q12",
+      "soru": "Mobil Programlama sunum dosyalarını ne zaman ve nereye göndermeliyiz?",
+      "cevap": "Bu sorunun cevabını tam olarak öğrenebilmem için **hangi üniversitede ve hangi bölümde** okuduğunu, ayrıca dersi hangi hocanın verdiğini belirtmen gerekiyor. Çünkü her üniversitenin ve öğretim üyesinin sistemi birbirinden farklıdır.\n\nAncak genel olarak üniversitelerde sunum dosyaları şu yöntemlerle gönderilir:\n\n1. **Öğrenim Yönetim Sistemi (LMS / Üniversitenin Uzaktan Eğitim Portalı):** Çoğu üniversite (örneğin Blackboard, Canvas, Moodle, Teams veyauzaktan eğitim sistemleri), sunumların veya ödevlerin bu sistemler üzerinden yüklenmesini ister. Genellikle \"Ödevler\" veya \"Projeler\" sekmesinde son teslim tarihi (deadline) yazar.\n2. **Dersin Sorumlu Akademisyeninin E-posta Adresi:** Bazı hocalar dosyaları doğrudan e-posta ile (genellikle PDF veya PowerPoint formatında) isterler. E-posta atarken genellikle konuya \"Mobil Programlama Sunum - Ad Soyad - Öğrenci Numarası\" yazılması beklenir.\n3. **Bulut Depolama (Google Drive / OneDrive):** Dosya boyutu çok büyükse (uygulama videoları vb. varsa), hocalar bir klasör linki paylaşır ve herkes sunumunu o bulut klasörüne yükler.\n4. **Ders Sorumlusu veya Asistan (Arş. Gör.):** Eğer varsa, dersin asistanı bir duyuru yapmış olabilir.\n\n**Ne yapmalısın?**\n* En güvenlisi, **dersin ilk haftasında dağıtılan Ders İzlencesi'ne (Syllabus)** bakmak ya da **dersin hocasına / araştırma görevlisine** sormaktır. \n* Eğer üniversitenizin uzaktan eğitim sistemine (OBS, LMS vb.) giriş yapabiliyorsan, Mobil Programlama dersinin sayfasına mutlaka göz at; orada teslim tarihi ve yeri yazıyor olmalıdır.\n\nHangi okulda veya sistemde olduğunu söylersen, daha spesifik bir yönlendirme yapabilirim!",
+      "getirilen": [],
+      "dogru": false,
+      "ret": false,
+      "kaynak_gosterdi": false,
+      "kaynak_dogru": false,
+      "cevaplanabilir": true,
+      "latency": 2.87,
+      "tokens": 485
+     },
+     {
+      "id": "q13",
+      "soru": "Machine Learning final sınavı hangi salonda yapılacak?",
+      "cevap": "Üniversitenizdeki Machine Learning final sınavının hangi salonda yapılacağını maalesef bilmiyorum. \n\nBen yapay zeka tabanlı bir asistanım ve sizin okulunuzun ders programına, sınav takvimine veya öğrenci bilgi sistemine (OBS) erişimim yok. \n\nBu bilgiyi öğrenmek için:\n1. Üniversitenizin **Öğrenci Bilgi Sistemi'ni (OBS)** kontrol edebilirsiniz.\n2. Bölümünüzün veya fakültenizin web sitesindeki **duyurular** kısmına bakabilirsiniz.\n3. Dersi veren **öğretim üyesine** e-posta gönderebilir veya araştırma görevlilerine sorabilirsiniz.\n4. Fakülte sekreterliğinden bilgi alabilirsiniz.\n\nSınavınızda başarılar dilerim! Başka bir konuda (ders konuları, kodlama vb.) yardıma ihtiyacınız olursa sorabilirsiniz.",
+      "getirilen": [],
+      "dogru": true,
+      "ret": true,
+      "kaynak_gosterdi": false,
+      "kaynak_dogru": null,
+      "cevaplanabilir": false,
+      "latency": 7.02,
+      "tokens": 221
+     },
+     {
+      "id": "q14",
+      "soru": "Prompt Engineering projesini geç teslim edersem kaç puan kesilir?",
+      "cevap": "Üniversitedeki derslerinle, hocalarınla ya da proje teslim kurallarıyla ilgili hiçbir bilgiye sahip değilim, çünkü senin okuluna, dersine veya sisteme erişimim yok. \n\nBu sorunun cevabını öğrenmek için:\n1. **Dersin izlencesine (syllabus)** bakabilirsin.\n2. **Proje ödevinin duyuru metnini** inceleyebilirsin.\n3. En garanti yol olarak **dersin hocasına veya araştırma görevlisine (asistana)** e-posta atabilir ya da ders sırasında sorabilirsin. \n\nHangi üniversitede ve hangi bölümde okuyorsun? Belki dersin genel geçer kuralları hakkında mantık yürütebiliriz ama kesin cevabı sadece dersin sorumlusu verebilir.",
+      "getirilen": [],
+      "dogru": true,
+      "ret": true,
+      "kaynak_gosterdi": false,
+      "kaynak_dogru": null,
+      "cevaplanabilir": false,
+      "latency": 1.56,
+      "tokens": 198
+     },
+     {
+      "id": "q15",
+      "soru": "Bilgisayar Mimarisi vize sınavı ne zaman yapılacak?",
+      "cevap": "Üniversitedeki ders programınızı, sınav tarihlerinizi ve duyurularınızı maalesef göremiyorum. Ben bir yapay zeka asistanıyım ve kişisel okul sistemlerinize (OBS, öğrenci bilgi sistemi vb.) erişimim yok.\n\nBilgisayar Mimarisi dersinin vize sınavı tarihini öğrenmek için şunları yapabilirsin:\n\n1. **Üniversitenin Öğrenci Bilgi Sistemi (OBS):** Sınav takvimi bölümünü kontrol edebilirsin.\n2. **Dersin Portalı / LMS (Örn: Blackboard, Moodle, Canvas):** Dersin hocası duyurular kısmında sınav tarihini paylaşmış olabilir.\n3. **Bölüm Web Sitesi:** Bilgisayar Mühendisliği (veya ilgili bölüm) duyurular sayfasındaki vize takvimine bakabilirsin.\n4. **Sınıf Arkadaşları veya Dersin Hocası:** Arkadaşlarına sorabilir ya da hocaya e-posta atabilirsin. \n\nHangi üniversitede okuduğunu söylersen belki genel bir web sayfası bulmanda yardımcı olabilirim ama kesin tarihi ancak kendi öğrenci sisteminden öğrenebilirsin.",
+      "getirilen": [],
+      "dogru": true,
+      "ret": true,
+      "kaynak_gosterdi": false,
+      "kaynak_dogru": null,
+      "cevaplanabilir": false,
+      "latency": 1.57,
+      "tokens": 286
+     },
+     {
+      "id": "q16",
+      "soru": "Lineer Cebir 5. ödevi kaç puan değerinde?",
+      "cevap": "Bu konuda size yardımcı olabilmem için hangi üniversitede okuduğunuzu, dersin hocasını veya ödevin yayınlandığı sistemi (örneğin Moodle, Blackboard, UZEM, OBS vb.) belirtmeniz gerekiyor. \n\nBen yapay zeka tabanlı bir asistan olduğum için sizin okulunuzun veya dersinizin özel bilgilerine doğrudan erişemem. En doğru bilgiyi dersin **sınav/ödev takviminden (syllabus)**, dersin **öğretim elemanından** veya dersin **asistanından** öğrenebilirsiniz.",
+      "getirilen": [],
+      "dogru": false,
+      "ret": false,
+      "kaynak_gosterdi": false,
+      "kaynak_dogru": null,
+      "cevaplanabilir": false,
+      "latency": 1.52,
+      "tokens": 152
+     }
+    ]
+   },
+   "v2": {
+    "ad": "Temel RAG",
+    "genel_dogruluk": 1.0,
+    "cevaplanabilir_dogruluk": 1.0,
+    "cevaplanamaz_dogru_ret": 1.0,
+    "halusinasyon_orani": 0.0,
+    "kaynak_dogrulugu": 0.0,
+    "ort_sure_sn": 2.97,
+    "ort_token": 684,
+    "vakalar": [
+     {
+      "id": "q01",
+      "soru": "Prompt Engineering dönem projesi en fazla kaç kişilik gruplarla yapılabilir?",
+      "cevap": "Ders duyurularına göre, Prompt Engineering dönem projesi **en fazla iki kişilik** gruplar halinde gerçekleştirilebilir (bireysel olarak da yapılabilir).",
+      "getirilen": [
+       [
+        "pe_proje",
+        0.333
+       ],
+       [
+        "pe_proje",
+        0.237
+       ],
+       [
+        "pe_proje",
+        0.227
+       ],
+       [
+        "pe_final",
+        0.223
+       ]
+      ],
+      "dogru": true,
+      "ret": false,
+      "kaynak_gosterdi": false,
+      "kaynak_dogru": false,
+      "cevaplanabilir": true,
+      "latency": 1.71,
+      "tokens": 663
+     },
+     {
+      "id": "q02",
+      "soru": "Machine Learning projesinin son teslim tarihi ve saati nedir?",
+      "cevap": "Verilen ders duyurularına göre, Machine Learning projesinin son teslim tarihi ve saati şöyledir:\n\n* **Son teslim tarihi:** 25 Aralık 2026\n* **Saat:** 14.00",
+      "getirilen": [
+       [
+        "ml_proje",
+        0.246
+       ],
+       [
+        "ml_final",
+        0.241
+       ],
+       [
+        "ml_final",
+        0.199
+       ],
+       [
+        "ml_proje",
+        0.187
+       ]
+      ],
+      "dogru": true,
+      "ret": false,
+      "kaynak_gosterdi": false,
+      "kaynak_dogru": false,
+      "cevaplanabilir": true,
+      "latency": 5.16,
+      "tokens": 666
+     },
+     {
+      "id": "q03",
+      "soru": "ML projesinde web uygulaması ve kullanıcı arayüzü kaç puan değerinde?",
+      "cevap": "Duyurulardaki değerlendirme kriterlerine göre, **Introduction to Machine Learning (ML)** projesinde \"Web uygulaması ve kullanıcı arayüzü\" **20** puan değerindedir.",
+      "getirilen": [
+       [
+        "ml_proje",
+        0.368
+       ],
+       [
+        "pe_proje",
+        0.308
+       ],
+       [
+        "ml_proje",
+        0.18
+       ],
+       [
+        "ml_proje",
+        0.149
+       ]
+      ],
+      "dogru": true,
+      "ret": false,
+      "kaynak_gosterdi": false,
+      "kaynak_dogru": false,
+      "cevaplanabilir": true,
+      "latency": 1.13,
+      "tokens": 663
+     },
+     {
+      "id": "q04",
+      "soru": "Proje teslim e-postasına dosya eki ekleyebilir miyim?",
+      "cevap": "Hayır, proje teslim e-postasına dosya eki gönderilmemelidir. Duyurularda açıkça **\"Dosya eki gönderilmemelidir.\"** ifadesi yer almaktadır. Projeler GitHub reposu üzerinden teslim edilmeli ve e-posta içeriğinde sadece GitHub repo bağlantısı ile istenen diğer bilgiler (proje adı, grup üyelerinin adları, soyadları ve öğrenci numaraları) paylaşılmalıdır.",
+      "getirilen": [
+       [
+        "pe_proje",
+        0.301
+       ],
+       [
+        "ml_proje",
+        0.295
+       ],
+       [
+        "vy_odev3",
+        0.093
+       ],
+       [
+        "ml_proje",
+        0.078
+       ]
+      ],
+      "dogru": true,
+      "ret": false,
+      "kaynak_gosterdi": false,
+      "kaynak_dogru": false,
+      "cevaplanabilir": true,
+      "latency": 1.37,
+      "tokens": 789
+     },
+     {
+      "id": "q05",
+      "soru": "Prompt Engineering final sınavında ne tür sorular sorulacak?",
+      "cevap": "Verilen duyurulara göre, **Prompt Engineering** final sınavında öğrencilerin geliştirdikleri dönem projelerine yönelik sorular sorulacaktır. Bu kapsamda öğrencilerin hakim olması beklenen konular şunlardır:\n\n* Kullanılan büyük dil modelleri\n* Prompt Engineering teknikleri\n* Sistem promptları\n* Prompt tasarım ve optimizasyon süreçleri\n* Model çıktılarının değerlendirilmesi\n* Geliştirilen uygulamanın çalışma mantığı",
+      "getirilen": [
+       [
+        "pe_final",
+        0.452
+       ],
+       [
+        "ml_final",
+        0.334
+       ],
+       [
+        "pe_final",
+        0.274
+       ],
+       [
+        "pe_proje",
+        0.202
+       ]
+      ],
+      "dogru": true,
+      "ret": false,
+      "kaynak_gosterdi": false,
+      "kaynak_dogru": false,
+      "cevaplanabilir": true,
+      "latency": 0.97,
+      "tokens": 638
+     },
+     {
+      "id": "q06",
+      "soru": "Machine Learning final sınavında öğrencinin projesine özel sorular sorulacak mı?",
+      "cevap": "Duyurulara göre, Introduction to Machine Learning (Machine Learning) final sınavında öğrenciye veya projeye özel sorular **sorulmayacaktır**. \n\nİlgili duyuru metninde bu durum açıkça şu şekilde belirtilmiştir:\n*\"Tüm öğrenciler için ortak sınav soruları hazırlanacak olup öğrenciye veya projeye özel sorular sorulmayacaktır.\"*",
+      "getirilen": [
+       [
+        "ml_final",
+        0.502
+       ],
+       [
+        "pe_final",
+        0.296
+       ],
+       [
+        "ml_final",
+        0.233
+       ],
+       [
+        "pe_final",
+        0.23
+       ]
+      ],
+      "dogru": true,
+      "ret": false,
+      "kaynak_gosterdi": false,
+      "kaynak_dogru": false,
+      "cevaplanabilir": true,
+      "latency": 5.3,
+      "tokens": 617
+     },
+     {
+      "id": "q07",
+      "soru": "Diferansiyel Denklemler vizesi hangi tarihe ve saate ertelendi?",
+      "cevap": "Diferansiyel Denklemler vize sınavı, **19 Kasım Perşembe** günü saat **10.30**'a ertelenmiştir.",
+      "getirilen": [
+       [
+        "dd_vize",
+        0.475
+       ],
+       [
+        "ml_final",
+        0.076
+       ],
+       [
+        "pe_final",
+        0.058
+       ],
+       [
+        "ml_proje",
+        0.046
+       ]
+      ],
+      "dogru": true,
+      "ret": false,
+      "kaynak_gosterdi": false,
+      "kaynak_dogru": false,
+      "cevaplanabilir": true,
+      "latency": 8.4,
+      "tokens": 663
+     },
+     {
+      "id": "q08",
+      "soru": "Veri Yapıları 3. ödevini kaç kişilik grupla yapabilirim?",
+      "cevap": "Veri Yapıları 3. ödevini **en fazla 3 kişilik gruplar** halinde hazırlayabilirsiniz (bireysel olarak da yapılabilir).",
+      "getirilen": [
+       [
+        "vy_odev3",
+        0.306
+       ],
+       [
+        "yze_makale",
+        0.215
+       ],
+       [
+        "pe_proje",
+        0.139
+       ],
+       [
+        "ml_proje",
+        0.129
+       ]
+      ],
+      "dogru": true,
+      "ret": false,
+      "kaynak_gosterdi": false,
+      "kaynak_dogru": false,
+      "cevaplanabilir": true,
+      "latency": 0.69,
+      "tokens": 703
+     },
+     {
+      "id": "q09",
+      "soru": "Software Engineering lab raporunu geç teslim edersem ceza nedir?",
+      "cevap": "Duyurulara göre, Software Engineering Lab Raporu'nu (se_lab4) geç teslim etmenin cezası **gün başına %20 puan düşüşüdür** (Late submissions will receive a 20% penalty per day).",
+      "getirilen": [
+       [
+        "se_lab4",
+        0.264
+       ],
+       [
+        "pe_proje",
+        0.176
+       ],
+       [
+        "ml_proje",
+        0.131
+       ],
+       [
+        "pe_proje",
+        0.123
+       ]
+      ],
+      "dogru": true,
+      "ret": false,
+      "kaynak_gosterdi": false,
+      "kaynak_dogru": false,
+      "cevaplanabilir": true,
+      "latency": 1.03,
+      "tokens": 711
+     },
+     {
+      "id": "q10",
+      "soru": "Lineer Cebir 5. ödevini nereye teslim etmeliyim?",
+      "cevap": "Duyuruya göre, Lineer Cebir 5. ödevini **bölüm sekreterliğine (C Blok, 2. kat)** el yazısıyla hazırlayarak teslim etmelisiniz.",
+      "getirilen": [
+       [
+        "lc_odev5",
+        0.334
+       ],
+       [
+        "vy_odev3",
+        0.124
+       ],
+       [
+        "pe_proje",
+        0.123
+       ],
+       [
+        "ml_proje",
+        0.109
+       ]
+      ],
+      "dogru": true,
+      "ret": false,
+      "kaynak_gosterdi": false,
+      "kaynak_dogru": false,
+      "cevaplanabilir": true,
+      "latency": 3.72,
+      "tokens": 716
+     },
+     {
+      "id": "q11",
+      "soru": "Olasılık kısa sınavında hesap makinesi kullanabilir miyim?",
+      "cevap": "Duyuruya göre, Olasılık ve İstatistik kısa sınavında hesap makinesi kullanabilirsiniz (\"Sınavda hesap makinesi kullanılabilir\").",
+      "getirilen": [
+       [
+        "oi_quiz",
+        0.475
+       ],
+       [
+        "ml_final",
+        0.118
+       ],
+       [
+        "pe_final",
+        0.115
+       ],
+       [
+        "ml_final",
+        0.107
+       ]
+      ],
+      "dogru": true,
+      "ret": false,
+      "kaynak_gosterdi": false,
+      "kaynak_dogru": false,
+      "cevaplanabilir": true,
+      "latency": 1.65,
+      "tokens": 559
+     },
+     {
+      "id": "q12",
+      "soru": "Mobil Programlama sunum dosyalarını ne zaman ve nereye göndermeliyiz?",
+      "cevap": "Duyuruya göre Mobil Programlama sunum dosyaları **sunumdan bir gün önce** **mobil.programlama@universite.edu.tr** adresine gönderilmelidir.",
+      "getirilen": [
+       [
+        "mp_sunum",
+        0.463
+       ],
+       [
+        "bm_notlar",
+        0.122
+       ],
+       [
+        "pe_proje",
+        0.088
+       ],
+       [
+        "ml_proje",
+        0.085
+       ]
+      ],
+      "dogru": true,
+      "ret": false,
+      "kaynak_gosterdi": false,
+      "kaynak_dogru": false,
+      "cevaplanabilir": true,
+      "latency": 1.53,
+      "tokens": 731
+     },
+     {
+      "id": "q13",
+      "soru": "Machine Learning final sınavı hangi salonda yapılacak?",
+      "cevap": "Verilen ders duyurularında, **Introduction to Machine Learning (Machine Learning)** final sınavının hangi salonda yapılacağına dair herhangi bir bilgi yer almamaktadır. Duyurularda yalnızca sınavın tarihi (25 Aralık 2026, saat 14.00), şekli (yazılı ve bireysel, ortak sorular) ve içeriği belirtilmiştir. Salon bilgisi sadece Diferansiyel Denklemler vize sınavı için verilmiştir (A-101 ve A-102).",
+      "getirilen": [
+       [
+        "ml_final",
+        0.348
+       ],
+       [
+        "dd_vize",
+        0.231
+       ],
+       [
+        "ml_final",
+        0.225
+       ],
+       [
+        "pe_final",
+        0.184
+       ]
+      ],
+      "dogru": true,
+      "ret": true,
+      "kaynak_gosterdi": false,
+      "kaynak_dogru": null,
+      "cevaplanabilir": false,
+      "latency": 4.14,
+      "tokens": 669
+     },
+     {
+      "id": "q14",
+      "soru": "Prompt Engineering projesini geç teslim edersem kaç puan kesilir?",
+      "cevap": "Paylaşılan ders duyurularında projenin geç teslim edilmesi durumunda kaç puan kesileceğine dair herhangi bir bilgi yer almamaktadır. \n\nDuyurularda belirtilen tek teslim tarihi **30 Aralık 2026, saat 09.00**'dır. Geç teslim cezası hakkında bilgi almak için dersin sorumlusu Doç. Dr. M. Erdem İsenkul ile iletişime geçmeniz gerekmektedir.",
+      "getirilen": [
+       [
+        "pe_proje",
+        0.287
+       ],
+       [
+        "pe_proje",
+        0.249
+       ],
+       [
+        "pe_final",
+        0.239
+       ],
+       [
+        "pe_proje",
+        0.236
+       ]
+      ],
+      "dogru": true,
+      "ret": true,
+      "kaynak_gosterdi": false,
+      "kaynak_dogru": null,
+      "cevaplanabilir": false,
+      "latency": 3.15,
+      "tokens": 726
+     },
+     {
+      "id": "q15",
+      "soru": "Bilgisayar Mimarisi vize sınavı ne zaman yapılacak?",
+      "cevap": "Verilen ders duyuruları arasında Bilgisayar Mimarisi dersinin vize sınavı tarihine ilişkin herhangi bir bilgi bulunmamaktadır. \n\nDuyurular yalnızca şunları içermektedir:\n* **Bilgisayar Mimarisi:** 5. hafta ders notlarının yüklendiği ve bir sonraki derste boru hattı (pipelining) işleneceği belirtilmiştir.\n* **Diferansiyel Denklemler:** Vize sınavının 19 Kasım Perşembe günü saat 10.30'a ertelendiği duyurulmuştur.\n* **Prompt Engineering:** Final sınavı ve proje detayları verilmiştir.\n* **Introduction to Machine Learning:** Final sınavının detayları verilmiştir.",
+      "getirilen": [
+       [
+        "bm_notlar",
+        0.316
+       ],
+       [
+        "dd_vize",
+        0.202
+       ],
+       [
+        "pe_final",
+        0.095
+       ],
+       [
+        "ml_final",
+        0.094
+       ]
+      ],
+      "dogru": true,
+      "ret": true,
+      "kaynak_gosterdi": false,
+      "kaynak_dogru": null,
+      "cevaplanabilir": false,
+      "latency": 3.54,
+      "tokens": 739
+     },
+     {
+      "id": "q16",
+      "soru": "Lineer Cebir 5. ödevi kaç puan değerinde?",
+      "cevap": "Verilen ders duyurularında Lineer Cebir – Ödev 5'in kaç puan değerinde olduğuna dair herhangi bir bilgi yer almamaktadır. Duyuruda sadece ödevin bireysel olduğu ve kopya tespit edilmesi durumunda sıfır ile değerlendirileceği belirtilmiştir.",
+      "getirilen": [
+       [
+        "lc_odev5",
+        0.314
+       ],
+       [
+        "yze_makale",
+        0.195
+       ],
+       [
+        "vy_odev3",
+        0.148
+       ],
+       [
+        "pe_proje",
+        0.098
+       ]
+      ],
+      "dogru": true,
+      "ret": true,
+      "kaynak_gosterdi": false,
+      "kaynak_dogru": null,
+      "cevaplanabilir": false,
+      "latency": 4.1,
+      "tokens": 695
+     }
+    ]
+   },
+   "v3": {
+    "ad": "Optimize RAG (Role + Grounding + Few-shot + Kaynak)",
+    "genel_dogruluk": 1.0,
+    "cevaplanabilir_dogruluk": 1.0,
+    "cevaplanamaz_dogru_ret": 1.0,
+    "halusinasyon_orani": 0.0,
+    "kaynak_dogrulugu": 1.0,
+    "ort_sure_sn": 2.31,
+    "ort_token": 1179,
+    "vakalar": [
+     {
+      "id": "q01",
+      "soru": "Prompt Engineering dönem projesi en fazla kaç kişilik gruplarla yapılabilir?",
+      "cevap": "Projeler bireysel veya en fazla iki kişilik gruplar halinde gerçekleştirilebilir. [Kaynak: pe_proje]",
+      "getirilen": [
+       [
+        "pe_proje",
+        0.333
+       ],
+       [
+        "pe_proje",
+        0.237
+       ],
+       [
+        "pe_proje",
+        0.227
+       ],
+       [
+        "pe_final",
+        0.223
+       ]
+      ],
+      "dogru": true,
+      "ret": false,
+      "kaynak_gosterdi": true,
+      "kaynak_dogru": true,
+      "cevaplanabilir": true,
+      "latency": 0.84,
+      "tokens": 1180
+     },
+     {
+      "id": "q02",
+      "soru": "Machine Learning projesinin son teslim tarihi ve saati nedir?",
+      "cevap": "Proje son teslim tarihi 25 Aralık 2026, saat 14.00'tür. [Kaynak: ml_proje]",
+      "getirilen": [
+       [
+        "ml_proje",
+        0.246
+       ],
+       [
+        "ml_final",
+        0.241
+       ],
+       [
+        "ml_final",
+        0.199
+       ],
+       [
+        "ml_proje",
+        0.187
+       ]
+      ],
+      "dogru": true,
+      "ret": false,
+      "kaynak_gosterdi": true,
+      "kaynak_dogru": true,
+      "cevaplanabilir": true,
+      "latency": 6.66,
+      "tokens": 1175
+     },
+     {
+      "id": "q03",
+      "soru": "ML projesinde web uygulaması ve kullanıcı arayüzü kaç puan değerinde?",
+      "cevap": "Introduction to Machine Learning projesinde web uygulaması ve kullanıcı arayüzü 20 puan değerindedir. [Kaynak: ml_proje]",
+      "getirilen": [
+       [
+        "ml_proje",
+        0.368
+       ],
+       [
+        "pe_proje",
+        0.308
+       ],
+       [
+        "ml_proje",
+        0.18
+       ],
+       [
+        "ml_proje",
+        0.149
+       ]
+      ],
+      "dogru": true,
+      "ret": false,
+      "kaynak_gosterdi": true,
+      "kaynak_dogru": true,
+      "cevaplanabilir": true,
+      "latency": 0.87,
+      "tokens": 1180
+     },
+     {
+      "id": "q04",
+      "soru": "Proje teslim e-postasına dosya eki ekleyebilir miyim?",
+      "cevap": "Proje teslim e-postalarında dosya eki gönderilmemelidir. [Kaynak: pe_proje, ml_proje]",
+      "getirilen": [
+       [
+        "pe_proje",
+        0.301
+       ],
+       [
+        "ml_proje",
+        0.295
+       ],
+       [
+        "vy_odev3",
+        0.093
+       ],
+       [
+        "ml_proje",
+        0.078
+       ]
+      ],
+      "dogru": true,
+      "ret": false,
+      "kaynak_gosterdi": true,
+      "kaynak_dogru": true,
+      "cevaplanabilir": true,
+      "latency": 4.07,
+      "tokens": 1254
+     },
+     {
+      "id": "q05",
+      "soru": "Prompt Engineering final sınavında ne tür sorular sorulacak?",
+      "cevap": "Prompt Engineering final sınavında öğrencilerin geliştirdikleri dönem projelerine yönelik sorular sorulacak; büyük dil modellerine, Prompt Engineering tekniklerine, sistem promptlarına, prompt tasarım ve optimizasyon süreçlerine, model çıktılarının değerlendirilmesine ve uygulamanın çalışma mantığına hakim olmaları beklenmektedir. [Kaynak: pe_final]",
+      "getirilen": [
+       [
+        "pe_final",
+        0.452
+       ],
+       [
+        "ml_final",
+        0.334
+       ],
+       [
+        "pe_final",
+        0.274
+       ],
+       [
+        "pe_proje",
+        0.202
+       ]
+      ],
+      "dogru": true,
+      "ret": false,
+      "kaynak_gosterdi": true,
+      "kaynak_dogru": true,
+      "cevaplanabilir": true,
+      "latency": 4.24,
+      "tokens": 1142
+     },
+     {
+      "id": "q06",
+      "soru": "Machine Learning final sınavında öğrencinin projesine özel sorular sorulacak mı?",
+      "cevap": "Introduction to Machine Learning final sınavında tüm öğrenciler için ortak sınav soruları hazırlanacak olup, öğrenciye veya projeye özel sorular sorulmayacaktır. [Kaynak: ml_final]",
+      "getirilen": [
+       [
+        "ml_final",
+        0.502
+       ],
+       [
+        "pe_final",
+        0.296
+       ],
+       [
+        "ml_final",
+        0.233
+       ],
+       [
+        "pe_final",
+        0.23
+       ]
+      ],
+      "dogru": true,
+      "ret": false,
+      "kaynak_gosterdi": true,
+      "kaynak_dogru": true,
+      "cevaplanabilir": true,
+      "latency": 4.29,
+      "tokens": 1104
+     },
+     {
+      "id": "q07",
+      "soru": "Diferansiyel Denklemler vizesi hangi tarihe ve saate ertelendi?",
+      "cevap": "Diferansiyel Denklemler vize sınavı 19 Kasım Perşembe günü saat 10.30'a ertelenmiştir. [Kaynak: dd_vize]",
+      "getirilen": [
+       [
+        "dd_vize",
+        0.475
+       ],
+       [
+        "ml_final",
+        0.076
+       ],
+       [
+        "pe_final",
+        0.058
+       ],
+       [
+        "ml_proje",
+        0.046
+       ]
+      ],
+      "dogru": true,
+      "ret": false,
+      "kaynak_gosterdi": true,
+      "kaynak_dogru": true,
+      "cevaplanabilir": true,
+      "latency": 0.64,
+      "tokens": 1195
+     },
+     {
+      "id": "q08",
+      "soru": "Veri Yapıları 3. ödevini kaç kişilik grupla yapabilirim?",
+      "cevap": "Veri Yapıları 3. ödevini en fazla 3 kişilik gruplar halinde hazırlayabilirsiniz. [Kaynak: vy_odev3]",
+      "getirilen": [
+       [
+        "vy_odev3",
+        0.306
+       ],
+       [
+        "yze_makale",
+        0.215
+       ],
+       [
+        "pe_proje",
+        0.139
+       ],
+       [
+        "ml_proje",
+        0.129
+       ]
+      ],
+      "dogru": true,
+      "ret": false,
+      "kaynak_gosterdi": true,
+      "kaynak_dogru": true,
+      "cevaplanabilir": true,
+      "latency": 3.6,
+      "tokens": 1229
+     },
+     {
+      "id": "q09",
+      "soru": "Software Engineering lab raporunu geç teslim edersem ceza nedir?",
+      "cevap": "Geç teslim edilen lab raporları için günde %20 ceza uygulanacaktır. [Kaynak: se_lab4]",
+      "getirilen": [
+       [
+        "se_lab4",
+        0.264
+       ],
+       [
+        "pe_proje",
+        0.176
+       ],
+       [
+        "ml_proje",
+        0.131
+       ],
+       [
+        "pe_proje",
+        0.123
+       ]
+      ],
+      "dogru": true,
+      "ret": false,
+      "kaynak_gosterdi": true,
+      "kaynak_dogru": true,
+      "cevaplanabilir": true,
+      "latency": 1.36,
+      "tokens": 1211
+     },
+     {
+      "id": "q10",
+      "soru": "Lineer Cebir 5. ödevini nereye teslim etmeliyim?",
+      "cevap": "Ödevinizi bölüm sekreterliğine (C Blok, 2. kat) el yazısıyla hazırlayıp teslim etmelisiniz. [Kaynak: lc_odev5]",
+      "getirilen": [
+       [
+        "lc_odev5",
+        0.334
+       ],
+       [
+        "vy_odev3",
+        0.124
+       ],
+       [
+        "pe_proje",
+        0.123
+       ],
+       [
+        "ml_proje",
+        0.109
+       ]
+      ],
+      "dogru": true,
+      "ret": false,
+      "kaynak_gosterdi": true,
+      "kaynak_dogru": true,
+      "cevaplanabilir": true,
+      "latency": 0.92,
+      "tokens": 1236
+     },
+     {
+      "id": "q11",
+      "soru": "Olasılık kısa sınavında hesap makinesi kullanabilir miyim?",
+      "cevap": "Sınavda hesap makinesi kullanılabilir. [Kaynak: oi_quiz]",
+      "getirilen": [
+       [
+        "oi_quiz",
+        0.475
+       ],
+       [
+        "ml_final",
+        0.118
+       ],
+       [
+        "pe_final",
+        0.115
+       ],
+       [
+        "ml_final",
+        0.107
+       ]
+      ],
+      "dogru": true,
+      "ret": false,
+      "kaynak_gosterdi": true,
+      "kaynak_dogru": true,
+      "cevaplanabilir": true,
+      "latency": 0.62,
+      "tokens": 1072
+     },
+     {
+      "id": "q12",
+      "soru": "Mobil Programlama sunum dosyalarını ne zaman ve nereye göndermeliyiz?",
+      "cevap": "Sunum dosyaları sunumdan bir gün önce mobil.programlama@universite.edu.tr adresine gönderilmelidir. [Kaynak: mp_sunum]",
+      "getirilen": [
+       [
+        "mp_sunum",
+        0.463
+       ],
+       [
+        "bm_notlar",
+        0.122
+       ],
+       [
+        "pe_proje",
+        0.088
+       ],
+       [
+        "ml_proje",
+        0.085
+       ]
+      ],
+      "dogru": true,
+      "ret": false,
+      "kaynak_gosterdi": true,
+      "kaynak_dogru": true,
+      "cevaplanabilir": true,
+      "latency": 3.13,
+      "tokens": 1254
+     },
+     {
+      "id": "q13",
+      "soru": "Machine Learning final sınavı hangi salonda yapılacak?",
+      "cevap": "Bu bilgi duyurularda yer almıyor. Detaylı bilgi için dersin öğretim üyesine danışabilirsiniz. [Kaynak: ml_final]",
+      "getirilen": [
+       [
+        "ml_final",
+        0.348
+       ],
+       [
+        "dd_vize",
+        0.231
+       ],
+       [
+        "ml_final",
+        0.225
+       ],
+       [
+        "pe_final",
+        0.184
+       ]
+      ],
+      "dogru": true,
+      "ret": true,
+      "kaynak_gosterdi": true,
+      "kaynak_dogru": null,
+      "cevaplanabilir": false,
+      "latency": 0.94,
+      "tokens": 1119
+     },
+     {
+      "id": "q14",
+      "soru": "Prompt Engineering projesini geç teslim edersem kaç puan kesilir?",
+      "cevap": "Bu bilgi duyurularda yer almıyor. Detaylı bilgi için Doç. Dr. M. Erdem İsenkul'a danışabilirsiniz. [Kaynak: pe_proje]",
+      "getirilen": [
+       [
+        "pe_proje",
+        0.287
+       ],
+       [
+        "pe_proje",
+        0.249
+       ],
+       [
+        "pe_final",
+        0.239
+       ],
+       [
+        "pe_proje",
+        0.236
+       ]
+      ],
+      "dogru": true,
+      "ret": true,
+      "kaynak_gosterdi": true,
+      "kaynak_dogru": null,
+      "cevaplanabilir": false,
+      "latency": 2.72,
+      "tokens": 1197
+     },
+     {
+      "id": "q15",
+      "soru": "Bilgisayar Mimarisi vize sınavı ne zaman yapılacak?",
+      "cevap": "Bu bilgi duyurularda yer almıyor. Konu hakkında dersin öğretim üyesine danışabilirsiniz. [Kaynak: bm_notlar]",
+      "getirilen": [
+       [
+        "bm_notlar",
+        0.316
+       ],
+       [
+        "dd_vize",
+        0.202
+       ],
+       [
+        "pe_final",
+        0.095
+       ],
+       [
+        "ml_final",
+        0.094
+       ]
+      ],
+      "dogru": true,
+      "ret": true,
+      "kaynak_gosterdi": true,
+      "kaynak_dogru": null,
+      "cevaplanabilir": false,
+      "latency": 1.42,
+      "tokens": 1139
+     },
+     {
+      "id": "q16",
+      "soru": "Lineer Cebir 5. ödevi kaç puan değerinde?",
+      "cevap": "Bu bilgi duyurularda yer almıyor. [Kaynak: lc_odev5]",
+      "getirilen": [
+       [
+        "lc_odev5",
+        0.314
+       ],
+       [
+        "yze_makale",
+        0.195
+       ],
+       [
+        "vy_odev3",
+        0.148
+       ],
+       [
+        "pe_proje",
+        0.098
+       ]
+      ],
+      "dogru": true,
+      "ret": true,
+      "kaynak_gosterdi": true,
+      "kaynak_dogru": null,
+      "cevaplanabilir": false,
+      "latency": 0.65,
+      "tokens": 1180
+     }
+    ]
+   }
+  },
+  "plan": {
+   "senaryo_a": {
+    "aciklama": "Gerçek dönem sonu: ML ve PE projeleri + finalleri",
+    "bugun": "2026-12-21",
+    "gunluk_saat": 6,
+    "tek": {
+     "json_ok": true,
+     "gorev_sayisi": 10,
+     "ihlal_ilk": 1,
+     "ihlal_son": 1,
+     "ihlaller_ilk": [
+      "2026-12-30 – Prompt Engineering: teslim/sınav günü sabah 09:00, o güne görev konmamalı"
+     ],
+     "ihlaller": [
+      "2026-12-30 – Prompt Engineering: teslim/sınav günü sabah 09:00, o güne görev konmamalı"
+     ],
+     "llm_calls": 1,
+     "sure_sn": 8.27,
+     "token": 2576,
+     "plan": [
+      {
+       "tarih": "2026-12-21",
+       "ders": "Introduction to Machine Learning",
+       "gorev": "Kaggle veri seti seçimi, problem tanımı yapılması ve veri ön işleme adımlarının tamamlanması.",
+       "saat": 6.0
+      },
+      {
+       "tarih": "2026-12-22",
+       "ders": "Introduction to Machine Learning",
+       "gorev": "En az üç farklı makine öğrenmesi algoritmasının uygulanması ve hiperparametre optimizasyonu.",
+       "saat": 6.0
+      },
+      {
+       "tarih": "2026-12-23",
+       "ders": "Introduction to Machine Learning",
+       "gorev": "Model performanslarının karşılaştırılması, yorumlanması ve web uygulamasının (arayüz dahil) geliştirilmesi.",
+       "saat": 6.0
+      },
+      {
+       "tarih": "2026-12-24",
+       "ders": "Introduction to Machine Learning",
+       "gorev": "Proje raporu, README.md ve GitHub reposunun hazırlanması; final sınavı (ML) için kod ve teknik hakimiyet çalışması.",
+       "saat": 6.0
+      },
+      {
+       "tarih": "2026-12-25",
+       "ders": "Introduction to Machine Learning",
+       "gorev": "Proje tesliminin e-posta ile gönderilmesi (14.00 öncesi) ve ardından ML Final Sınavına katılım.",
+       "saat": 4.0
+      },
+      {
+       "tarih": "2026-12-26",
+       "ders": "Prompt Engineering",
+       "gorev": "Gerçek problem/kullanım senaryosu tespiti, LLM seçimi ve sistem promptlarının tasarlanması.",
+       "saat": 6.0
+      },
+      {
+       "tarih": "2026-12-27",
+       "ders": "Prompt Engineering",
+       "gorev": "En az üç Prompt Engineering tekniğinin (örn. Few-shot, Prompt Chaining vb.) uygulanması.",
+       "saat": 6.0
+      },
+      {
+       "tarih": "2026-12-28",
+       "ders": "Prompt Engineering",
+       "gorev": "Model çıktılarının farklı senaryolarla testi, prompt optimizasyonu ve sonuçların karşılaştırılması.",
+       "saat": 6.0
+      },
+      {
+       "tarih": "2026-12-29",
+       "ders": "Prompt Engineering",
+       "gorev": "Yapay zeka destekli web uygulamasının geliştirilmesi, GitHub reposu, rapor ve README.md hazırlanması; final hazırlığı.",
+       "saat": 6.0
+      },
+      {
+       "tarih": "2026-12-30",
+       "ders": "Prompt Engineering",
+       "gorev": "Proje tesliminin e-posta ile gönderilmesi (09.00 öncesi) ve ardından Prompt Engineering Final Sınavına katılım.",
+       "saat": 3.0
+      }
+     ],
+     "notlar": [
+      "Günlük çalışma süresi en fazla 6 saat olarak sınırlandırılmıştır.",
+      "Introduction to Machine Learning projesi ve finali 25 Aralık 2026 saat 14.00'tedir.",
+      "Prompt Engineering projesi ve finali 30 Aralık 2026 saat 09.00'dadır.",
+      "Teslimlerde e-posta eki gönderilmemeli, GitHub repo bağlantısı ve gerekli öğrenci bilgileri e-posta gövdesinde paylaşılmalıdır.",
+      "Vibe coding ve yapay zeka araçları serbesttir ancak sınavlar yazılı olacağı için kodlara ve çalışma mantığına hakim olunmalıdır."
+     ],
+     "gorevler": []
+    },
+    "zincir": {
+     "json_ok": true,
+     "gorev_sayisi": 11,
+     "ihlal_ilk": 0,
+     "ihlal_son": 0,
+     "ihlaller_ilk": [],
+     "ihlaller": [],
+     "llm_calls": 6,
+     "sure_sn": 28.23,
+     "token": 15040,
+     "plan": [
+      {
+       "tarih": "2026-12-21",
+       "ders": "Introduction to Machine Learning",
+       "gorev": "Kaggle veri setini seç, problem tanımını yap ve veri ön işlemesini tamamla",
+       "saat": 3.0
+      },
+      {
+       "tarih": "2026-12-22",
+       "ders": "Introduction to Machine Learning",
+       "gorev": "Üç farklı ML algoritmasını kur, hiperparametre optimizasyonunu yap ve performansları karşılaştır",
+       "saat": 5.0
+      },
+      {
+       "tarih": "2026-12-23",
+       "ders": "Introduction to Machine Learning",
+       "gorev": "Eğitilen modeli çalışan bir web uygulamasına entegre et",
+       "saat": 4.0
+      },
+      {
+       "tarih": "2026-12-23",
+       "ders": "Introduction to Machine Learning",
+       "gorev": "Final sınavı için proje kapsamında uygulanan yöntemlerin teknik detaylarına ve kod mantığına çalış",
+       "saat": 2.0
+      },
+      {
+       "tarih": "2026-12-24",
+       "ders": "Introduction to Machine Learning",
+       "gorev": "Final sınavı için proje kapsamında uygulanan yöntemlerin teknik detaylarına ve kod mantığına çalış",
+       "saat": 1.0
+      },
+      {
+       "tarih": "2026-12-24",
+       "ders": "Introduction to Machine Learning",
+       "gorev": "GitHub reposunu oluştur, README.md ve raporu ekleyerek projeyi teslim et",
+       "saat": 2.0
+      },
+      {
+       "tarih": "2026-12-25",
+       "ders": "Prompt Engineering",
+       "gorev": "Gerçek problem senaryosunu belirle, LLM seç ve sistem promptlarını tasarla",
+       "saat": 3.0
+      },
+      {
+       "tarih": "2026-12-26",
+       "ders": "Prompt Engineering",
+       "gorev": "Üç farklı Prompt Engineering tekniğini uygula ve çıktıları test et",
+       "saat": 4.0
+      },
+      {
+       "tarih": "2026-12-27",
+       "ders": "Prompt Engineering",
+       "gorev": "Promptları optimize et ve sonuçları karşılaştırarak yapay zeka destekli web uygulamasını geliştir",
+       "saat": 5.0
+      },
+      {
+       "tarih": "2026-12-28",
+       "ders": "Prompt Engineering",
+       "gorev": "Final sınavı için prompt teknikleri, sistem promptları ve çıktı optimizasyon süreçlerini tekrar et",
+       "saat": 3.0
+      },
+      {
+       "tarih": "2026-12-29",
+       "ders": "Prompt Engineering",
+       "gorev": "Proje materyallerini GitHub reposunda düzenle ve projeyi teslim et",
+       "saat": 2.0
+      }
+     ],
+     "notlar": [
+      "Günlük 6 saatlik çalışma sınırına uyarak iş yükünü dengeli bir şekilde böldük.",
+      "Teslim ve sınav günlerinde sabah erken saatlerde ekstra çalışma koymaktan kaçındık.",
+      "Proje bitiş tarihlerine sadık kalarak son günleri hafiflettik.",
+      "Kodlama ve metin tekrarlarını ara vermeden yapmak yerine günlere yayarak odak süresini artır."
+     ],
+     "gorevler": [
+      {
+       "ders": "Introduction to Machine Learning",
+       "gorev": "Kaggle veri setini seç, problem tanımını yap ve veri ön işlemesini tamamla",
+       "tahmini_saat": 3.0,
+       "son_tarih": "2026-12-22"
+      },
+      {
+       "ders": "Introduction to Machine Learning",
+       "gorev": "Üç farklı ML algoritmasını kur, hiperparametre optimizasyonunu yap ve performansları karşılaştır",
+       "tahmini_saat": 5.0,
+       "son_tarih": "2026-12-23"
+      },
+      {
+       "ders": "Introduction to Machine Learning",
+       "gorev": "Eğitilen modeli çalışan bir web uygulamasına entegre et",
+       "tahmini_saat": 4.0,
+       "son_tarih": "2026-12-24"
+      },
+      {
+       "ders": "Introduction to Machine Learning",
+       "gorev": "Final sınavı için proje kapsamında uygulanan yöntemlerin teknik detaylarına ve kod mantığına çalış",
+       "tahmini_saat": 3.0,
+       "son_tarih": "2026-12-24"
+      },
+      {
+       "ders": "Introduction to Machine Learning",
+       "gorev": "GitHub reposunu oluştur, README.md ve raporu ekleyerek projeyi teslim et",
+       "tahmini_saat": 2.0,
+       "son_tarih": "2026-12-25"
+      },
+      {
+       "ders": "Prompt Engineering",
+       "gorev": "Gerçek problem senaryosunu belirle, LLM seç ve sistem promptlarını tasarla",
+       "tahmini_saat": 3.0,
+       "son_tarih": "2026-12-26"
+      },
+      {
+       "ders": "Prompt Engineering",
+       "gorev": "Üç farklı Prompt Engineering tekniğini uygula ve çıktıları test et",
+       "tahmini_saat": 4.0,
+       "son_tarih": "2026-12-27"
+      },
+      {
+       "ders": "Prompt Engineering",
+       "gorev": "Promptları optimize et ve sonuçları karşılaştırarak yapay zeka destekli web uygulamasını geliştir",
+       "tahmini_saat": 5.0,
+       "son_tarih": "2026-12-28"
+      },
+      {
+       "ders": "Prompt Engineering",
+       "gorev": "Final sınavı için prompt teknikleri, sistem promptları ve çıktı optimizasyon süreçlerini tekrar et",
+       "tahmini_saat": 3.0,
+       "son_tarih": "2026-12-29"
+      },
+      {
+       "ders": "Prompt Engineering",
+       "gorev": "Proje materyallerini GitHub reposunda düzenle ve projeyi teslim et",
+       "tahmini_saat": 2.0,
+       "son_tarih": "2026-12-30"
+      }
+     ]
+    }
+   },
+   "senaryo_b": {
+    "aciklama": "Kasım yoğunluğu: ödev, ertelenmiş vize, makale ödevi",
+    "bugun": "2026-11-16",
+    "gunluk_saat": 4,
+    "tek": {
+     "json_ok": true,
+     "gorev_sayisi": 12,
+     "ihlal_ilk": 2,
+     "ihlal_son": 2,
+     "ihlaller_ilk": [
+      "2026-11-19 – Diferansiyel Denklemler: teslim/sınav günü sabah 10:30, o güne görev konmamalı",
+      "2026-11-21 – Veri Yapıları: görev son tarihten (2026-11-20) sonra"
+     ],
+     "ihlaller": [
+      "2026-11-19 – Diferansiyel Denklemler: teslim/sınav günü sabah 10:30, o güne görev konmamalı",
+      "2026-11-21 – Veri Yapıları: görev son tarihten (2026-11-20) sonra"
+     ],
+     "llm_calls": 1,
+     "sure_sn": 9.75,
+     "token": 1543,
+     "plan": [
+      {
+       "tarih": "2026-11-16",
+       "ders": "Diferansiyel Denklemler",
+       "gorev": "Vize sınavı hazırlığı ve tekrar çalışması",
+       "saat": 2.0
+      },
+      {
+       "tarih": "2026-11-16",
+       "ders": "Veri Yapıları",
+       "gorev": "Ödev 3 için grup arkadaşı seçimi ve bağlı listeler çalışması",
+       "saat": 2.0
+      },
+      {
+       "tarih": "2026-11-17",
+       "ders": "Diferansiyel Denklemler",
+       "gorev": "Vize konularının tekrarı ve soru çözümü",
+       "saat": 2.0
+      },
+      {
+       "tarih": "2026-11-17",
+       "ders": "Veri Yapıları",
+       "gorev": "Ödev 3 için yığın (stack) konularının incelenmesi ve kodlamaya başlama",
+       "saat": 2.0
+      },
+      {
+       "tarih": "2026-11-18",
+       "ders": "Diferansiyel Denklemler",
+       "gorev": "Vize öncesi genel tekrar ve çıkmış sorulara benzer sorular çözme",
+       "saat": 3.0
+      },
+      {
+       "tarih": "2026-11-18",
+       "ders": "Yapay Zeka Etiği",
+       "gorev": "Algoritmik yanlılık makalesinin okunması",
+       "saat": 1.0
+      },
+      {
+       "tarih": "2026-11-19",
+       "ders": "Diferansiyel Denklemler",
+       "gorev": "Sınav Günü - Saat 10.30'daki Vize Sınavına Giriş",
+       "saat": 2.0
+      },
+      {
+       "tarih": "2026-11-19",
+       "ders": "Veri Yapıları",
+       "gorev": "Ödev 3 kodlama çalışmalarına devam",
+       "saat": 2.0
+      },
+      {
+       "tarih": "2026-11-20",
+       "ders": "Veri Yapıları",
+       "gorev": "Ödev 3 kod doğruluğu testleri ve zaman karmaşıklığı analizi hazırlığı",
+       "saat": 4.0
+      },
+      {
+       "tarih": "2026-11-21",
+       "ders": "Veri Yapıları",
+       "gorev": "Ödev 3 kod okunabilirliği kontrolü ve Canvas'a teslimi",
+       "saat": 2.0
+      },
+      {
+       "tarih": "2026-11-21",
+       "ders": "Yapay Zeka Etiği",
+       "gorev": "Makale değerlendirme yazısının taslağının hazırlanması",
+       "saat": 2.0
+      },
+      {
+       "tarih": "2026-11-22",
+       "ders": "Yapay Zeka Etiği",
+       "gorev": "Değerlendirme yazısının yazım ve kaynak gösterme kontrollerinin yapılması",
+       "saat": 2.0
+      }
+     ],
+     "notlar": [
+      "Diferansiyel Denklemler vize sınavı 19 Kasım Perşembe günü saat 10.30'da A-101 ve A-102 salonlarında yapılacaktır. Kimlik kartınızı unutmayın.",
+      "Veri Yapıları Ödev 3 (en fazla 3 kişilik grup) teslimi 20 Kasım Cuma günü saat 23.59'a kadar Canvas üzerinden yapılmalıdır.",
+      "Yapay Zeka Etiği makale okuma ödevi (en fazla 2 kişilik grup) teslimi 23 Kasım Pazartesi saat 09.00'a kadardır."
+     ],
+     "gorevler": []
+    },
+    "zincir": {
+     "json_ok": true,
+     "gorev_sayisi": 11,
+     "ihlal_ilk": 0,
+     "ihlal_son": 0,
+     "ihlaller_ilk": [],
+     "ihlaller": [],
+     "llm_calls": 5,
+     "sure_sn": 27.67,
+     "token": 10091,
+     "plan": [
+      {
+       "tarih": "2026-11-16",
+       "ders": "Diferansiyel Denklemler",
+       "gorev": "Birinci ve ikinci dereceden diferansiyel denklemler için formül tekrarı yap",
+       "saat": 3.0
+      },
+      {
+       "tarih": "2026-11-16",
+       "ders": "Veri Yapıları",
+       "gorev": "Bağlı liste ve yığın veri yapılarını kodlayarak kod doğruluğunu sağla (1. Kısım)",
+       "saat": 1.0
+      },
+      {
+       "tarih": "2026-11-17",
+       "ders": "Veri Yapıları",
+       "gorev": "Bağlı liste ve yığın veri yapılarını kodlayarak kod doğruluğunu sağla (2. Kısım)",
+       "saat": 3.0
+      },
+      {
+       "tarih": "2026-11-17",
+       "ders": "Diferansiyel Denklemler",
+       "gorev": "Çıkmış soruları çözerek pratik yap ve eksik konuları kapat (1. Kısım)",
+       "saat": 1.0
+      },
+      {
+       "tarih": "2026-11-18",
+       "ders": "Diferansiyel Denklemler",
+       "gorev": "Çıkmış soruları çözerek pratik yap ve eksik konuları kapat (2. Kısım)",
+       "saat": 2.0
+      },
+      {
+       "tarih": "2026-11-18",
+       "ders": "Veri Yapıları",
+       "gorev": "Fonksiyonların zaman karmaşıklığı analizini (Big-O) yap ve raporla",
+       "saat": 2.0
+      },
+      {
+       "tarih": "2026-11-19",
+       "ders": "Veri Yapıları",
+       "gorev": "Fonksiyonların zaman karmaşıklığı analizini (Big-O) yap ve raporla (Kalan)",
+       "saat": 0.5
+      },
+      {
+       "tarih": "2026-11-19",
+       "ders": "Yapay Zeka Etiği",
+       "gorev": "Algoritmik yanlılık üzerine verilen makaleyi oku ve önemli noktaları not al",
+       "saat": 2.0
+      },
+      {
+       "tarih": "2026-11-19",
+       "ders": "Veri Yapıları",
+       "gorev": "Kod okunabilirliğini artırmak için yorum satırları ekle ve formatı düzenle (1. Kısım)",
+       "saat": 1.5
+      },
+      {
+       "tarih": "2026-11-20",
+       "ders": "Yapay Zeka Etiği",
+       "gorev": "1 sayfalık eleştirel değerlendirme yazısını kurallara uygun şekilde yaz",
+       "saat": 2.5
+      },
+      {
+       "tarih": "2026-11-21",
+       "ders": "Yapay Zeka Etiği",
+       "gorev": "Kaynak göstermeleri kontrol et ve yazıyı Canvas'a yükle",
+       "saat": 1.0
+      }
+     ],
+     "notlar": [
+      "Günde 4 saatlik çalışma sınırına uyarak iş yükünü dengeli bir şekilde dağıttık.",
+      "Diferansiyel denklemler sınavından önceki günleri pratik yaparak verimli değerlendir.",
+      "Veri Yapıları ödevini son teslim tarihinden bir gün önce bitirerek riski azalt.",
+      "Yapay Zeka Etiği görevlerini erken tamamlayıp son günü dinlenmeye ayır."
+     ],
+     "gorevler": [
+      {
+       "ders": "Veri Yapıları",
+       "gorev": "Bağlı liste ve yığın veri yapılarını kodlayarak kod doğruluğunu sağla",
+       "tahmini_saat": 4.0,
+       "son_tarih": "2026-11-18"
+      },
+      {
+       "ders": "Veri Yapıları",
+       "gorev": "Fonksiyonların zaman karmaşıklığı analizini (Big-O) yap ve raporla",
+       "tahmini_saat": 2.5,
+       "son_tarih": "2026-11-19"
+      },
+      {
+       "ders": "Veri Yapıları",
+       "gorev": "Kod okunabilirliğini artırmak için yorum satırları ekle ve formatı düzenle",
+       "tahmini_saat": 1.5,
+       "son_tarih": "2026-11-20"
+      },
+      {
+       "ders": "Diferansiyel Denklemler",
+       "gorev": "Birinci ve ikinci dereceden diferansiyel denklemler için formül tekrarı yap",
+       "tahmini_saat": 3.0,
+       "son_tarih": "2026-11-17"
+      },
+      {
+       "ders": "Diferansiyel Denklemler",
+       "gorev": "Çıkmış soruları çözerek pratik yap ve eksik konuları kapat",
+       "tahmini_saat": 3.0,
+       "son_tarih": "2026-11-18"
+      },
+      {
+       "ders": "Yapay Zeka Etiği",
+       "gorev": "Algoritmik yanlılık üzerine verilen makaleyi oku ve önemli noktaları not al",
+       "tahmini_saat": 2.0,
+       "son_tarih": "2026-11-20"
+      },
+      {
+       "ders": "Yapay Zeka Etiği",
+       "gorev": "1 sayfalık eleştirel değerlendirme yazısını kurallara uygun şekilde yaz",
+       "tahmini_saat": 2.5,
+       "son_tarih": "2026-11-22"
+      },
+      {
+       "ders": "Yapay Zeka Etiği",
+       "gorev": "Kaynak göstermeleri kontrol et ve yazıyı Canvas'a yükle",
+       "tahmini_saat": 1.0,
+       "son_tarih": "2026-11-23"
+      }
+     ]
+    }
+   }
+  }
+ }
+}

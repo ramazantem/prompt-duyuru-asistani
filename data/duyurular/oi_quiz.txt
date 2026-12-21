@@ -1,0 +1,8 @@
+duyuru_tarihi: 2026-11-26
+Olasılık ve İstatistik – Kısa Sınav
+
+Gelecek haftaki dersimizde (3 Aralık) 20 dakikalık bir kısa sınav yapılacaktır. Kısa sınav 4. ve 5. bölümleri (koşullu olasılık ve Bayes teoremi) kapsamaktadır.
+
+Sınavda hesap makinesi kullanılabilir, ancak telefon kullanımı yasaktır.
+
+Dr. Zeynep Arslan

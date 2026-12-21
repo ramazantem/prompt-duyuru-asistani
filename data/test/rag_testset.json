@@ -1,0 +1,203 @@
+[
+  {
+    "id": "q01",
+    "soru": "Prompt Engineering dönem projesi en fazla kaç kişilik gruplarla yapılabilir?",
+    "beklenen": [
+      [
+        "iki",
+        "2"
+      ]
+    ],
+    "kaynak": [
+      "pe_proje"
+    ]
+  },
+  {
+    "id": "q02",
+    "soru": "Machine Learning projesinin son teslim tarihi ve saati nedir?",
+    "beklenen": [
+      [
+        "25 aralık",
+        "25.12",
+        "2026-12-25"
+      ],
+      [
+        "14"
+      ]
+    ],
+    "kaynak": [
+      "ml_proje"
+    ]
+  },
+  {
+    "id": "q03",
+    "soru": "ML projesinde web uygulaması ve kullanıcı arayüzü kaç puan değerinde?",
+    "beklenen": [
+      [
+        "20"
+      ]
+    ],
+    "kaynak": [
+      "ml_proje"
+    ]
+  },
+  {
+    "id": "q04",
+    "soru": "Proje teslim e-postasına dosya eki ekleyebilir miyim?",
+    "beklenen": [
+      [
+        "hayır",
+        "gönderilmemeli",
+        "eklenmemeli",
+        "eklememelisiniz",
+        "göndermemelisiniz",
+        "gönderilmemesi",
+        "eklemeyin",
+        "göndermeyin"
+      ]
+    ],
+    "kaynak": [
+      "ml_proje",
+      "pe_proje"
+    ]
+  },
+  {
+    "id": "q05",
+    "soru": "Prompt Engineering final sınavında ne tür sorular sorulacak?",
+    "beklenen": [
+      [
+        "proje"
+      ]
+    ],
+    "kaynak": [
+      "pe_final"
+    ]
+  },
+  {
+    "id": "q06",
+    "soru": "Machine Learning final sınavında öğrencinin projesine özel sorular sorulacak mı?",
+    "beklenen": [
+      [
+        "hayır",
+        "ortak",
+        "sorulmayacak"
+      ]
+    ],
+    "kaynak": [
+      "ml_final"
+    ]
+  },
+  {
+    "id": "q07",
+    "soru": "Diferansiyel Denklemler vizesi hangi tarihe ve saate ertelendi?",
+    "beklenen": [
+      [
+        "19 kasım",
+        "19.11",
+        "2026-11-19"
+      ],
+      [
+        "10.30",
+        "10:30"
+      ]
+    ],
+    "kaynak": [
+      "dd_vize"
+    ]
+  },
+  {
+    "id": "q08",
+    "soru": "Veri Yapıları 3. ödevini kaç kişilik grupla yapabilirim?",
+    "beklenen": [
+      [
+        "3",
+        "üç"
+      ]
+    ],
+    "kaynak": [
+      "vy_odev3"
+    ]
+  },
+  {
+    "id": "q09",
+    "soru": "Software Engineering lab raporunu geç teslim edersem ceza nedir?",
+    "beklenen": [
+      [
+        "%20",
+        "20"
+      ]
+    ],
+    "kaynak": [
+      "se_lab4"
+    ]
+  },
+  {
+    "id": "q10",
+    "soru": "Lineer Cebir 5. ödevini nereye teslim etmeliyim?",
+    "beklenen": [
+      [
+        "sekreter"
+      ]
+    ],
+    "kaynak": [
+      "lc_odev5"
+    ]
+  },
+  {
+    "id": "q11",
+    "soru": "Olasılık kısa sınavında hesap makinesi kullanabilir miyim?",
+    "beklenen": [
+      [
+        "evet",
+        "kullanılabilir",
+        "kullanabilirsiniz",
+        "serbest"
+      ]
+    ],
+    "kaynak": [
+      "oi_quiz"
+    ]
+  },
+  {
+    "id": "q12",
+    "soru": "Mobil Programlama sunum dosyalarını ne zaman ve nereye göndermeliyiz?",
+    "beklenen": [
+      [
+        "bir gün önce",
+        "4 ocak",
+        "04.01",
+        "2027-01-04"
+      ],
+      [
+        "mobil.programlama@universite.edu.tr"
+      ]
+    ],
+    "kaynak": [
+      "mp_sunum"
+    ]
+  },
+  {
+    "id": "q13",
+    "soru": "Machine Learning final sınavı hangi salonda yapılacak?",
+    "beklenen": null,
+    "kaynak": []
+  },
+  {
+    "id": "q14",
+    "soru": "Prompt Engineering projesini geç teslim edersem kaç puan kesilir?",
+    "beklenen": null,
+    "kaynak": []
+  },
+  {
+    "id": "q15",
+    "soru": "Bilgisayar Mimarisi vize sınavı ne zaman yapılacak?",
+    "beklenen": null,
+    "kaynak": []
+  },
+  {
+    "id": "q16",
+    "soru": "Lineer Cebir 5. ödevi kaç puan değerinde?",
+    "beklenen": null,
+    "kaynak": []
+  }
+]

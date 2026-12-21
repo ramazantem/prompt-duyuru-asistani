@@ -1,0 +1,56 @@
+[
+  {
+    "aciklama": "Standart ödev: yıl yazmıyor, saat noktalı, puanlama var, platform teslimi",
+    "duyuru_tarihi": "2026-10-05",
+    "duyuru": "Veritabanı Yönetim Sistemleri – Ödev 2\n\nJOIN ve alt sorgu konularını içeren 2. ödev yayınlanmıştır. Ödevinizi 14 Ekim Çarşamba saat 23.59'a kadar PDF olarak Canvas'a yükleyiniz. Ödev bireyseldir.\n\nDeğerlendirme: Sorguların doğruluğu 60 puan, rapor ve açıklamalar 40 puan.\n\nKopya ödevler sıfır ile değerlendirilecektir.",
+    "cikti": {
+      "ders": "Veritabanı Yönetim Sistemleri",
+      "tur": "odev",
+      "baslik": "Ödev 2 – JOIN ve alt sorgular",
+      "son_tarih": "2026-10-14",
+      "saat": "23:59",
+      "teslim_yontemi": "Canvas (PDF)",
+      "teslim_adresi": null,
+      "grup_buyuklugu_max": 1,
+      "gereksinimler": ["JOIN ve alt sorgu sorularını çözmek", "Çözümleri PDF olarak hazırlamak"],
+      "degerlendirme": [{"kriter": "Sorguların doğruluğu", "puan": 60}, {"kriter": "Rapor ve açıklamalar", "puan": 40}],
+      "onemli_notlar": ["Kopya ödevler sıfır ile değerlendirilecek"]
+    }
+  },
+  {
+    "aciklama": "Göreli tarih + saat belirtilmemiş sınav (saat uydurulmamalı)",
+    "duyuru_tarihi": "2026-11-02",
+    "duyuru": "Bilgisayar Ağları – Laboratuvar Kısa Sınavı\n\nÖnümüzdeki hafta Perşembe günkü laboratuvar dersinde Wireshark ile paket analizi konusundan kısa sınav yapılacaktır. Laboratuvar föylerinizi yanınızda getiriniz.",
+    "cikti": {
+      "ders": "Bilgisayar Ağları",
+      "tur": "sinav",
+      "baslik": "Laboratuvar kısa sınavı – Wireshark",
+      "son_tarih": "2026-11-12",
+      "saat": null,
+      "teslim_yontemi": "laboratuvarda kısa sınav",
+      "teslim_adresi": null,
+      "grup_buyuklugu_max": null,
+      "gereksinimler": ["Wireshark ile paket analizi konusuna çalışmak"],
+      "degerlendirme": [],
+      "onemli_notlar": ["Laboratuvar föyleri getirilmeli"]
+    }
+  },
+  {
+    "aciklama": "Teslim/sınav içermeyen bilgilendirme: tarih ve saat alanları null",
+    "duyuru_tarihi": "2026-10-12",
+    "duyuru": "İşletim Sistemleri – Ders Notları\n\nMerhaba, 3. haftanın sunumları sisteme yüklendi. Perşembe 10.00-12.00 arasındaki ofis saatimde sorularınızı yanıtlayabilirim.",
+    "cikti": {
+      "ders": "İşletim Sistemleri",
+      "tur": "diger",
+      "baslik": "3. hafta ders notları",
+      "son_tarih": null,
+      "saat": null,
+      "teslim_yontemi": null,
+      "teslim_adresi": null,
+      "grup_buyuklugu_max": null,
+      "gereksinimler": [],
+      "degerlendirme": [],
+      "onemli_notlar": ["Ofis saati: Perşembe 10.00-12.00"]
+    }
+  }
+]

@@ -1,0 +1,39 @@
+duyuru_tarihi: 2026-12-20
+Introduction to Machine Learning – Dönem Projesi Duyurusu
+
+Dönem projesi kapsamında öğrencilerin Kaggle üzerinden seçecekleri bir veri setini kullanarak makine öğrenmesi modelleri geliştirmeleri ve geliştirilen modeli işlevsel bir web uygulamasına dönüştürmeleri beklenmektedir.
+
+Projeler bireysel veya en fazla iki kişilik gruplar halinde gerçekleştirilebilir.
+
+Tematik Alanlar
+Sağlık, finans, eğitim, e-ticaret, ulaşım, enerji, tarım, spor, gayrimenkul, siber güvenlik, insan kaynakları, turizm, otomotiv ve endüstriyel uygulamalar.
+
+Proje Gereksinimleri
+- Kaggle üzerinden uygun bir veri setinin seçilmesi.
+- Problem tanımı ve veri ön işleme.
+- En az üç farklı makine öğrenmesi algoritmasının uygulanması.
+- Hiperparametre optimizasyonu.
+- Model performanslarının karşılaştırılması ve yorumlanması.
+- Eğitilen modelin çalışan bir web uygulamasına entegre edilmesi.
+
+Vibe Coding ve üretken yapay zeka araçlarının kullanımı serbesttir. Ancak öğrencilerin kullanılan yöntemlere ve geliştirdikleri uygulamanın çalışma mantığına hakim olmaları gerekmektedir.
+
+Değerlendirme
+Kriter | Puan
+Problem tanımı ve veri seti seçimi | 10
+Veri ön işleme | 10
+Model geliştirme | 20
+Hiperparametre optimizasyonu | 10
+Model değerlendirme ve karşılaştırma | 15
+Web uygulaması ve kullanıcı arayüzü | 20
+Teknik hakimiyet | 15
+Toplam | 100
+
+Proje Teslimi
+Proje kaynak kodları, Kaggle veri seti bağlantısı, proje raporu ve README.md dosyası GitHub reposunda bulunmalıdır.
+Son teslim: 25 Aralık 2026, saat 14.00 (final sınavı öncesi)
+Teslim adresi: eisenkul@iuc.edu.tr
+E-posta içeriğinde proje adı, grup üyelerinin adları, soyadları, öğrenci numaraları ve erişilebilir GitHub repo bağlantısı bulunmalıdır. Dosya eki gönderilmemelidir. Her grup için tek teslim yeterlidir.
+
+Başarılar dilerim.
+Doç. Dr. M. Erdem İsenkul

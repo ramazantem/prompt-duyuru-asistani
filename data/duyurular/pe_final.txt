@@ -1,0 +1,15 @@
+duyuru_tarihi: 2026-12-20
+Prompt Engineering – Final Sınavı Duyurusu
+
+Final sınavı yazılı ve bireysel olarak gerçekleştirilecektir. Sınav kapsamında öğrencilerin geliştirdikleri dönem projelerine yönelik sorular sorulacaktır.
+
+Öğrencilerin kullandıkları büyük dil modellerine, Prompt Engineering tekniklerine, sistem promptlarına, prompt tasarım ve optimizasyon süreçlerine, model çıktılarının değerlendirilmesine ve geliştirdikleri uygulamanın çalışma mantığına hakim olmaları beklenmektedir.
+
+Proje geliştirme sürecinde Vibe Coding ve yapay zeka araçlarının kullanımı serbesttir. Ancak grup çalışmalarında her öğrenci projenin tamamından bireysel olarak sorumludur.
+
+Dönem projesinin aynı zamanda final sınavına hazırlık niteliğinde olduğu unutulmamalıdır.
+
+Sınav tarihi: 30 Aralık 2026, saat 09.00
+
+Başarılar dilerim.
+Doç. Dr. M. Erdem İsenkul

@@ -1,0 +1,207 @@
+[
+  {
+    "id": "ml_proje",
+    "kaynak": "gercek",
+    "duyuru_tarihi": "2026-12-20",
+    "baslik": "Introduction to Machine Learning – Dönem Projesi Duyurusu",
+    "metin": "Introduction to Machine Learning – Dönem Projesi Duyurusu\n\nDönem projesi kapsamında öğrencilerin Kaggle üzerinden seçecekleri bir veri setini kullanarak makine öğrenmesi modelleri geliştirmeleri ve geliştirilen modeli işlevsel bir web uygulamasına dönüştürmeleri beklenmektedir.\n\nProjeler bireysel veya en fazla iki kişilik gruplar halinde gerçekleştirilebilir.\n\nTematik Alanlar\nSağlık, finans, eğitim, e-ticaret, ulaşım, enerji, tarım, spor, gayrimenkul, siber güvenlik, insan kaynakları, turizm, otomotiv ve endüstriyel uygulamalar.\n\nProje Gereksinimleri\n- Kaggle üzerinden uygun bir veri setinin seçilmesi.\n- Problem tanımı ve veri ön işleme.\n- En az üç farklı makine öğrenmesi algoritmasının uygulanması.\n- Hiperparametre optimizasyonu.\n- Model performanslarının karşılaştırılması ve yorumlanması.\n- Eğitilen modelin çalışan bir web uygulamasına entegre edilmesi.\n\nVibe Coding ve üretken yapay zeka araçlarının kullanımı serbesttir. Ancak öğrencilerin kullanılan yöntemlere ve geliştirdikleri uygulamanın çalışma mantığına hakim olmaları gerekmektedir.\n\nDeğerlendirme\nKriter | Puan\nProblem tanımı ve veri seti seçimi | 10\nVeri ön işleme | 10\nModel geliştirme | 20\nHiperparametre optimizasyonu | 10\nModel değerlendirme ve karşılaştırma | 15\nWeb uygulaması ve kullanıcı arayüzü | 20\nTeknik hakimiyet | 15\nToplam | 100\n\nProje Teslimi\nProje kaynak kodları, Kaggle veri seti bağlantısı, proje raporu ve README.md dosyası GitHub reposunda bulunmalıdır.\nSon teslim: 25 Aralık 2026, saat 14.00 (final sınavı öncesi)\nTeslim adresi: eisenkul@iuc.edu.tr\nE-posta içeriğinde proje adı, grup üyelerinin adları, soyadları, öğrenci numaraları ve erişilebilir GitHub repo bağlantısı bulunmalıdır. Dosya eki gönderilmemelidir. Her grup için tek teslim yeterlidir.\n\nBaşarılar dilerim.\nDoç. Dr. M. Erdem İsenkul",
+    "beklenen": {
+      "ders": "Introduction to Machine Learning",
+      "tur": "proje",
+      "son_tarih": "2026-12-25",
+      "saat": "14:00",
+      "teslim_adresi": [
+        "eisenkul@iuc.edu.tr"
+      ],
+      "grup_buyuklugu_max": 2,
+      "degerlendirme_toplam": 100
+    }
+  },
+  {
+    "id": "pe_proje",
+    "kaynak": "gercek",
+    "duyuru_tarihi": "2026-12-20",
+    "baslik": "Prompt Engineering – Dönem Projesi Duyurusu",
+    "metin": "Prompt Engineering – Dönem Projesi Duyurusu\n\nDönem projesi kapsamında öğrencilerin büyük dil modellerini (LLM) ve Prompt Engineering tekniklerini kullanarak gerçek bir probleme yönelik, yapay zeka destekli işlevsel bir uygulama geliştirmeleri beklenmektedir.\n\nProjeler bireysel veya en fazla iki kişilik gruplar halinde gerçekleştirilebilir.\n\nTematik Alanlar\nEğitim, sağlık, hukuk, finans, insan kaynakları, akademik araştırma, yazılım geliştirme, içerik üretimi, müşteri hizmetleri, oyun ve interaktif simülasyonlar, akıllı asistanlar ve yapay zeka ajanları.\n\nProje Gereksinimleri\n- Gerçek bir problemin ve kullanım senaryosunun belirlenmesi.\n- Uygun bir büyük dil modelinin seçilmesi.\n- En az üç farklı Prompt Engineering tekniğinin uygulanması.\n- Sistem promptlarının tasarlanması.\n- Model çıktılarının farklı senaryolar üzerinden test edilmesi.\n- Promptların iyileştirilmesi ve sonuçların karşılaştırılması.\n- Yapay zeka destekli, çalışan bir web uygulamasının geliştirilmesi.\n\nZero-shot, Few-shot, Role Prompting, Structured Output, Prompt Chaining, RAG ve Tool Calling gibi yöntemlerden projeye uygun olanlar kullanılabilir.\n\nVibe Coding ve üretken yapay zeka araçlarının kullanımı serbesttir. Öğrencilerin geliştirdikleri sisteme ve kullandıkları Prompt Engineering tekniklerine hakim olmaları beklenmektedir.\n\nDeğerlendirme Kriterleri\nKriter | Puan\nProblem tanımı ve özgünlük | 10\nPrompt tasarımı | 20\nPrompt Engineering tekniklerinin uygulanması | 20\nTest ve çıktı değerlendirme | 15\nPrompt optimizasyonu | 15\nUygulamanın işlevselliği ve kullanıcı arayüzü | 20\nToplam | 100\n\nProje Teslimi\nProjenin kaynak kodları, kullanılan promptlar, test sonuçları, proje raporu ve README.md dosyası GitHub reposunda bulunmalıdır.\nSon teslim: 30 Aralık 2026, saat 09.00\nTeslim adresi: eisenkul@iuc.edu.tr\nE-posta içeriğinde proje adı, grup üyelerinin adları, soyadları, öğrenci numaraları ve erişilebilir GitHub repo bağlantısı bulunmalıdır. Dosya eki gönderilmemelidir. Her grup için tek teslim yeterlidir.\n\nBaşarılar dilerim.\nDoç. Dr. M. Erdem İsenkul",
+    "beklenen": {
+      "ders": "Prompt Engineering",
+      "tur": "proje",
+      "son_tarih": "2026-12-30",
+      "saat": "09:00",
+      "teslim_adresi": [
+        "eisenkul@iuc.edu.tr"
+      ],
+      "grup_buyuklugu_max": 2,
+      "degerlendirme_toplam": 100
+    }
+  },
+  {
+    "id": "ml_final",
+    "kaynak": "gercek",
+    "duyuru_tarihi": "2026-12-20",
+    "baslik": "Introduction to Machine Learning – Final Sınavı Duyurusu",
+    "metin": "Introduction to Machine Learning – Final Sınavı Duyurusu\n\nFinal sınavı yazılı ve bireysel olarak gerçekleştirilecektir. Sınav soruları, ağırlıklı olarak dönem projesi kapsamında uygulanması beklenen makine öğrenmesi yöntemleri ve proje geliştirme süreçlerine yönelik olacaktır.\n\nTüm öğrenciler için ortak sınav soruları hazırlanacak olup öğrenciye veya projeye özel sorular sorulmayacaktır.\n\nProje geliştirme sürecinde Vibe Coding ve yapay zeka araçlarının kullanımı serbest olmakla birlikte öğrencilerin kullandıkları algoritmalara, yöntemlere ve geliştirdikleri sistemin çalışma mantığına hakim olmaları beklenmektedir.\n\nBu nedenle dönem projesinin aynı zamanda final sınavına yönelik bir hazırlık çalışması olarak değerlendirilmesi önemlidir.\n\nSınav tarihi: 25 Aralık 2026, saat 14.00\n\nBaşarılar dilerim.\nDoç. Dr. M. Erdem İsenkul",
+    "beklenen": {
+      "ders": "Introduction to Machine Learning",
+      "tur": "sinav",
+      "son_tarih": "2026-12-25",
+      "saat": "14:00",
+      "teslim_adresi": null,
+      "grup_buyuklugu_max": 1,
+      "degerlendirme_toplam": null
+    }
+  },
+  {
+    "id": "pe_final",
+    "kaynak": "gercek",
+    "duyuru_tarihi": "2026-12-20",
+    "baslik": "Prompt Engineering – Final Sınavı Duyurusu",
+    "metin": "Prompt Engineering – Final Sınavı Duyurusu\n\nFinal sınavı yazılı ve bireysel olarak gerçekleştirilecektir. Sınav kapsamında öğrencilerin geliştirdikleri dönem projelerine yönelik sorular sorulacaktır.\n\nÖğrencilerin kullandıkları büyük dil modellerine, Prompt Engineering tekniklerine, sistem promptlarına, prompt tasarım ve optimizasyon süreçlerine, model çıktılarının değerlendirilmesine ve geliştirdikleri uygulamanın çalışma mantığına hakim olmaları beklenmektedir.\n\nProje geliştirme sürecinde Vibe Coding ve yapay zeka araçlarının kullanımı serbesttir. Ancak grup çalışmalarında her öğrenci projenin tamamından bireysel olarak sorumludur.\n\nDönem projesinin aynı zamanda final sınavına hazırlık niteliğinde olduğu unutulmamalıdır.\n\nSınav tarihi: 30 Aralık 2026, saat 09.00\n\nBaşarılar dilerim.\nDoç. Dr. M. Erdem İsenkul",
+    "beklenen": {
+      "ders": "Prompt Engineering",
+      "tur": "sinav",
+      "son_tarih": "2026-12-30",
+      "saat": "09:00",
+      "teslim_adresi": null,
+      "grup_buyuklugu_max": 1,
+      "degerlendirme_toplam": null
+    }
+  },
+  {
+    "id": "vy_odev3",
+    "kaynak": "sentetik",
+    "duyuru_tarihi": "2026-11-10",
+    "baslik": "Veri Yapıları – Ödev 3 Duyurusu",
+    "metin": "Veri Yapıları – Ödev 3 Duyurusu\n\nSevgili öğrenciler,\n\nBağlı listeler ve yığın (stack) konularını kapsayan 3. ödev Canvas'a yüklenmiştir. Ödevler en fazla 3 kişilik gruplar halinde hazırlanabilir.\n\nTeslim: önümüzdeki hafta Cuma günü saat 23.59'a kadar Canvas üzerinden. Geç teslimler kabul edilmeyecektir.\n\nDeğerlendirme: Kod doğruluğu 50 puan, zaman karmaşıklığı analizi 30 puan, kod okunabilirliği 20 puan.\n\nDr. Öğr. Üyesi Ayşe Kaya",
+    "beklenen": {
+      "ders": "Veri Yapıları",
+      "tur": "odev",
+      "son_tarih": "2026-11-20",
+      "saat": "23:59",
+      "teslim_adresi": null,
+      "grup_buyuklugu_max": 3,
+      "degerlendirme_toplam": 100
+    }
+  },
+  {
+    "id": "dd_vize",
+    "kaynak": "sentetik",
+    "duyuru_tarihi": "2026-11-05",
+    "baslik": "Diferansiyel Denklemler – Vize Sınavı Tarih Değişikliği",
+    "metin": "Diferansiyel Denklemler – Vize Sınavı Tarih Değişikliği\n\nDaha önce 12 Kasım Perşembe günü yapılacağı duyurulan vize sınavı, salon yoğunluğu nedeniyle 19 Kasım Perşembe günü saat 10.30'a ertelenmiştir.\n\nSınav A-101 ve A-102 numaralı salonlarda yapılacaktır. Sınava öğrenci kimlik kartı ile gelinmesi zorunludur. Sınav süresi 90 dakikadır.\n\nProf. Dr. Mehmet Demir",
+    "beklenen": {
+      "ders": "Diferansiyel Denklemler",
+      "tur": "sinav",
+      "son_tarih": "2026-11-19",
+      "saat": "10:30",
+      "teslim_adresi": [
+        "a-101",
+        "a-102"
+      ],
+      "grup_buyuklugu_max": null,
+      "degerlendirme_toplam": null
+    }
+  },
+  {
+    "id": "bm_notlar",
+    "kaynak": "sentetik",
+    "duyuru_tarihi": "2026-10-20",
+    "baslik": "Bilgisayar Mimarisi – 5. Hafta Ders Notları",
+    "metin": "Bilgisayar Mimarisi – 5. Hafta Ders Notları\n\nMerhaba arkadaşlar,\n\n5. haftanın ders notları ve sunum dosyaları Dosyalar bölümüne yüklenmiştir. Bir sonraki derste boru hattı (pipelining) konusuna geçeceğiz, gelmeden önce kitabın 4. bölümüne göz atmanızı öneririm.\n\nSorularınız için ofis saatlerimde (Salı 13.00-15.00) ofisime uğrayabilirsiniz.\n\nDoç. Dr. Can Yıldız",
+    "beklenen": {
+      "ders": "Bilgisayar Mimarisi",
+      "tur": "diger",
+      "son_tarih": null,
+      "saat": null,
+      "teslim_adresi": null,
+      "grup_buyuklugu_max": null,
+      "degerlendirme_toplam": null
+    }
+  },
+  {
+    "id": "oi_quiz",
+    "kaynak": "sentetik",
+    "duyuru_tarihi": "2026-11-26",
+    "baslik": "Olasılık ve İstatistik – Kısa Sınav",
+    "metin": "Olasılık ve İstatistik – Kısa Sınav\n\nGelecek haftaki dersimizde (3 Aralık) 20 dakikalık bir kısa sınav yapılacaktır. Kısa sınav 4. ve 5. bölümleri (koşullu olasılık ve Bayes teoremi) kapsamaktadır.\n\nSınavda hesap makinesi kullanılabilir, ancak telefon kullanımı yasaktır.\n\nDr. Zeynep Arslan",
+    "beklenen": {
+      "ders": "Olasılık ve İstatistik",
+      "tur": "sinav",
+      "son_tarih": "2026-12-03",
+      "saat": null,
+      "teslim_adresi": null,
+      "grup_buyuklugu_max": null,
+      "degerlendirme_toplam": null
+    }
+  },
+  {
+    "id": "se_lab4",
+    "kaynak": "sentetik",
+    "duyuru_tarihi": "2026-12-08",
+    "baslik": "Software Engineering – Lab Report 4",
+    "metin": "Software Engineering – Lab Report 4\n\nDear students,\n\nLab Report 4 (UML diagrams for the library management case study) must be submitted via Canvas.\n\nDeadline: Dec 18, 2026, 11:59 PM\nWork individually. Late submissions will receive a 20% penalty per day.\n\nRubric:\n- Class diagram: 40 pts\n- Sequence diagram: 40 pts\n- Formatting and clarity: 20 pts\n\nBest regards,\nDr. John Miller",
+    "beklenen": {
+      "ders": "Software Engineering",
+      "tur": "odev",
+      "son_tarih": "2026-12-18",
+      "saat": "23:59",
+      "teslim_adresi": null,
+      "grup_buyuklugu_max": 1,
+      "degerlendirme_toplam": 100
+    }
+  },
+  {
+    "id": "mp_sunum",
+    "kaynak": "sentetik",
+    "duyuru_tarihi": "2026-12-15",
+    "baslik": "Mobil Programlama – Final Projesi Sunumları",
+    "metin": "Mobil Programlama – Final Projesi Sunumları\n\nFinal projesi sunumları 5.01.2027 Salı günü saat 13.30'da B-204 numaralı laboratuvarda yapılacaktır.\n\nHer grup (en fazla 4 kişi) 10 dakika sunum yapacak ve uygulamasını canlı olarak gösterecektir. Sunum dosyaları sunumdan bir gün önce mobil.programlama@universite.edu.tr adresine gönderilmelidir.\n\nDeğerlendirme: Sunum 30, canlı demo 40, soru-cevap 30.\n\nÖğr. Gör. Emre Şahin",
+    "beklenen": {
+      "ders": "Mobil Programlama",
+      "tur": "proje",
+      "son_tarih": "2027-01-05",
+      "saat": "13:30",
+      "teslim_adresi": [
+        "b-204",
+        "mobil.programlama@universite.edu.tr"
+      ],
+      "grup_buyuklugu_max": 4,
+      "degerlendirme_toplam": 100
+    }
+  },
+  {
+    "id": "lc_odev5",
+    "kaynak": "sentetik",
+    "duyuru_tarihi": "2026-12-28",
+    "baslik": "Lineer Cebir – Ödev 5",
+    "metin": "Lineer Cebir – Ödev 5\n\nÖdev 5 (özdeğerler ve özvektörler) yayınlanmıştır. Çözümlerinizi 8 Ocak Cuma günü öğlen 12.00'ye kadar el yazısıyla hazırlayıp bölüm sekreterliğine (C Blok, 2. kat) teslim ediniz.\n\nÖdev bireyseldir; kopya tespit edilen ödevler sıfır ile değerlendirilecektir.\n\nProf. Dr. Selin Aydın",
+    "beklenen": {
+      "ders": "Lineer Cebir",
+      "tur": "odev",
+      "son_tarih": "2027-01-08",
+      "saat": "12:00",
+      "teslim_adresi": [
+        "sekreter",
+        "c blok"
+      ],
+      "grup_buyuklugu_max": 1,
+      "degerlendirme_toplam": null
+    }
+  },
+  {
+    "id": "yze_makale",
+    "kaynak": "sentetik",
+    "duyuru_tarihi": "2026-11-16",
+    "baslik": "Yapay Zeka Etiği – Makale Okuma Ödevi",
+    "metin": "Yapay Zeka Etiği – Makale Okuma Ödevi\n\nBu haftanın okuma ödevi, algoritmik yanlılık üzerine Dosyalar bölümüne yüklenen makaledir.\n\nOkuma sonrasında hazırlayacağınız 1 sayfalık değerlendirme yazısını 23 Kasım Pazartesi saat 09.00'a kadar Canvas'a yükleyiniz. Yazılar 2 kişilik gruplar halinde de hazırlanabilir.\n\nDeğerlendirme: İçerik 70 puan, yazım ve kaynak gösterme 30 puan.\n\nDr. Deniz Koç",
+    "beklenen": {
+      "ders": "Yapay Zeka Etiği",
+      "tur": "odev",
+      "son_tarih": "2026-11-23",
+      "saat": "09:00",
+      "teslim_adresi": null,
+      "grup_buyuklugu_max": 2,
+      "degerlendirme_toplam": 100
+    }
+  }
+]

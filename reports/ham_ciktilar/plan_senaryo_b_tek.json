@@ -1,0 +1,95 @@
+{
+ "plan": [
+  {
+   "tarih": "2026-11-16",
+   "ders": "Diferansiyel Denklemler",
+   "gorev": "Vize sınavı hazırlığı ve tekrar çalışması",
+   "saat": 2.0
+  },
+  {
+   "tarih": "2026-11-16",
+   "ders": "Veri Yapıları",
+   "gorev": "Ödev 3 için grup arkadaşı seçimi ve bağlı listeler çalışması",
+   "saat": 2.0
+  },
+  {
+   "tarih": "2026-11-17",
+   "ders": "Diferansiyel Denklemler",
+   "gorev": "Vize konularının tekrarı ve soru çözümü",
+   "saat": 2.0
+  },
+  {
+   "tarih": "2026-11-17",
+   "ders": "Veri Yapıları",
+   "gorev": "Ödev 3 için yığın (stack) konularının incelenmesi ve kodlamaya başlama",
+   "saat": 2.0
+  },
+  {
+   "tarih": "2026-11-18",
+   "ders": "Diferansiyel Denklemler",
+   "gorev": "Vize öncesi genel tekrar ve çıkmış sorulara benzer sorular çözme",
+   "saat": 3.0
+  },
+  {
+   "tarih": "2026-11-18",
+   "ders": "Yapay Zeka Etiği",
+   "gorev": "Algoritmik yanlılık makalesinin okunması",
+   "saat": 1.0
+  },
+  {
+   "tarih": "2026-11-19",
+   "ders": "Diferansiyel Denklemler",
+   "gorev": "Sınav Günü - Saat 10.30'daki Vize Sınavına Giriş",
+   "saat": 2.0
+  },
+  {
+   "tarih": "2026-11-19",
+   "ders": "Veri Yapıları",
+   "gorev": "Ödev 3 kodlama çalışmalarına devam",
+   "saat": 2.0
+  },
+  {
+   "tarih": "2026-11-20",
+   "ders": "Veri Yapıları",
+   "gorev": "Ödev 3 kod doğruluğu testleri ve zaman karmaşıklığı analizi hazırlığı",
+   "saat": 4.0
+  },
+  {
+   "tarih": "2026-11-21",
+   "ders": "Veri Yapıları",
+   "gorev": "Ödev 3 kod okunabilirliği kontrolü ve Canvas'a teslimi",
+   "saat": 2.0
+  },
+  {
+   "tarih": "2026-11-21",
+   "ders": "Yapay Zeka Etiği",
+   "gorev": "Makale değerlendirme yazısının taslağının hazırlanması",
+   "saat": 2.0
+  },
+  {
+   "tarih": "2026-11-22",
+   "ders": "Yapay Zeka Etiği",
+   "gorev": "Değerlendirme yazısının yazım ve kaynak gösterme kontrollerinin yapılması",
+   "saat": 2.0
+  }
+ ],
+ "notlar": [
+  "Diferansiyel Denklemler vize sınavı 19 Kasım Perşembe günü saat 10.30'da A-101 ve A-102 salonlarında yapılacaktır. Kimlik kartınızı unutmayın.",
+  "Veri Yapıları Ödev 3 (en fazla 3 kişilik grup) teslimi 20 Kasım Cuma günü saat 23.59'a kadar Canvas üzerinden yapılmalıdır.",
+  "Yapay Zeka Etiği makale okuma ödevi (en fazla 2 kişilik grup) teslimi 23 Kasım Pazartesi saat 09.00'a kadardır."
+ ],
+ "gorevler": [],
+ "ihlaller": [
+  "2026-11-19 – Diferansiyel Denklemler: teslim/sınav günü sabah 10:30, o güne görev konmamalı",
+  "2026-11-21 – Veri Yapıları: görev son tarihten (2026-11-20) sonra"
+ ],
+ "adimlar": [
+  {
+   "adim": "tek prompt",
+   "latency": 9.75,
+   "in": 549,
+   "out": 994,
+   "cikti": "```json\n{\n  \"plan\": [\n    {\n      \"tarih\": \"2026-11-16\",\n      \"ders\": \"Diferansiyel Denklemler\",\n      \"gorev\": \"Vize sınavı hazırlığı ve tekrar çalışması\",\n      \"saat\": 2\n    },\n    {\n      \"tarih\": \"2026-11-16\",\n      \"ders\": \"Veri Yapıları\",\n      \"gorev\": \"Ödev 3 için grup arkadaşı seçimi ve bağlı listeler çalışması\",\n      \"saat\": 2\n    },\n    {\n      \"tarih\": \"2026-11-17\",\n      \"ders\": \"Diferansiyel Denklemler\",\n      \"gorev\": \"Vize konularının tekrarı ve soru çözümü\",\n      \"saat\": 2\n    },\n    {\n      \"tarih\": \"2026-11-17\",\n      \"ders\": \"Veri Yapıları\",\n      \"gorev\": \"Ödev 3 için yığın (stack) konularının incelenmesi ve kodlamaya başlama\",\n      \"saat\": 2\n    },\n    {\n      \"tarih\": \"2026-11-18\",\n      \"ders\": \"Diferansiyel Denklemler\",\n      \"gorev\": \"Vize öncesi genel tekrar ve çıkmış sorulara benzer sorular çözme\",\n      \"saat\": 3\n    },\n    {\n      \"tarih\": \"2026-11-18\",\n      \"ders\": \"Yapay Zeka Etiği\",\n      \"gorev\": \"Algoritmik yanlılık makalesinin okunması\",\n      \"saat\": 1\n    },\n    {\n      \"tarih\": \"2026-11-19\",\n      \"ders\": \"Diferansiyel Denklemler\",\n      \"gorev\": \"Sınav Günü - Saat 10.30'daki Vize Sınavına Giriş\",\n      \"saat\": 2\n    },\n    {\n      \"tarih\": \"2026-11-19\",\n      \"ders\": \"Veri Yapıları\",\n      \"gorev\": \"Ödev 3 kodlama çalışmalarına devam\",\n      \"saat\": 2\n    },\n    {\n      \"tarih\": \"2026-11-20\",\n      \"ders\": \"Veri Yapıları\",\n      \"gorev\": \"Ödev 3 kod doğruluğu testleri ve zaman karmaşıklığı analizi hazırlığı\",\n      \"saat\": 4\n    },\n    {\n      \"tarih\": \"2026-11-21\",\n      \"ders\": \"Veri Yapıları\",\n      \"gorev\": \"Ödev 3 kod okunabilirliği kontrolü ve Canvas'a teslimi\",\n      \"saat\": 2\n    },\n    {\n      \"tarih\": \"2026-11-21\",\n      \"ders\": \"Yapay Zeka Etiği\",\n      \"gorev\": \"Makale değerlendirme yazısının taslağının hazırlanması\",\n      \"saat\": 2\n    },\n    {\n      \"tarih\": \"2026-11-22\",\n      \"ders\": \"Yapay Zeka Etiği\",\n      \"gorev\": \"Değerlendirme yazısının yazım ve kaynak gösterme kontrollerinin yapılması\",\n      \"saat\": 2\n    }\n  ],\n  \"notlar\": [\n    \"Diferansiyel Denklemler vize sınavı 19 Kasım Perşembe günü saat 10.30'da A-101 ve A-102 salonlarında yapılacaktır. Kimlik kartınızı unutmayın.\",\n    \"Veri Yapıları Ödev 3 (en fazla 3 kişilik grup) teslimi 20 Kasım Cuma günü saat 23.59'a kadar Canvas üzerinden yapılmalıdır.\",\n    \"Yapay Zeka Etiği makale okuma ödevi (en fazla 2 kişilik grup) teslimi 23 Kasım Pazartesi saat 09.00'a kadardır.\"\n  ]\n}\n```"
+  }
+ ]
+}

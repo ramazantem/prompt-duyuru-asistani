@@ -1,0 +1,84 @@
+{
+ "plan": [
+  {
+   "tarih": "2026-12-21",
+   "ders": "Introduction to Machine Learning",
+   "gorev": "Kaggle veri seti seçimi, problem tanımı yapılması ve veri ön işleme adımlarının tamamlanması.",
+   "saat": 6.0
+  },
+  {
+   "tarih": "2026-12-22",
+   "ders": "Introduction to Machine Learning",
+   "gorev": "En az üç farklı makine öğrenmesi algoritmasının uygulanması ve hiperparametre optimizasyonu.",
+   "saat": 6.0
+  },
+  {
+   "tarih": "2026-12-23",
+   "ders": "Introduction to Machine Learning",
+   "gorev": "Model performanslarının karşılaştırılması, yorumlanması ve web uygulamasının (arayüz dahil) geliştirilmesi.",
+   "saat": 6.0
+  },
+  {
+   "tarih": "2026-12-24",
+   "ders": "Introduction to Machine Learning",
+   "gorev": "Proje raporu, README.md ve GitHub reposunun hazırlanması; final sınavı (ML) için kod ve teknik hakimiyet çalışması.",
+   "saat": 6.0
+  },
+  {
+   "tarih": "2026-12-25",
+   "ders": "Introduction to Machine Learning",
+   "gorev": "Proje tesliminin e-posta ile gönderilmesi (14.00 öncesi) ve ardından ML Final Sınavına katılım.",
+   "saat": 4.0
+  },
+  {
+   "tarih": "2026-12-26",
+   "ders": "Prompt Engineering",
+   "gorev": "Gerçek problem/kullanım senaryosu tespiti, LLM seçimi ve sistem promptlarının tasarlanması.",
+   "saat": 6.0
+  },
+  {
+   "tarih": "2026-12-27",
+   "ders": "Prompt Engineering",
+   "gorev": "En az üç Prompt Engineering tekniğinin (örn. Few-shot, Prompt Chaining vb.) uygulanması.",
+   "saat": 6.0
+  },
+  {
+   "tarih": "2026-12-28",
+   "ders": "Prompt Engineering",
+   "gorev": "Model çıktılarının farklı senaryolarla testi, prompt optimizasyonu ve sonuçların karşılaştırılması.",
+   "saat": 6.0
+  },
+  {
+   "tarih": "2026-12-29",
+   "ders": "Prompt Engineering",
+   "gorev": "Yapay zeka destekli web uygulamasının geliştirilmesi, GitHub reposu, rapor ve README.md hazırlanması; final hazırlığı.",
+   "saat": 6.0
+  },
+  {
+   "tarih": "2026-12-30",
+   "ders": "Prompt Engineering",
+   "gorev": "Proje tesliminin e-posta ile gönderilmesi (09.00 öncesi) ve ardından Prompt Engineering Final Sınavına katılım.",
+   "saat": 3.0
+  }
+ ],
+ "notlar": [
+  "Günlük çalışma süresi en fazla 6 saat olarak sınırlandırılmıştır.",
+  "Introduction to Machine Learning projesi ve finali 25 Aralık 2026 saat 14.00'tedir.",
+  "Prompt Engineering projesi ve finali 30 Aralık 2026 saat 09.00'dadır.",
+  "Teslimlerde e-posta eki gönderilmemeli, GitHub repo bağlantısı ve gerekli öğrenci bilgileri e-posta gövdesinde paylaşılmalıdır.",
+  "Vibe coding ve yapay zeka araçları serbesttir ancak sınavlar yazılı olacağı için kodlara ve çalışma mantığına hakim olunmalıdır."
+ ],
+ "gorevler": [],
+ "ihlaller": [
+  "2026-12-30 – Prompt Engineering: teslim/sınav günü sabah 09:00, o güne görev konmamalı"
+ ],
+ "adimlar": [
+  {
+   "adim": "tek prompt",
+   "latency": 8.27,
+   "in": 1640,
+   "out": 936,
+   "cikti": "```json\n{\n  \"plan\": [\n    {\n      \"tarih\": \"2026-12-21\",\n      \"ders\": \"Introduction to Machine Learning\",\n      \"gorev\": \"Kaggle veri seti seçimi, problem tanımı yapılması ve veri ön işleme adımlarının tamamlanması.\",\n      \"saat\": 6\n    },\n    {\n      \"tarih\": \"2026-12-22\",\n      \"ders\": \"Introduction to Machine Learning\",\n      \"gorev\": \"En az üç farklı makine öğrenmesi algoritmasının uygulanması ve hiperparametre optimizasyonu.\",\n      \"saat\": 6\n    },\n    {\n      \"tarih\": \"2026-12-23\",\n      \"ders\": \"Introduction to Machine Learning\",\n      \"gorev\": \"Model performanslarının karşılaştırılması, yorumlanması ve web uygulamasının (arayüz dahil) geliştirilmesi.\",\n      \"saat\": 6\n    },\n    {\n      \"tarih\": \"2026-12-24\",\n      \"ders\": \"Introduction to Machine Learning\",\n      \"gorev\": \"Proje raporu, README.md ve GitHub reposunun hazırlanması; final sınavı (ML) için kod ve teknik hakimiyet çalışması.\",\n      \"saat\": 6\n    },\n    {\n      \"tarih\": \"2026-12-25\",\n      \"ders\": \"Introduction to Machine Learning\",\n      \"gorev\": \"Proje tesliminin e-posta ile gönderilmesi (14.00 öncesi) ve ardından ML Final Sınavına katılım.\",\n      \"saat\": 4\n    },\n    {\n      \"tarih\": \"2026-12-26\",\n      \"ders\": \"Prompt Engineering\",\n      \"gorev\": \"Gerçek problem/kullanım senaryosu tespiti, LLM seçimi ve sistem promptlarının tasarlanması.\",\n      \"saat\": 6\n    },\n    {\n      \"tarih\": \"2026-12-27\",\n      \"ders\": \"Prompt Engineering\",\n      \"gorev\": \"En az üç Prompt Engineering tekniğinin (örn. Few-shot, Prompt Chaining vb.) uygulanması.\",\n      \"saat\": 6\n    },\n    {\n      \"tarih\": \"2026-12-28\",\n      \"ders\": \"Prompt Engineering\",\n      \"gorev\": \"Model çıktılarının farklı senaryolarla testi, prompt optimizasyonu ve sonuçların karşılaştırılması.\",\n      \"saat\": 6\n    },\n    {\n      \"tarih\": \"2026-12-29\",\n      \"ders\": \"Prompt Engineering\",\n      \"gorev\": \"Yapay zeka destekli web uygulamasının geliştirilmesi, GitHub reposu, rapor ve README.md hazırlanması; final hazırlığı.\",\n      \"saat\": 6\n    },\n    {\n      \"tarih\": \"2026-12-30\",\n      \"ders\": \"Prompt Engineering\",\n      \"gorev\": \"Proje tesliminin e-posta ile gönderilmesi (09.00 öncesi) ve ardından Prompt Engineering Final Sınavına katılım.\",\n      \"saat\": 3\n    }\n  ],\n  \"notlar\": [\n    \"Günlük çalışma süresi en fazla 6 saat olarak sınırlandırılmıştır.\",\n    \"Introduction to Machine Learning projesi ve finali 25 Aralık 2026 saat 14.00'tedir.\",\n    \"Prompt Engineering projesi ve finali 30 Aralık 2026 saat 09.00'dadır.\",\n    \"Teslimlerde e-posta eki gönderilmemeli, GitHub repo bağlantısı ve gerekli öğrenci bilgileri e-posta gövdesinde paylaşılmalıdır.\",\n    \"Vibe coding ve yapay zeka araçları serbesttir ancak sınavlar yazılı olacağı için kodlara ve çalışma mantığına hakim olunmalıdır.\"\n  ]\n}\n```"
+  }
+ ]
+}
