@@ -11,7 +11,7 @@
 | | |
 |---|---|
 | **Tematik alan** | Eğitim / Akıllı asistanlar |
-| **LLM** | Google Gemini (`gemini-3.8-flash`, OpenAI uyumlu API üzerinden) |
+| **LLM** | Google Gemini (OpenAI uyumlu API). Testler `gemini-3.5-flash-lite` ile yapıldı; uygulama varsayılanı `gemini-3.8-flash`, `.env` içindeki `LLM_MODEL` ile değişir |
 | **Teknikler** | Zero-shot · Few-shot · Role Prompting · Structured Output · Prompt Chaining · RAG · Self-correction |
 | **Arayüz** | Streamlit |
 | **Proje raporu** | [RAPOR.md](RAPOR.md) |
@@ -77,8 +77,8 @@ Sonuçlar: **[reports/TEST_SONUCLARI.md](reports/TEST_SONUCLARI.md)** · Ayrınt
 Python 3.10 veya üstü gereklidir.
 
 ```bash
-git clone https://github.com/ramazantem/<REPO_ADI>.git
-cd <REPO_ADI>
+git clone https://github.com/ramazantem/prompt-duyuru-asistani.git
+cd prompt-duyuru-asistani
 python3 -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
@@ -92,7 +92,7 @@ API anahtarı [Google AI Studio](https://aistudio.google.com/apikey) üzerinden 
 **Testleri çalıştırmak için:**
 
 ```bash
-python evaluate.py          # tüm prompt sürümlerini test eder (~20 dk, ücretsiz katman hız sınırı nedeniyle)
+python evaluate.py          # tüm prompt sürümlerini test eder (~15-20 dk, ücretsiz katman hız sınırı nedeniyle)
 pytest -q                   # API gerektirmeyen birim testleri
 ```
 
